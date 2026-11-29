@@ -464,7 +464,19 @@
   "caveat": "One sample (human temporal cortex, epilepsy surgery). Layer borders are the H01 team's, fitted to clusters of cells, so cells near the border may belong to layer 6. \"Depth\" is our own measure (distance to the nearest layer 6 cell), not a distance along a fitted border.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/jtwAAJmyGm8",
   "date": "2026-11-28"
+ },
+ {
+  "id": "mirror-triangular-cells",
+  "value": "347 vs 339",
+  "claim": "deep-layer \"triangular\" neurons in this human cortex sample whose one extra-large basal dendrite points forward vs backward along the same axis, at mirror-symmetric angles; 186 point more sideways",
+  "map": "h01",
+  "method": "Paper main text (author manuscript p. 11, fig. 6): triangular neurons have \"one especially large basal dendrite, rather than a more uniform skirt of basal dendrites\"; in layers 5 and 6, n = 876, \"approximately one third of the spiny neurons in these layers\". \"The majority (~77.5%) of the triangular cells were either clearly forward (n = 347) or reverse going (n = 339) forming a bimodal distribution, while the rest had basal dendrites that were more tangential (n = 186; 4 cells were outliers ...)\". \"Each subgroup had basal dendrites at mirror symmetrical angles\". \"The axis formed by these basal dendrites is the main axis of the myelinated axons in the subjacent white matter\". Values from the paper; not recounted by us.",
+  "caveat": "The paper's classification and counts; we have not identified the triangular cells in the public tables. One sample (human temporal cortex, epilepsy surgery). The cell shown in the video is a layer 6 neuron from the same map, not known to be a triangular one.",
+  "source": "paper",
+  "post": null,
+  "video": null,
+  "date": "2026-11-29"
  }
 ]
