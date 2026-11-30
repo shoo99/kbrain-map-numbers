@@ -16,6 +16,8 @@ Requirements: Python 3, standard library only. Run from any folder; downloads ar
 | mouse-basket-cells | `mouse-basket-cells.py` | 37.4% BC (label sources listed); 33.9% PTC |
 | mouse-nucleus-size | `mouse-nucleus-size.py` | 278 vs 73 µm³ median, 3.8× (3.9× hand-typed only) |
 | fly-histamine-neurons | `fly-histamine-neurons.py` | 5,910 histamine-predicted bodies; 14 outside the optic lobes, 8 with a type name |
+| not-all-v1 | `not-all-v1.py` | 49,168 of 75,405 neurons labelled V1 (65.2%); RL 23.0%, AL 11.3%, LM 0.5% |
+| proofread-by-hand | `proofread-by-hand.py` | axon_cleaned true for 1,711 of 75,405 neurons (2.3%); 127 fully_extended (mouse part only) |
 | white-matter-neurons | `white-matter-neurons.py` | 648 of 13,063 white-matter cells are neurons (5.0%); distance to the nearest layer 6 cell, median 139 um, 19% beyond 300 um |
 | layer5-et-biggest-nuclei | `layer5-et-biggest-nuclei.py` | 437.7 (5P-ET) vs 295.9 (23P) µm³ median nucleus, 1.48× |
 | most-common-glia | `most-common-glia.py` | human layers 1-6: oligodendrocytes 48.6%, astrocytes 24.4% of glia; mouse: astrocytes 40.9%, oligodendrocytes 36.7% |
