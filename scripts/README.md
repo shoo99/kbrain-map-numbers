@@ -16,6 +16,7 @@ Requirements: Python 3, standard library only. Run from any folder; downloads ar
 | mouse-basket-cells | `mouse-basket-cells.py` | 37.4% BC (label sources listed); 33.9% PTC |
 | mouse-nucleus-size | `mouse-nucleus-size.py` | 278 vs 73 µm³ median, 3.8× (3.9× hand-typed only) |
 | fly-histamine-neurons | `fly-histamine-neurons.py` | 5,910 histamine-predicted bodies; 14 outside the optic lobes, 8 with a type name |
+| fly-optic-lobes | `fly-optic-lobes.py` | 89,390 of 164,606 tagged neurons are ol_intrinsic (54.3%); cb_intrinsic 32,160 (19.5%) |
 | not-all-v1 | `not-all-v1.py` | 49,168 of 75,405 neurons labelled V1 (65.2%); RL 23.0%, AL 11.3%, LM 0.5% |
 | proofread-by-hand | `proofread-by-hand.py` | axon_cleaned true for 1,711 of 75,405 neurons (2.3%); 127 fully_extended (mouse part only) |
 | white-matter-neurons | `white-matter-neurons.py` | 648 of 13,063 white-matter cells are neurons (5.0%); distance to the nearest layer 6 cell, median 139 um, 19% beyond 300 um |
