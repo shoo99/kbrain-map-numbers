@@ -1,0 +1,44 @@
+{
+  "title": "KBrain Map numbers: a living catalogue of numbers measured from public connectomes",
+  "upload_type": "dataset",
+  "description": "<p>A versioned catalogue of numbers read or measured from three public connectome datasets: human temporal cortex (H01), mouse visual cortex (MICrONS) and the male fruit-fly central nervous system (Janelia Male CNS). Each number is one card in <code>data/numbers.json</code> with its value, a one-sentence claim, the dataset, how it was obtained (paper table, page and version, or public file and column, and whether the arithmetic is ours), what it does not show, and links to any write-up or short video. Scripts in <code>scripts/</code> recompute the cards we counted ourselves from the public files (Python 3, standard library only).</p><p>The same cards are shown at https://kbrain-map.org/numbers. Corrections are recorded on the card and in the repository history.</p><p>AI use: the cards, scripts and texts were drafted with an AI agent (Claude, Anthropic) under the author's direction and approved by the author. The cards have not been audited by an independent domain expert.</p><p>Licences: data in <code>data/</code> CC BY 4.0; code in <code>scripts/</code> MIT. Values derive from the source datasets and their publications, which should also be cited (see README).</p>",
+  "creators": [
+    {
+      "name": "Kang, Byeongsoo",
+      "orcid": "0009-0007-2324-2351"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "connectomics",
+    "neuroscience",
+    "H01",
+    "MICrONS",
+    "Drosophila",
+    "Male CNS",
+    "data curation",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://kbrain-map.org/numbers",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1126/science.adk4858",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41586-025-08790-w",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.cell.2026.08.015",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ]
+}
