@@ -500,7 +500,7 @@
   "caveat": "Classes are a model's predictions, not checked cell by cell. The unclassified group (2,102) is larger than the gap between the two classes (891), so the order is not settled. The Fig. 4G legend gives 6,702 cell bodies of microglia and OPCs, which does not equal 2,517 + 1,626 + 2,102 = 6,245; we have not found why. One sample (human temporal cortex, epilepsy surgery). The public somas.csv keeps microglia and OPCs under one label (MG_OPC).",
   "source": "paper",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/4MvZXSnmJsk",
   "date": "2026-12-01"
  }
 ]
