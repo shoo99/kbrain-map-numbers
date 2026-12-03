@@ -502,5 +502,17 @@
   "post": null,
   "video": "https://youtu.be/4MvZXSnmJsk",
   "date": "2026-12-01"
+ },
+ {
+  "id": "layer6-ct-minority",
+  "value": "37%",
+  "claim": "of the layer 6 pyramidal neurons in this mouse visual cortex map are labelled corticothalamic (CT), the type named for sending signals to the thalamus; most (63%) are labelled intratelencephalic (IT), the type named for staying inside the cerebrum",
+  "map": "microns",
+  "method": "MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv). Neurons (broad_type excitatory or inhibitory) with cell_type 6P-IT, 6P-CT or 6P-U: 18,591 = 6P-IT 11,740 (63.1%), 6P-CT 6,823 (36.7%), 6P-U 28; IT / CT = 1.72 (counts ours). Hand-typed cells only (cell_type_source allen_v1_column_types_slanted_ref): 363 = 6P-IT 192, 6P-CT 143 (39.4%), 6P-U 28; IT / CT = 1.34. Label names from the MICrONS release notes (version 795): 6P-IT \"Layer 6 intratelencephalic cells\", 6P-CT \"Layer 6 corticothalamic cells\". Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer6-ct-minority.py",
+  "caveat": "The labels name a projection class, but no axon was traced to the thalamus for this count: 18,132 of the 18,591 labels come from the AIBS model aibs_metamodel_celltypes_v661, \"a hierarchical classifier trained on features of the cell body and nucleus of cells\", and the release notes give no accuracy figure for telling IT from CT. A second label in the same table (mtype, from dendrite features) groups layer 6 cells differently and does not use the IT/CT names. Layer 6 CT cells are not the only cells labelled as sending axons out of the cerebrum: the table also labels 2,193 layer 5 ET (extratelencephalic) cells. About a third of all cells in the table (46,739 of 144,120) have no broad_type. One sample (mouse visual cortex).",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-03"
  }
 ]

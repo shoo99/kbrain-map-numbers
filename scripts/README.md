@@ -22,5 +22,6 @@ Requirements: Python 3, standard library only. Run from any folder; downloads ar
 | white-matter-neurons | `white-matter-neurons.py` | 648 of 13,063 white-matter cells are neurons (5.0%); distance to the nearest layer 6 cell, median 139 um, 19% beyond 300 um |
 | layer5-et-biggest-nuclei | `layer5-et-biggest-nuclei.py` | 437.7 (5P-ET) vs 295.9 (23P) µm³ median nucleus, 1.48× |
 | most-common-glia | `most-common-glia.py` | human layers 1-6: oligodendrocytes 48.6%, astrocytes 24.4% of glia; mouse: astrocytes 40.9%, oligodendrocytes 36.7% |
+| layer6-ct-minority | `layer6-ct-minority.py` | layer 6 pyramidal 18,591: 6P-CT 6,823 (36.7%) vs 6P-IT 11,740 (63.1%); hand-typed 143 of 363 CT (39.4%) |
 
 `_tables.py` holds the shared download and table-reading code for the scripts above.
