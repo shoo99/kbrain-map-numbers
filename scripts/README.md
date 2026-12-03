@@ -4,6 +4,8 @@ One script per card, named after the card `id`. Each script downloads or reads t
 
 15 scripts cover 16 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`). Seven cards with a value of our own have no script here yet: `oligodendrocytes-vs-neurons`, `inhibition-near-soma` and `fly-dopamine-neurons` (scripts not yet standalone), and `neurons-near-vessels`, `whorled-axon`, `glia-on-neuron` and `fly-nerve-cord` (they need cell meshes or fly segment data). For these, the card's `method` field describes how the value was obtained.
 
+To run every script and see each result under its card's value: `python run_all.py`.
+
 Requirements: Python 3, standard library only. Run from any folder; downloads are kept in `./cache` (or the folder given as the first argument).
 
 | Card | Script | Prints |
