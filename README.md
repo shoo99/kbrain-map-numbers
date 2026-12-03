@@ -4,7 +4,7 @@ A living, versioned catalogue of numbers measured from public connectomes: human
 
 The same numbers are shown at **https://kbrain-map.org/numbers**, and many are explained in short videos on the YouTube channel *Inside the Connectome*.
 
-> Status: being prepared for an archived release with a DOI (December 2026). Re-runnable scripts are being added for every card we counted ourselves. A short data report describing this resource is in preparation. The cards have not been audited by an independent domain expert.
+> Status: version 1.0.0 is archived on Zenodo, [doi:10.5281/zenodo.24770778](https://doi.org/10.5281/zenodo.24770778) (3 December 2026). To cite every version, use [doi:10.5281/zenodo.24770777](https://doi.org/10.5281/zenodo.24770777). The live list keeps changing after this release. Re-runnable scripts are being added for every card we counted ourselves. A short data report describing this resource is in preparation. The cards have not been audited by an independent domain expert.
 
 ## What is here
 
