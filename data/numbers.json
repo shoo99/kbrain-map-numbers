@@ -2,7 +2,7 @@
  {
   "id": "neurons-near-vessels",
   "value": "98%",
-  "claim": "of neurons sit within 50 µm of a blood vessel",
+  "claim": "of neurons in this human cortex sample sit within 50 µm of a blood vessel",
   "map": "h01",
   "method": "10,441 neuron cell-body centres (somas.csv, away from the sample edges) to the nearest vertex of the finest blood-vessel meshes (1,477 segments). Median 22.9 µm; max 141 µm.",
   "caveat": "Distance to mesh vertices (spacing ~1.6 µm); the vessel segmentation may miss some capillaries, so true distances may be shorter. One ~1 mm³ sample of human temporal cortex.",
@@ -16,9 +16,9 @@
   "value": "20,139 vs 16,087",
   "claim": "oligodendrocytes outnumber neurons in this human cortex sample",
   "map": "h01",
-  "method": "Cell types in H01 somas.csv; matches the paper's Table S5 exactly.",
+  "method": "Cell types in H01 somas.csv (our count); matches the paper's Table S5 exactly.",
   "caveat": "Driven by the white matter in the sample: in the grey-matter layers alone neurons outnumber oligodendrocytes (15,005 vs 9,350).",
-  "source": "ours + paper",
+  "source": "ours",
   "post": "/blog/most-common-cell-human-brain",
   "video": "https://youtu.be/s70lsNEgXRs",
   "date": "2026-10-28"
@@ -26,7 +26,7 @@
  {
   "id": "white-matter-oligodendrocytes",
   "value": "77%",
-  "claim": "of the cells in the sample's white matter are oligodendrocytes",
+  "claim": "of the cells in the white matter of this human cortex sample are oligodendrocytes",
   "map": "h01",
   "method": "10,110 of 13,063 white-matter cells in somas.csv (half of all oligodendrocytes in the sample sit there). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/white-matter-oligodendrocytes.py",
   "caveat": "Layer labels are the dataset's own.",
@@ -38,7 +38,7 @@
  {
   "id": "synapses-per-mm3",
   "value": "~150 million",
-  "claim": "synapses in just over one cubic millimetre of human cortex",
+  "claim": "synapses in this human cortex sample, just over one cubic millimetre",
   "map": "h01",
   "method": "Paper values. Structured abstract (author manuscript p. 2): ~150 million synapses. Supplementary materials p. 26: the trained model classified 111,272,315 synapses as excitatory and 38,599,354 as inhibitory, 149,871,669 in total (sum ours). Version check (2026-12-01): the same numbers appear in the published Science article (PDF marked \"Corrected 16 May 2024\"); page numbers above refer to the PMC author manuscript.",
   "caveat": "Automated detection; the paper reports missed and false detections.",
@@ -50,7 +50,7 @@
  {
   "id": "inhibition-near-soma",
   "value": "almost all",
-  "claim": "inputs within 20 µm of one pyramidal neuron's cell body are inhibitory",
+  "claim": "inputs within 20 µm of the cell body of one pyramidal neuron in this human cortex sample are inhibitory",
   "map": "h01",
   "method": "All input synapses of cell 6644185383 in both public synapse releases; within 20 µm of the soma centre: 97.7% (20210601) and 96.5% (20210729, the release that matches the paper).",
   "caveat": "One cell. Labels partly depend on whether a synapse sits on a spine.",
@@ -62,7 +62,7 @@
  {
   "id": "whorled-axon",
   "value": "≈7 µm",
-  "claim": "across: a flat, whorled axon coiled on a neuron's cell body",
+  "claim": "across: a flat, whorled axon coiled on a neuron's cell body in this human cortex sample",
   "map": "h01",
   "method": "Finest public meshes of the gallery's 'axon_whorl' (97 segments); disc ≈6 × 7 µm, ~1.6 µm thick; checked against the raw electron-microscopy images.",
   "caveat": "Automated segmentation; which pieces form the axon was chosen by the H01 team's gallery.",
@@ -74,7 +74,7 @@
  {
   "id": "glia-on-neuron",
   "value": "245 µm²",
-  "claim": "of a glial cell's surface pressed against a neuron's cell body",
+  "claim": "of a glial cell's surface pressed against a neuron's cell body in this human cortex sample",
   "map": "h01",
   "method": "Finest meshes of the gallery's 'parasitic_glial' cells: glial surface within 0.25 µm of the neuron (8% of the glial surface; ~5% of the neuron's cell-body surface).",
   "caveat": "One pair of cells; the glial cell is labelled microglia/OPC.",
@@ -86,10 +86,10 @@
  {
   "id": "fly-nerve-cord",
   "value": "22,196 of 164,606",
-  "claim": "fruit-fly neurons (about 1 in 7) are wired into the nerve cord",
+  "claim": "fruit-fly neurons (about 1 in 7) are wired into the nerve cord, in the Male CNS connectome of one male fly",
   "map": "male-cns",
   "method": "Superclass tags in the Janelia Male CNS segment properties (nerve-cord classes + ascending neurons). Independent check: MANC ~23,500 incl. 1,328 descending → ~22,200.",
-  "caveat": "Only neurons with a superclass tag counted.",
+  "caveat": "Only neurons with a superclass tag counted. The paper's abstract gives about 166,700 neurons; the public v1.0 superclass tags cover 164,606 bodies (463 more have no tag), and we have not found the source of the difference.",
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/uO9jlitobU4",
@@ -98,7 +98,7 @@
  {
   "id": "fly-dopamine-neurons",
   "value": "390",
-  "claim": "predicted dopamine neurons in a complete fruit-fly connectome",
+  "claim": "predicted dopamine neurons in the Male CNS connectome of one male fruit fly",
   "map": "male-cns",
   "method": "Neurotransmitter predictions of named cell types; all 390 are named neurons, together making 803,309 output synapses.",
   "caveat": "Transmitter identity is predicted from EM, not measured chemically.",
@@ -110,7 +110,7 @@
  {
   "id": "fly-histamine-neurons",
   "value": "8",
-  "claim": "named histamine neurons outside the fly's visual system",
+  "claim": "named histamine neurons outside the visual system, in the Male CNS connectome of one male fruit fly",
   "map": "male-cns",
   "method": "Janelia FlyEM Male CNS v1.0 public segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property/info). 5,910 bodies carry the tag consensusNt:histamine; 5,896 have superclass ol_sensory (4,114) or ol_intrinsic (1,782); the other 14 lie outside the optic lobes, and 8 of them have a cell-type name in type_property (GNG043, AN27X008, AN27X004, IN27X004, two each). Counts ours. Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-histamine-neurons.py",
   "caveat": "Predicted, not measured chemically.",
@@ -122,7 +122,7 @@
  {
   "id": "layer1-few-neurons",
   "value": "18% vs 70%",
-  "claim": "of the cells are neurons in layer 1, the cortex's top layer, versus layer 2 just below",
+  "claim": "of the cells are neurons in layer 1, the cortex's top layer, versus layer 2 just below, in this human cortex sample",
   "map": "h01",
   "method": "Cells by the dataset's layer labels (somas.csv): layer 1 — 827 neurons of 4,595 cells (586 interneurons, 72 pyramidal); layer 2 — 4,656 of 6,651. Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer1-few-neurons.py",
   "caveat": "Layer labels are the dataset's own; one sample. Layer 1 is mostly wiring: pyramidal-cell branch tips meeting long-range inputs (Schuman et al. 2021).",
@@ -134,7 +134,7 @@
  {
   "id": "layer1-astrocytes",
   "value": "37%",
-  "claim": "of the cells in layer 1 are astrocytes — the most common cell in the cortex's top layer",
+  "claim": "of the cells in layer 1 of this human cortex sample are astrocytes — the most common cell in the cortex's top layer",
   "map": "h01",
   "method": "Cells by the dataset's layer labels (somas.csv): layer 1 — 1,688 astrocytes of 4,595 cells; 1,688 of the sample's 5,474 astrocytes (30.8%) sit in layer 1. Consistent with the paper's Table S4 (astrocyte volume fraction 21.6% in layer 1 vs 14–15% in layers 2–6). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer1-astrocytes.py",
   "caveat": "One sample; layer labels are the dataset's own. The map does not tell astrocyte subtypes apart (e.g. primate-specific interlaminar astrocytes, Oberheim et al. 2009).",
@@ -158,7 +158,7 @@
  {
   "id": "even-microglia-opc",
   "value": "~6,000/mm³",
-  "claim": "microglia and OPCs in every cortical layer — the one cell class spread evenly, varying only about 10% from layer 1 to layer 6",
+  "claim": "microglia and OPCs in every cortical layer of this human cortex sample — the one cell class spread evenly, varying only about 10% from layer 1 to layer 6",
   "map": "h01",
   "method": "Paper Table S6 (cells per mm³ by layer, corrected for 28% compression): microglia/OPC 6,329 / 6,490 / 6,519 / 5,922 / 5,854 / 6,004 in layers 1–6 (max/min 1.11). Neurons vary 6.4-fold across the same layers (5,272 to 33,745), oligodendrocytes 5.1-fold, astrocytes 3.4-fold.",
   "caveat": "The dataset counts microglia and OPCs as one class. The reason given (cells keep their distance; a neighbour moves in when one is lost) was shown for OPCs in adult mice (Hughes et al. 2013), not for microglia or for human tissue. One sample.",
@@ -170,7 +170,7 @@
  {
   "id": "white-matter-myelin",
   "value": "31.5%",
-  "claim": "of the mapped white-matter volume is the inside of myelinated axons (sheaths not counted) — versus only 1.0% in layer 1, the cortex's top layer",
+  "claim": "of the mapped white-matter volume of this human cortex sample is the inside of myelinated axons (sheaths not counted) — versus only 1.0% in layer 1, the cortex's top layer",
   "map": "h01",
   "method": "Paper Table S4 (volume occupancy by layer): myelinated axon 1.0 / 0.8 / 2.5 / 4.8 / 5.6 / 7.7 / 31.5% in layers 1–6 and white matter. The video pairs two raw electron-microscope tiles (layer 1 and white matter) from the same sample.",
   "caveat": "One sample (human temporal cortex, epilepsy surgery). The paper's class is myelinated axons excluding their myelin sheaths, and the shares are of the segmented tissue: 36% of voxels (myelin sheaths among them) were not segmented. So 31.5% is not the share of every cubic micrometre of white matter. These are the paper's values, not our own count.",
@@ -182,7 +182,7 @@
  {
   "id": "cortex-mostly-wire",
   "value": "~73%",
-  "claim": "of the mapped tissue in every cortical layer is wire (axons and dendrites); cell bodies take up about 10%",
+  "claim": "of the mapped tissue in every cortical layer of this human cortex sample is wire (axons and dendrites); cell bodies take up about 10%",
   "map": "h01",
   "method": "Paper Table S4 (volume occupancy by layer, % of segmented tissue). Wire = axon + dendrite + myelinated axon: 74.1 / 73.1 / 74.3 / 70.4 / 72.7 / 73.1% in layers 1–6. Cell bodies: 2.1 / 10.6 / 9.6 / 12.9 / 11.8 / 11.1%. Axons alone 40.0–44.4%, dendrites 23.1–32.3%. Sums are ours.",
   "caveat": "Shares are of the tissue the paper could classify: 36% of voxels, including myelin sheaths, were not segmented, so these are not shares of every cubic micrometre. One sample (human temporal cortex, epilepsy surgery). The ~60% optimum is a theory (Chklovskii et al. 2002), not measured in human tissue.",
@@ -208,7 +208,7 @@
   "value": "~33%",
   "claim": "of synapses in this human cortex sample are inhibitory (\"stop\") once the automated count is corrected, in the published Science article; the raw count said 26%",
   "map": "h01",
-  "method": "Science version of record (Science 384:eadk4858, typeset PDF marked \"Corrected 16 May 2024\"), main text: the H01 volume \"contains a total of 102.5 million (67.1%) excitatory synapses and 50.3 million (32.9%) inhibitory synapses\" after correcting the automated count. The automated pipeline classified 111,272,315 synapses as excitatory and 38,599,354 as inhibitory (inhibitory 25.75% of the raw count; our calculation); the detector missed 11% of excitatory and 35% of inhibitory synapses (Table S3: 5,554 synapses annotated by people on 42 axons). Correction note (2026-11-30): this card first gave ~39%, from the PMC author manuscript (111.6 M excitatory, 61.2%; 70.7 M inhibitory, 38.8%), which differs from the published article. Found by an independent review.",
+  "method": "Science version of record (Science 384:eadk4858, typeset PDF marked \"Corrected 16 May 2024\"), main text: the H01 volume \"contains a total of 102.5 million (67.1%) excitatory synapses and 50.3 million (32.9%) inhibitory synapses\" after correcting the automated count. The automated pipeline classified 111,272,315 synapses as excitatory and 38,599,354 as inhibitory (inhibitory 25.75% of the raw count; our calculation); the detector missed 11% of excitatory and 35% of inhibitory synapses (Table S3: 5,554 synapses annotated by people on 42 axons). Correction note (2026-11-30): this card first gave ~39%, from the PMC author manuscript (111.6 M excitatory, 61.2%; 70.7 M inhibitory, 38.8%), which differs from the published article. Found by an AI review (a Claude model, not a person).",
   "caveat": "The published article (32.9%) and the PMC author manuscript (38.8%) give different corrected shares; we follow the published article, which our cards cite. We could not reproduce either value exactly from the global counts (the correction was probably applied per 10 µm cube). Error rates come from 42 axons. One sample (human temporal cortex, epilepsy surgery).",
   "source": "paper",
   "post": "/blog/correction-inhibitory-synapses-33-not-39",
@@ -290,7 +290,7 @@
  {
   "id": "glia-per-neuron-human-mouse",
   "value": "1.3 vs 0.25",
-  "claim": "glia per neuron in human cortex grey matter (H01) vs mouse visual cortex (MICrONS): humans have about five times more glia for each neuron",
+  "claim": "glia per neuron in human cortex grey matter (H01) vs mouse visual cortex (MICrONS): this human sample has about five times more glia for each neuron than this mouse map",
   "map": "microns",
   "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv). Neurons = broad_type excitatory 66,388 + inhibitory 9,017 = 75,405. Glia = broad_type nonneuron with cell_type astrocyte 7,851 + oligo 7,035 + microglia 2,635 + OPC 1,663 = 19,184 (cell_type mostly from aibs_metamodel_celltypes_v661). 19,184 / 75,405 = 0.25 (ours). Human: H01 somas.csv, layers 1 to 6 only: glia (ASTROCYTE, OLIGO, MG_OPC, C_SHAPED) 19,238 / neurons (PYRAMIDAL, SPINY_ATYPICAL, SPINY_STELLATE, INTERNEURON, UNCLASSIFIED_NEURON) 15,005 = 1.28 (ours). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/glia-per-neuron-human-mouse.py",
   "caveat": "One sample per species, different cortical areas (human temporal association cortex vs mouse visual cortex). 46,739 mouse nuclei (32%) have no class; even if all were glia the mouse ratio would be 0.87, still below the human value. Cell types come from each project's own classification (manual in H01, mostly automated in MICrONS). Why the ratio differs: across species it rises as neurons get larger and less densely packed (Herculano-Houzel 2014, Glia 62:1377).",
@@ -354,7 +354,7 @@
   "map": "microns",
   "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv). Neurons = broad_type excitatory or inhibitory, 75,405; axon_cleaned = true for 1,711 (2.3%); axon_strategy fully_extended for 127 (ours). Meanings from the MICrONS tutorial (Annotation Tables): status true means false merges have been comprehensively removed; axon_fully_extended means every endpoint was identified, manually inspected and extended again if possible. Human: H01 supplementary materials p. 17, 104 randomly selected neurons proofread; median 223 min, mean 468 min, 810 person-hours in total; 16,087 neurons (Table S5). Script (mouse part): github.com/shoo99/kbrain-map-numbers/blob/main/scripts/proofread-by-hand.py",
   "caveat": "The two projects use different proofreading standards, so the shares are not a like-for-like comparison. In H01, dendritic spines of the 104 cells were not proofread (main text p. 6). One sample each (mouse visual cortex, human temporal cortex). Checking all 16,087 H01 neurons at the paper's mean time would take about 125,000 person-hours (our arithmetic).",
-  "source": "ours",
+  "source": "ours + paper",
   "post": null,
   "video": "https://youtu.be/-7QY5hGppiY",
   "date": "2026-11-18"
@@ -413,7 +413,7 @@
   "claim": "of the neurons labelled layer 1 in this human cortex sample are interneurons (brake cells); 72 are pyramidal cells",
   "map": "h01",
   "method": "somas.csv (release c3), neurons with layer \"Layer 1\": 827 = INTERNEURON 586 (70.9%), UNCLASSIFIED_NEURON 156, PYRAMIDAL 72, SPINY_ATYPICAL 13. Counts ours. For comparison, layer 2: 1,594 of 4,656 neurons are interneurons (34%). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer1-few-neurons.py (prints interneuron and pyramidal counts per layer).",
-  "caveat": "Layer labels are the dataset's own, from boundaries fitted to clusters of cells (supplementary materials pp. 26–27); in the video, many of the 72 pyramidal cells sit along the border with layer 2 and may belong to it. Cell types were assigned by hand by the H01 team. One sample (human temporal cortex, epilepsy surgery). The paper's own Table S6 (cell densities per mm³ in a 0.75 mm³ analysed subvolume, corrected for compression) gives layer 1 no spiny neurons at all: interneurons 5,146 and unclassified 126 per mm³, so about 98% interneurons. Our public-table count (71%) and the paper's table disagree; we have not found the cause (different volume, different layer assignment or both). Noted on 2026-11-30 after an independent review.",
+  "caveat": "Layer labels are the dataset's own, from boundaries fitted to clusters of cells (supplementary materials pp. 26–27); in the video, many of the 72 pyramidal cells sit along the border with layer 2 and may belong to it. Cell types were assigned by hand by the H01 team. One sample (human temporal cortex, epilepsy surgery). The paper's own Table S6 (cell densities per mm³ in a 0.75 mm³ analysed subvolume, corrected for compression) gives layer 1 no spiny neurons at all: interneurons 5,146 and unclassified 126 per mm³, so about 98% interneurons. Our public-table count (71%) and the paper's table disagree; we have not found the cause (different volume, different layer assignment or both). Noted on 2026-11-30 after an AI review (a Claude model, not a person).",
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/TpDr2w-Smhs",
@@ -485,7 +485,7 @@
   "claim": "of the fruit-fly neurons in the Male CNS connectome are optic-lobe neurons (89,390 of 164,606); the central brain holds about 1 in 5 (32,160)",
   "map": "male-cns",
   "method": "Superclass tags in the public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property/info): 164,606 bodies carry a superclass tag (463 do not and are left out). ol_intrinsic 89,390 (54.3%), cb_intrinsic 32,160 (19.5%), vnc_intrinsic 13,151 (8.0%), visual_projection 9,201 (5.6%), vnc_sensory 6,365, cb_sensory 4,868, ol_sensory 4,114, and 19 smaller classes (ours). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-optic-lobes.py",
-  "caveat": "One male fly. Classes are the dataset's own tags; \"optic-lobe neurons\" here means the ol_intrinsic class only (ol_sensory, visual_projection and visual_centrifugal are counted separately). Percentages are of tagged bodies, not of every segment.",
+  "caveat": "One male fly. Classes are the dataset's own tags; \"optic-lobe neurons\" here means the ol_intrinsic class only (ol_sensory, visual_projection and visual_centrifugal are counted separately). Percentages are of tagged bodies, not of every segment. The paper's abstract gives about 166,700 neurons; the public v1.0 superclass tags cover 164,606 bodies (463 more have no tag), and we have not found the source of the difference.",
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/gUOvtLpf19c",
