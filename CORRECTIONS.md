@@ -25,6 +25,6 @@ None at the moment. The fly histamine note listed here until 2026-12-02 is case 
 
 ## How errors were found
 
-Cases 6 and 7 were found by AI reviewers asked to check our paper draft (2026-11-30). Case 4 was found when we read the dataset's header file before a scheduled video went out. For cases 1 and 2 our log records the correction but not how the error was first noticed. No case was reported by a viewer.
+Cases 6, 7 and 9 were found by AI reviewers asked to check our paper draft (2026-11-30; case 9 was corrected on 2026-12-02). Case 4 was found when we read the dataset's header file before a scheduled video went out. For cases 1 and 2 our log records the correction but not how the error was first noticed. No case was reported by a viewer.
 
 Case numbers are kept stable; number 3 is not used (a caveat sentence removed 12 seconds after the card was first committed, before it was live, is not counted).
