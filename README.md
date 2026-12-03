@@ -4,7 +4,7 @@ A living, versioned catalogue of numbers read or measured from public connectome
 
 The same numbers are shown at **https://kbrain-map.org/numbers**, and many are explained in short videos on the YouTube channel *Inside the Connectome*.
 
-> Status: version 1.0.1 is archived on Zenodo, [doi:10.5281/zenodo.24776296](https://doi.org/10.5281/zenodo.24776296) (3 December 2026; cards unchanged from version 1.0.0, [doi:10.5281/zenodo.24770778](https://doi.org/10.5281/zenodo.24770778)). To cite every version, use [doi:10.5281/zenodo.24770777](https://doi.org/10.5281/zenodo.24770777). The live list keeps changing after this release. 16 of the 23 cards with a value of our own can be recomputed with the scripts in `scripts/`; the other 7 are listed in the scripts README. A preprint describing this resource is in preparation. The cards have not been audited by an independent domain expert.
+> Status: version 1.0.2 is archived on Zenodo, [doi:10.5281/zenodo.24778986](https://doi.org/10.5281/zenodo.24778986) (3 December 2026; card values unchanged since version 1.0.0, card wording corrected, see case 10 in `CORRECTIONS.md`). To cite every version, use [doi:10.5281/zenodo.24770777](https://doi.org/10.5281/zenodo.24770777).. The live list keeps changing after this release. 16 of the 23 cards with a value of our own can be recomputed with the scripts in `scripts/`; the other 7 are listed in the scripts README. A preprint describing this resource is in preparation. The cards have not been audited by an independent domain expert.
 
 ## What is here
 
