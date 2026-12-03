@@ -1,10 +1,10 @@
 # KBrain Map numbers
 
-A living, versioned catalogue of numbers measured from public connectomes: human cortex (H01), mouse visual cortex (MICrONS) and the fruit fly (Janelia Male CNS). Each number comes with how it was measured, what it does not show, its source, and any corrections.
+A living, versioned catalogue of numbers read or measured from public connectomes: human cortex (H01), mouse visual cortex (MICrONS) and the fruit fly (Janelia Male CNS). Each number comes with how it was measured, what it does not show, its source, and any corrections.
 
 The same numbers are shown at **https://kbrain-map.org/numbers**, and many are explained in short videos on the YouTube channel *Inside the Connectome*.
 
-> Status: version 1.0.0 is archived on Zenodo, [doi:10.5281/zenodo.24770778](https://doi.org/10.5281/zenodo.24770778) (3 December 2026). To cite every version, use [doi:10.5281/zenodo.24770777](https://doi.org/10.5281/zenodo.24770777). The live list keeps changing after this release. Re-runnable scripts are being added for every card we counted ourselves. A short data report describing this resource is in preparation. The cards have not been audited by an independent domain expert.
+> Status: version 1.0.0 is archived on Zenodo, [doi:10.5281/zenodo.24770778](https://doi.org/10.5281/zenodo.24770778) (3 December 2026). To cite every version, use [doi:10.5281/zenodo.24770777](https://doi.org/10.5281/zenodo.24770777). The live list keeps changing after this release. 16 of the 23 cards with a value of our own can be recomputed with the scripts in `scripts/`; the other 7 are listed in the scripts README. A preprint describing this resource is in preparation. The cards have not been audited by an independent domain expert.
 
 ## What is here
 
@@ -25,13 +25,13 @@ The same numbers are shown at **https://kbrain-map.org/numbers**, and many are e
 | `map` | Source dataset: `h01`, `microns`, `male-cns` |
 | `method` | How the value was obtained: table and row, or file and column, or our computation. Divisions and sums we did ourselves are marked "ours" |
 | `caveat` | What the number does **not** show: sample size, definitions, denominators, known inconsistencies in the source |
-| `source` | `paper` = read from the dataset's publication; `ours` = computed by us from released data |
+| `source` | `paper` = read from the dataset's publication; `ours` = computed by us from released data; `ours + paper` = a value of ours combined with a paper value |
 | `post`, `video` | Linked write-up and short video, if any |
 | `date` | Date the number was first measured or the card first written; not updated when a card is corrected (see `CORRECTIONS.md` and the git history) |
 
 ## Rules we follow
 
-- Every value is checked against the original paper, supplement or released file, not against summaries.
+- Every value is meant to be checked against the original paper, supplement or released file, not against summaries. When this failed (for example case 9 in `CORRECTIONS.md`, a count taken from a secondary source), the error is recorded.
 - Definitions and denominators are taken from the source's notes and methods, not from table headers alone.
 - When a public file and the paper disagree, or a table is internally inconsistent, the card says so.
 - Mistakes are corrected on the card, in the linked video description, and with a note under the video. Example: a card first said myelinated wires fill "31% of white matter"; the source table measures only the inside of each myelinated axon, as a share of the tissue the authors could classify. The card and video were corrected on 2 November 2026.
