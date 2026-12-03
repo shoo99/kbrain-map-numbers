@@ -27,7 +27,7 @@ The same numbers are shown at **https://kbrain-map.org/numbers**, and many are e
 | `caveat` | What the number does **not** show: sample size, definitions, denominators, known inconsistencies in the source |
 | `source` | `paper` = read from the dataset's publication; `ours` = computed by us from released data |
 | `post`, `video` | Linked write-up and short video, if any |
-| `date` | Date the card was added or last changed |
+| `date` | Date the number was first measured or the card first written; not updated when a card is corrected (see `CORRECTIONS.md` and the git history) |
 
 ## Rules we follow
 
