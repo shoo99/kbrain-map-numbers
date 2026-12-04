@@ -1,0 +1,9 @@
+{
+ "source": "verify/h01-releases.js (project repository), full pass over all 452 per-segment count files of gs://h01-release/data/20210601/c3/tables/segments/, run 2026-10-18",
+ "files": 452,
+ "gzBytes": 3714732966,
+ "rows": 777154918,
+ "incomingTotal": 149871669,
+ "num_incoming_excitatory": 109214941,
+ "num_incoming_inhibitory": 40656728
+}

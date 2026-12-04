@@ -55,7 +55,7 @@ All quotes were checked verbatim against `src/main.txt` (thin spaces in "n = ...
 | 28 | ED Table 3 `vortex_compartment_targets` 116,282 | row count | 73,237 (v1078); 97,125 (v1181); 124,767 (v1412) | EXPLAINED (version, probable) | Growing VORTEX table; value lies between v1181 and v1412. No public version equals it. |
 | 29 | ED Table 3 `nucleus_alternative_points` 8,388 | not in public bucket | n/a | CANNOT CHECK | |
 | 30 | "an estimated 75,909 excitatory neurons" (Results, functional data) | functional data (DataJoint/DANDI), not in mat_dbs | n/a | CANNOT CHECK | |
-| 31 | "2,934 expert-matched fiducials ... (1,994 somata and 942 blood vessels" (Results) | not in mat_dbs | n/a | CANNOT CHECK | |
+| 31 | "2,934 expert-matched fiducials ... (1,994 somata and 942 blood vessels" (Results) | not in mat_dbs | n/a | DIFFERS (internal) | The stated parts sum to 2,936, not 2,934. |
 | 32 | "in vivo dimensions 1.3 × 0.87 × 0.82 mm3" (Introduction) | none | n/a | CANNOT CHECK | No table gives volume bounds. |
 
 Glia by class: the paper states no glia counts (Fig. 6a only plots them), so there is nothing to check. For context, v1181 `aibs_metamodel_celltypes_v661` non-neuronal rows: astrocyte 7,850; oligo 7,020; pericyte 2,645; microglia 2,638; OPC 1,703. v1300 `aibs_cell_info` (broad_type nonneuron): astrocyte 7,851; oligo 7,035; pericyte 2,780; microglia 2,635; OPC 1,663; error 10; blank 2.

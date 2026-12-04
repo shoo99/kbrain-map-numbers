@@ -1,0 +1,73 @@
+=== materialization v1181 ===
+nucleus_detection_v0 rows                                  144120
+nucleus_detection_v0 distinct id                           144120
+nucleus_detection_v0 rows with pt_root_id != 0             129815
+nucleus_ref_neuron_svm cell_type counts                    {'not-neuron': 55061, 'neuron': 89059}
+aibs_metamodel_celltypes_v661 rows                         94014
+aibs_metamodel_celltypes_v661 classification_system        {'excitatory_neuron': 64195, 'nonneuron': 21856, 'inhibitory_neuron': 7963}
+aibs_metamodel_celltypes_v661 nonneuron cell_type          {'oligo': 7020, 'astrocyte': 7850, 'pericyte': 2645, 'microglia': 2638, 'OPC': 1703}
+nucleus_functional_area_assignment tag counts              {'V1': 90765, 'RL': 31622, 'LM': 874, 'AL': 20859}
+number of distinct area tags                               4
+soma_counts: root ids with neuron_count >= 2               69
+soma_counts: neurons inside those root ids                 227
+soma_counts: max neuron_count on one root id               44
+soma_counts: root ids with neuron_count == 1               84031
+single_neurons rows                                        84031
+single_neurons distinct pt_root_id                         84031
+proofreading_status_and_strategy rows                      1621
+  distinct valid_id                                        1621
+  rows status_axon == t                                    1436
+  distinct valid_id with status_axon == t                  1436
+  rows status_dendrite == t                                1609
+  strategy_axon counts                                     {'axon_interareal': 144, 'axon_fully_extended': 80, 'axon_partially_extended': 979, 'axon_column_truncated': 233, 'none': 185}
+  strategy_dendrite counts                                 {'dendrite_extended': 1018, 'dendrite_clean': 591, 'none': 12}
+  axon_fully_extended AND dendrite_extended                70
+allen_v1_column_types_slanted_ref classification_system    {'aibs_coarse_excitatory': 1188, 'aibs_coarse_inhibitory': 164, 'aibs_coarse_unclear': 5}
+aibs_column_nonneuronal_ref cell_type                      {'pericyte': 170, 'microglia': 60, 'error': 10, 'oligo': 117, 'unsure': 7, 'OPC': 28, 'astrocyte': 150}
+  column tables combined rows                              1899
+coregistration_manual_v4_merged rows                       19181
+  distinct functional ROIs (session,scan,unit)             19181
+  distinct EM nuclei (target_id)                           15439
+  distinct scans (session,scan_idx)                        16
+coregistration_auto_phase3_fwd_merged rows                 84198
+  distinct functional ROIs (session,scan,unit)             84198
+  distinct EM nuclei (target_id)                           37364
+  distinct scans (session,scan_idx)                        22
+apl_functional_coreg_vess_fwd_merged rows                  75856
+  distinct functional ROIs (session,scan,unit)             75856
+  distinct EM nuclei (target_id)                           34712
+  distinct scans (session,scan_idx)                        22
+coregistration_auto_phase3_fwd_apl_vess_combined_merged rows 84233
+  distinct functional ROIs (session,scan,unit)             84233
+  distinct EM nuclei (target_id)                           36955
+  distinct scans (session,scan_idx)                        22
+synapses_pni_2_in_out_degree root ids                      4113438
+  sum n_input                                              249422099
+  sum n_output                                             133786856
+  root_id 0 present?                                       True   # 0 = unassigned segment
+  root_id 0 (n_input, n_output)                            (96, 464)
+Fig 6g root 864691135701676411 (n_input, n_output)         (3419, 1407)
+nucleus 294657 -> pt_root_id at v1181                      ['864691135701676411']
+  (n_input, n_output) of that root                         (3419, 1407)
+proofread-axon cells, class (no class): n                  15
+  n_output mean / min / max                                1473 / 13 / 3463
+proofread-axon cells, class excitatory_neuron: n           1234
+  n_output mean / min / max                                433 / 5 / 5370
+proofread-axon cells, class inhibitory_neuron: n           187
+  n_output mean / min / max                                2822 / 99 / 14019
+sum n_output over all proofread-axon root ids              1084671
+=== materialization v1078 ===
+nucleus_neuron_svm cell_type counts                        {'not-neuron': 82753, 'neuron': 89062}
+=== materialization v1300 aibs_cell_info ===
+aibs_cell_info rows                                        144120
+  distinct id                                              144120
+  rows with pt_root_id != 0                                133969
+  broad_type                                               {'excitatory': 66388, '': 46739, 'nonneuron': 21976, 'inhibitory': 9017}
+  broad_type_source                                        {'baylor_log_reg_cell_type_coarse_v1': 53621, '': 46739, 'aibs_metamodel_celltypes_v661_corrections': 347, 'allen_v1_column_types_slanted_ref': 1352, 'aibs_metamodel_celltypes_v661': 41519, 'aibs_column_nonneuronal_ref': 542}
+  cell_type_source                                         {'aibs_metamodel_celltypes_v661': 91982, '': 49923, 'aibs_metamodel_celltypes_v661_corrections': 347, 'allen_v1_column_types_slanted_ref': 1333, 'aibs_column_nonneuronal_ref': 535}
+  non-neuronal cell_type                                   {'microglia': 2635, 'pericyte': 2780, 'OPC': 1663, 'astrocyte': 7851, 'oligo': 7035, 'error': 10, '': 2}
+  visual_area                                              {'V1': 90765, 'AL': 20859, 'RL': 31622, 'LM': 874}
+  axon_cleaned == t                                        1711
+  dendrite_cleaned == t                                    1853
+  axon_strategy                                            {'': 142267, 'partially_extended': 1447, 'none': 149, 'interareal': 130, 'fully_extended': 127}
+  distinct pt_root_id with axon_cleaned == t               1711

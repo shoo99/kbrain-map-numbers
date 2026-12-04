@@ -11,6 +11,7 @@ Usage: python h01_synapse_counts.py
 import gzip
 import io
 import json
+import time
 import urllib.request
 
 BUCKET = "https://storage.googleapis.com/storage/v1/b/h01-release/o?prefix=data/20210601/c3/tables/segments/counts"
@@ -27,13 +28,22 @@ while True:
         break
 exc = inh = rows = 0
 for k, n in enumerate(names, 1):
-    with urllib.request.urlopen(BASE + n) as r, gzip.GzipFile(fileobj=r) as g:
-        f = io.TextIOWrapper(g, encoding="utf-8")
-        head = f.readline().strip().split(",")
-        ie, ii = head.index("num_incoming_excitatory"), head.index("num_incoming_inhibitory")
-        for line in f:
-            p = line.split(",")
-            exc += int(p[ie]); inh += int(p[ii]); rows += 1
+    for attempt in range(5):  # a stalled download is retried from the start of that file
+        try:
+            e = i = c = 0
+            with urllib.request.urlopen(BASE + n, timeout=60) as r, gzip.GzipFile(fileobj=r) as g:
+                f = io.TextIOWrapper(g, encoding="utf-8")
+                head = f.readline().strip().split(",")
+                ie, ii = head.index("num_incoming_excitatory"), head.index("num_incoming_inhibitory")
+                for line in f:
+                    p = line.split(",")
+                    e += int(p[ie]); i += int(p[ii]); c += 1
+            break
+        except (OSError, EOFError) as err:
+            print("retry %s (%s)" % (n, err), flush=True); time.sleep(5)
+    else:
+        raise SystemExit("failed: " + n)
+    exc += e; inh += i; rows += c
     if k % 50 == 0:
         print("%d/%d files" % (k, len(names)), flush=True)
 tot = exc + inh
