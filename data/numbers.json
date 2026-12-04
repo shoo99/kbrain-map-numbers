@@ -512,7 +512,19 @@
   "caveat": "The labels name a projection class, but no axon was traced to the thalamus for this count: 18,132 of the 18,591 labels come from the AIBS model aibs_metamodel_celltypes_v661, \"a hierarchical classifier trained on features of the cell body and nucleus of cells\", and the release notes give no accuracy figure for telling IT from CT. A second label in the same table (mtype, from dendrite features) groups layer 6 cells differently and does not use the IT/CT names. Layer 6 CT cells are not the only cells labelled as sending axons out of the cerebrum: the table also labels 2,193 layer 5 ET (extratelencephalic) cells. About a third of all cells in the table (46,739 of 144,120) have no broad_type. One sample (mouse visual cortex).",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/EV2ZrlBEbnU",
   "date": "2026-12-03"
+ },
+ {
+  "id": "fly-descending-few",
+  "value": "0.8%",
+  "claim": "of the fruit-fly neurons in the Male CNS connectome are descending neurons, the cells that carry signals from the brain down to the nerve cord (1,314 of 164,606, about 1 in 125)",
+  "map": "male-cns",
+  "method": "Superclass tags in the public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property/info): 164,606 bodies carry a superclass tag; 1,314 are descending_neuron = 0.80% (ours). With the two small classes sensory_descending (12) and efferent_descending (4): 1,330 = 0.81%. A paper on the same dataset gives the same count in its abstract: \"the 1,314 descending neurons that carry brain commands to the ventral nerve cord\" (Ceballos et al. 2026, iScience 29:115624, doi:10.1016/j.isci.2026.115624). The neck these neurons pass through is described as \"both a physical and an information bottleneck connecting the brain and the ventral nerve cord\" (Stürner et al. 2025, Nature 643:158, doi:10.1038/s41586-025-08925-z, abstract). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-descending-few.py",
+  "caveat": "One male fly. Classes are the dataset's own tags; percentages are of tagged bodies (164,606), while the paper's abstract gives about 166,700 neurons. Neurons also run the other way through the neck (ascending), and 107 motor neurons tagged cb_motor sit in the brain itself, so descending neurons are the main, not the only, route from brain to body. In the video, the 4 pink cells are the descending neurons among 600 neurons picked at random for display.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-04"
  }
 ]
