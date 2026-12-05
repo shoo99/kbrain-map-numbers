@@ -1,0 +1,65 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/shoo99/kbrain-map-numbers/blob/main/schema/numbers.schema.json",
+ "title": "KBrain Map number cards (data/numbers.json)",
+ "description": "One card per number. value, claim, method and caveat are free text written for readers. provenance repeats, in fixed fields, only what the method text already states; fields the method text does not state are null.",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": ["id", "value", "claim", "map", "method", "caveat", "source", "post", "video", "date"],
+  "properties": {
+   "id": { "type": "string", "description": "Stable anchor: kbrain-map.org/numbers#<id>. Card scripts in scripts/ use the same name." },
+   "value": { "type": "string" },
+   "claim": { "type": "string" },
+   "map": { "type": "string", "enum": ["h01", "microns", "male-cns", "flywire"], "description": "Main dataset of the card." },
+   "method": { "type": "string" },
+   "caveat": { "type": "string" },
+   "source": { "type": "string", "enum": ["ours", "paper", "ours + paper"], "description": "ours = counted or measured by us from public files; paper = value taken from the paper." },
+   "post": { "type": ["string", "null"] },
+   "video": { "type": ["string", "null"] },
+   "date": { "type": "string", "description": "Date the card was first published (YYYY-MM-DD)." },
+   "provenance": {
+    "type": "object",
+    "required": ["datasets", "computed_by", "inputs", "script"],
+    "properties": {
+     "datasets": { "type": "array", "items": { "type": "string", "enum": ["H01", "MICrONS", "Male CNS"] } },
+     "computed_by": { "type": "string", "enum": ["ours", "paper", "ours + paper"], "description": "Same as source." },
+     "inputs": {
+      "type": "array",
+      "items": {
+       "oneOf": [
+        {
+         "type": "object",
+         "required": ["kind", "dataset", "file", "release"],
+         "properties": {
+          "kind": { "const": "public-file" },
+          "dataset": { "type": "string" },
+          "file": { "type": "string", "description": "File or table as named on the card. If the card does not name it, the text says so." },
+          "release": { "type": ["string", "null"], "description": "Release or version as stated on the card (e.g. materialization v1300, v1.0, c3); null if the card does not state it." }
+         },
+         "additionalProperties": false
+        },
+        {
+         "type": "object",
+         "required": ["kind", "dataset", "where", "version"],
+         "properties": {
+          "kind": { "const": "paper" },
+          "dataset": { "type": "string" },
+          "where": { "type": "array", "items": { "type": "string" }, "description": "Places in the paper named on the card: abstract, main text, Table Sx, Fig. x, Supplementary materials p. x." },
+          "version": { "type": ["string", "null"], "description": "Paper version the value was checked against, as stated on the card; null if not stated." },
+          "author_manuscript_pages": { "type": ["array", "null"], "items": { "type": "string" }, "description": "Page numbers the card cites from the PMC author manuscript." },
+          "page_note": { "type": ["string", "null"], "description": "The card's own sentence about which version its page numbers refer to, copied as written." }
+         },
+         "additionalProperties": false
+        }
+       ]
+      }
+     },
+     "script": { "type": ["string", "null"], "description": "Path of the public script in this repository that prints the value; null if none." }
+    },
+    "additionalProperties": false
+   }
+  },
+  "additionalProperties": false
+ }
+}

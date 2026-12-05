@@ -9,7 +9,28 @@
   "source": "ours",
   "post": "/blog/how-close-are-neurons-to-blood-vessels",
   "video": "https://youtu.be/uYrTVeGQK64",
-  "date": "2026-10-27"
+  "date": "2026-10-27",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "blood-vessel meshes",
+     "release": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "oligodendrocytes-vs-neurons",
@@ -21,7 +42,32 @@
   "source": "ours",
   "post": "/blog/most-common-cell-human-brain",
   "video": "https://youtu.be/s70lsNEgXRs",
-  "date": "2026-10-28"
+  "date": "2026-10-28",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S5"
+     ],
+     "version": null,
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "white-matter-oligodendrocytes",
@@ -33,7 +79,22 @@
   "source": "ours",
   "post": "/blog/most-common-cell-human-brain",
   "video": "https://youtu.be/s70lsNEgXRs",
-  "date": "2026-10-28"
+  "date": "2026-10-28",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    }
+   ],
+   "script": "scripts/white-matter-oligodendrocytes.py"
+  }
  },
  {
   "id": "synapses-per-mm3",
@@ -45,7 +106,29 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/Ip0s-Jpn56g",
-  "date": "2026-10-18"
+  "date": "2026-10-18",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "abstract",
+      "Supplementary materials p. 26"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": [
+      "2"
+     ],
+     "page_note": "Version check (2026-12-01): the same numbers appear in the published Science article (PDF marked \"Corrected 16 May 2024\"); page numbers above refer to the PMC author manuscript."
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "inhibition-near-soma",
@@ -57,7 +140,22 @@
   "source": "ours",
   "post": "/blog/which-h01-release-synapse-tables",
   "video": "https://youtu.be/JMuznQ0Bwyk",
-  "date": "2026-10-19"
+  "date": "2026-10-19",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "synapse tables",
+     "release": "20210601, 20210729"
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "whorled-axon",
@@ -69,7 +167,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/4AzgC7mkrrw",
-  "date": "2026-10-26"
+  "date": "2026-10-26",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "Neuroglancer gallery state 'axon_whorl' (meshes)",
+     "release": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "glia-on-neuron",
@@ -81,7 +194,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/hEb68DS5rRc",
-  "date": "2026-10-27"
+  "date": "2026-10-27",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "Neuroglancer gallery state 'parasitic_glial' (meshes)",
+     "release": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "fly-nerve-cord",
@@ -93,7 +221,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/uO9jlitobU4",
-  "date": "2026-10-26"
+  "date": "2026-10-26",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "fly-dopamine-neurons",
@@ -105,7 +248,22 @@
   "source": "ours",
   "post": "/blog/dopamine-not-pleasure-chemical",
   "video": "https://youtu.be/hrd570Xw5sQ",
-  "date": "2026-10-27"
+  "date": "2026-10-27",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "neurotransmitter predictions (file not named on the card)",
+     "release": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "fly-histamine-neurons",
@@ -117,7 +275,28 @@
   "source": "ours",
   "post": "/blog/why-allergy-pills-make-you-sleepy",
   "video": null,
-  "date": "2026-10-20"
+  "date": "2026-10-20",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/type_property",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-histamine-neurons.py"
+  }
  },
  {
   "id": "layer1-few-neurons",
@@ -129,7 +308,22 @@
   "source": "ours",
   "post": "/blog/layer-1-human-cortex",
   "video": "https://youtu.be/hyFBJNGu8MA",
-  "date": "2026-10-29"
+  "date": "2026-10-29",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    }
+   ],
+   "script": "scripts/layer1-few-neurons.py"
+  }
  },
  {
   "id": "layer1-astrocytes",
@@ -141,7 +335,32 @@
   "source": "ours",
   "post": "/blog/layer-1-human-cortex",
   "video": "https://youtu.be/msQhqdezDBY",
-  "date": "2026-10-30"
+  "date": "2026-10-30",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S4"
+     ],
+     "version": null,
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": "scripts/layer1-astrocytes.py"
+  }
  },
  {
   "id": "inhibitory-third",
@@ -153,7 +372,29 @@
   "source": "ours",
   "post": "/blog/inhibitory-neurons-human-cortex",
   "video": "https://youtu.be/aH22ciizBcU",
-  "date": "2026-10-31"
+  "date": "2026-10-31",
+  "provenance": {
+   "datasets": [
+    "H01",
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "cell table (file not named on the card)",
+     "release": null
+    }
+   ],
+   "script": "scripts/inhibitory-third.py"
+  }
  },
  {
   "id": "even-microglia-opc",
@@ -165,7 +406,26 @@
   "source": "paper",
   "post": "/blog/microglia-opc-evenly-spread",
   "video": "https://youtu.be/eFyP6Yy6TIo",
-  "date": "2026-11-01"
+  "date": "2026-11-01",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S6"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "white-matter-myelin",
@@ -177,7 +437,26 @@
   "source": "paper",
   "post": "/blog/why-is-white-matter-white",
   "video": "https://youtu.be/PrOVrQ8U7jE",
-  "date": "2026-11-01"
+  "date": "2026-11-01",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S4"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "cortex-mostly-wire",
@@ -189,7 +468,26 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/O9yX8XjjrbQ",
-  "date": "2026-11-02"
+  "date": "2026-11-02",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S4"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "most-crowded-layer",
@@ -201,7 +499,26 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/1xntz8AhVZo",
-  "date": "2026-11-03"
+  "date": "2026-11-03",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S6"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "stop-synapses-corrected",
@@ -213,7 +530,27 @@
   "source": "paper",
   "post": "/blog/correction-inhibitory-synapses-33-not-39",
   "video": "https://youtu.be/-OzPSXhHCbI",
-  "date": "2026-11-05"
+  "date": "2026-11-05",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text",
+      "Table S3"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "pyramidal-majority",
@@ -225,7 +562,32 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/XyEZzgrlBE4",
-  "date": "2026-11-06"
+  "date": "2026-11-06",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S5"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "vessel-cells-one-in-seven",
@@ -237,7 +599,26 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/_5Jh-bylnho",
-  "date": "2026-11-07"
+  "date": "2026-11-07",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S5"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "star-cells-rare",
@@ -249,7 +630,32 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/urNxitFrVUI",
-  "date": "2026-11-08"
+  "date": "2026-11-08",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S5"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "slices-5019",
@@ -261,7 +667,30 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/Jci5Kh7ByOI",
-  "date": "2026-11-09"
+  "date": "2026-11-09",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text",
+      "Table S10",
+      "Supplementary materials p. 2"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": [
+      "6"
+     ],
+     "page_note": "Page numbers above refer to the PMC author manuscript."
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "glia-neuron-layer2",
@@ -273,7 +702,33 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/nOqIvoyh2uo",
-  "date": "2026-11-10"
+  "date": "2026-11-10",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S6",
+      "Table S5"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "synapses-per-astrocyte",
@@ -285,7 +740,27 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/7q0nC8IOS7Q",
-  "date": "2026-11-11"
+  "date": "2026-11-11",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "abstract",
+      "Table S5"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "glia-per-neuron-human-mouse",
@@ -297,7 +772,29 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/FDt7YCpF-oI",
-  "date": "2026-11-13"
+  "date": "2026-11-13",
+  "provenance": {
+   "datasets": [
+    "MICrONS",
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/glia-per-neuron-human-mouse.py"
+  }
  },
  {
   "id": "mouse-basket-cells",
@@ -309,7 +806,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/BaK3Y3xe5uM",
-  "date": "2026-11-14"
+  "date": "2026-11-14",
+  "provenance": {
+   "datasets": [
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/mouse-basket-cells.py"
+  }
  },
  {
   "id": "mouse-nucleus-size",
@@ -321,7 +833,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/i9I_cfgicYw",
-  "date": "2026-11-15"
+  "date": "2026-11-15",
+  "provenance": {
+   "datasets": [
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/mouse-nucleus-size.py"
+  }
  },
  {
   "id": "strong-axon-inputs",
@@ -333,7 +860,30 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/zjAWiwBal28",
-  "date": "2026-11-16"
+  "date": "2026-11-16",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "abstract",
+      "main text",
+      "Table S8"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": [
+      "12"
+     ],
+     "page_note": "Version check (2026-12-01): the same numbers appear in the published Science article (PDF marked \"Corrected 16 May 2024\"); page numbers above refer to the PMC author manuscript."
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "layers-from-clusters",
@@ -345,7 +895,32 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/gps_we8a7Fs",
-  "date": "2026-11-17"
+  "date": "2026-11-17",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Supplementary materials pp. 26–27"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "proofread-by-hand",
@@ -357,7 +932,34 @@
   "source": "ours + paper",
   "post": null,
   "video": "https://youtu.be/-7QY5hGppiY",
-  "date": "2026-11-18"
+  "date": "2026-11-18",
+  "provenance": {
+   "datasets": [
+    "MICrONS",
+    "H01"
+   ],
+   "computed_by": "ours + paper",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S5",
+      "Supplementary materials p. 17"
+     ],
+     "version": null,
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": "scripts/proofread-by-hand.py"
+  }
  },
  {
   "id": "spines-cut-off",
@@ -369,7 +971,29 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/Ag2Kfn9R3zI",
-  "date": "2026-11-19"
+  "date": "2026-11-19",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text",
+      "Supplementary materials p. 18"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": [
+      "6"
+     ],
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "not-a-cube",
@@ -381,7 +1005,28 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/D2faSbdoNDU",
-  "date": "2026-11-20"
+  "date": "2026-11-20",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": [
+      "5"
+     ],
+     "page_note": "Version check (2026-12-01): the same numbers appear in the published Science article (PDF marked \"Corrected 16 May 2024\"); page numbers above refer to the PMC author manuscript."
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "not-all-v1",
@@ -393,7 +1038,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/xD_R-HqTcPU",
-  "date": "2026-11-21"
+  "date": "2026-11-21",
+  "provenance": {
+   "datasets": [
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/not-all-v1.py"
+  }
  },
  {
   "id": "inputs-on-dendrites",
@@ -405,7 +1065,31 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/20B408L383w",
-  "date": "2026-11-22"
+  "date": "2026-11-22",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text",
+      "Table S4",
+      "Fig. 5",
+      "Supplementary materials p. 24"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": [
+      "7"
+     ],
+     "page_note": "Version check (2026-12-01): the same numbers appear in the published Science article (PDF marked \"Corrected 16 May 2024\"); page numbers above refer to the PMC author manuscript."
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "layer1-mostly-inhibitory",
@@ -417,7 +1101,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/TpDr2w-Smhs",
-  "date": "2026-11-24"
+  "date": "2026-11-24",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": "c3"
+    }
+   ],
+   "script": "scripts/layer1-few-neurons.py"
+  }
  },
  {
   "id": "layer5-et-biggest-nuclei",
@@ -429,7 +1128,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/EI5zrnAY52o",
-  "date": "2026-11-25"
+  "date": "2026-11-25",
+  "provenance": {
+   "datasets": [
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/layer5-et-biggest-nuclei.py"
+  }
  },
  {
   "id": "bloodless-bridges",
@@ -441,7 +1155,29 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/P-lD1XeKhK0",
-  "date": "2026-11-26"
+  "date": "2026-11-26",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text",
+      "Fig. 4B"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": [
+      "10"
+     ],
+     "page_note": "Version check (2026-12-01): the same numbers appear in the published Science article (PDF marked \"Corrected 16 May 2024\"); page numbers above refer to the PMC author manuscript."
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "most-common-glia",
@@ -453,7 +1189,29 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/xAfzqihtC_E",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "provenance": {
+   "datasets": [
+    "MICrONS",
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": "c3"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/most-common-glia.py"
+  }
  },
  {
   "id": "white-matter-neurons",
@@ -465,7 +1223,32 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/jtwAAJmyGm8",
-  "date": "2026-11-28"
+  "date": "2026-11-28",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": "c3"
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S6"
+     ],
+     "version": null,
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": "scripts/white-matter-neurons.py"
+  }
  },
  {
   "id": "mirror-triangular-cells",
@@ -477,7 +1260,29 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/SNC214bNOx4",
-  "date": "2026-11-29"
+  "date": "2026-11-29",
+  "provenance": {
+   "datasets": [
+    "H01"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text",
+      "Fig. 6"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": [
+      "11"
+     ],
+     "page_note": "Version check (2026-12-01): the same numbers appear in the published Science article (PDF marked \"Corrected 16 May 2024\"); page numbers above refer to the PMC author manuscript."
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "fly-optic-lobes",
@@ -489,7 +1294,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/gUOvtLpf19c",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-optic-lobes.py"
+  }
  },
  {
   "id": "microglia-vs-opc",
@@ -501,7 +1321,35 @@
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/4MvZXSnmJsk",
-  "date": "2026-12-01"
+  "date": "2026-12-01",
+  "provenance": {
+   "datasets": [
+    "H01",
+    "MICrONS"
+   ],
+   "computed_by": "paper",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text",
+      "Fig. 4G",
+      "Fig. S6"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": null
+  }
  },
  {
   "id": "layer6-ct-minority",
@@ -513,7 +1361,22 @@
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/EV2ZrlBEbnU",
-  "date": "2026-12-03"
+  "date": "2026-12-03",
+  "provenance": {
+   "datasets": [
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/layer6-ct-minority.py"
+  }
  },
  {
   "id": "fly-descending-few",
@@ -525,6 +1388,21 @@
   "source": "ours",
   "post": null,
   "video": null,
-  "date": "2026-12-04"
+  "date": "2026-12-04",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-descending-few.py"
+  }
  }
 ]

@@ -12,6 +12,7 @@ The same numbers are shown at **https://kbrain-map.org/numbers**, and many are e
 |---|---|
 | `data/numbers.json` | All cards, one object per number (snapshot of the live list) |
 | `scripts/` | Scripts that recompute card values from the public data (being added) |
+| `schema/numbers.schema.json` | JSON Schema of the cards, including the `provenance` field |
 | `CITATION.cff` | How to cite this repository |
 | `CORRECTIONS.md` | Every correction to a published card, and every error that reached the public |
 
@@ -28,6 +29,7 @@ The same numbers are shown at **https://kbrain-map.org/numbers**, and many are e
 | `source` | `paper` = read from the dataset's publication; `ours` = computed by us from released data; `ours + paper` = a value of ours combined with a paper value |
 | `post`, `video` | Linked write-up and short video, if any |
 | `date` | Date the number was first measured or the card first written; not updated when a card is corrected (see `CORRECTIONS.md` and the git history) |
+| `provenance` | The sources named in `method`, in fixed fields: datasets, each public file with its release (e.g. `materialization v1300`, `v1.0`), each place in the paper (table, figure, page) with the paper version, and the script path. It only repeats what `method` states; anything `method` does not state is `null`. Added 2026-12-05 |
 
 ## Rules we follow
 
