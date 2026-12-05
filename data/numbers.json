@@ -1387,7 +1387,7 @@
   "caveat": "One male fly. Classes are the dataset's own tags; percentages are of tagged bodies (164,606), while the paper's abstract gives about 166,700 neurons. Neurons also run the other way through the neck (ascending), and 107 motor neurons tagged cb_motor sit in the brain itself, so descending neurons are the main, not the only, route from brain to body. In the video, the 4 pink cells are the descending neurons among 600 neurons picked at random for display.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/U7Jx0ap1QW4",
   "date": "2026-12-04",
   "provenance": {
    "datasets": [
@@ -1403,6 +1403,50 @@
     }
    ],
    "script": "scripts/fly-descending-few.py"
+  }
+ },
+ {
+  "id": "unlabelled-cells",
+  "value": "32% vs 1.4%",
+  "claim": "of the cells in the public cell tables have no class label: about 1 in 3 nuclei in this mouse visual cortex map (MICrONS) vs 1.4% of the cells in this human cortex sample (H01)",
+  "map": "microns",
+  "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv), 144,120 nuclei; broad_type is blank for 46,739 = 32.4% (ours). The other 97,381 labels come from broad_type_source baylor_log_reg_cell_type_coarse_v1 (55.1%) and aibs_metamodel_celltypes_v661 (42.6%), both computer models; hand-typed sources (allen_v1_column_types_slanted_ref, aibs_column_nonneuronal_ref) 2.0%; corrections 0.4%. Human: H01 somas.csv, 49,379 cells; celltype UNKNOWN 692 = 1.4% (ours); another 868 are UNCLASSIFIED_NEURON (a neuron whose type is not given), 1.8%. H01 cell types were assigned by hand (Table S5, \"Manual counts of all cells in H01\", in the published Science article's Supplementary Materials, Science 384:eadk4858, PDF marked \"Corrected 16 May 2024\"). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/unlabelled-cells.py",
+  "caveat": "One sample each, from different brain areas, and the two tables were built differently, so this compares two tables, not two species. The mouse table does not say why a nucleus is blank; the blank nuclei are small (median nuc_volume 84 vs 278 for excitatory neurons and 110 for non-neurons), but size alone does not tell what they are. The human paper's Table S5 (published Supplementary Materials) counts 678 unclassified cells, 14 fewer than the 692 UNKNOWN rows in the public somas.csv; we have not found the source of the difference. somas.csv does not list the endothelial cells and pericytes that Table S5 counts separately.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-05",
+  "provenance": {
+   "datasets": [
+    "MICrONS",
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "Table S5"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": "scripts/unlabelled-cells.py"
   }
  }
 ]
