@@ -216,8 +216,8 @@
   "value": "22,196 of 164,606",
   "claim": "fruit-fly neurons (about 1 in 7) are wired into the nerve cord, in the Male CNS connectome of one male fly",
   "map": "male-cns",
-  "method": "Superclass tags in the Janelia Male CNS segment properties (nerve-cord classes + ascending neurons). Independent check: MANC ~23,500 incl. 1,328 descending → ~22,200.",
-  "caveat": "Only neurons with a superclass tag counted. The paper's abstract gives about 166,700 neurons; the public v1.0 superclass tags cover 164,606 bodies (463 more have no tag), and we have not found the source of the difference.",
+  "method": "Superclass tags in the public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property/info): nerve-cord classes (vnc_*) 20,350 + ascending_neuron 1,846 = 22,196 of 164,606 tagged bodies (ours; recounted 2026-12-06 with the same result). Independent check: MANC ~23,500 incl. 1,328 descending → ~22,200.",
+  "caveat": "Only neurons with a superclass tag counted. The paper's abstract gives about 166,700 neurons. The release's body-annotations table (v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather) has exactly 166,700 bodies with a superclass, but the segment-property files we count list only the 165,122 bodies with status \"Traced\" (164,606 of them with a superclass). Of the 2,094 neurons not marked Traced, 1,983 are R1-R6 photoreceptors of the eyes with the label \"Out of scope\" (our count, 2026-12-06; script repro/malecns/recount_neurons_types.py). Counted against all 166,700, the nerve-cord share is 13.3% instead of 13.5%.",
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/uO9jlitobU4",
@@ -232,7 +232,7 @@
      "kind": "public-file",
      "dataset": "Male CNS",
      "file": "segmentation/tags_property",
-     "release": null
+     "release": "v1.0"
     }
    ],
    "script": null
@@ -1290,7 +1290,7 @@
   "claim": "of the fruit-fly neurons in the Male CNS connectome are optic-lobe neurons (89,390 of 164,606); the central brain holds about 1 in 5 (32,160)",
   "map": "male-cns",
   "method": "Superclass tags in the public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property/info): 164,606 bodies carry a superclass tag (463 do not and are left out). ol_intrinsic 89,390 (54.3%), cb_intrinsic 32,160 (19.5%), vnc_intrinsic 13,151 (8.0%), visual_projection 9,201 (5.6%), vnc_sensory 6,365, cb_sensory 4,868, ol_sensory 4,114, and 19 smaller classes (ours). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-optic-lobes.py",
-  "caveat": "One male fly. Classes are the dataset's own tags; \"optic-lobe neurons\" here means the ol_intrinsic class only (ol_sensory, visual_projection and visual_centrifugal are counted separately). Percentages are of tagged bodies, not of every segment. The paper's abstract gives about 166,700 neurons; the public v1.0 superclass tags cover 164,606 bodies (463 more have no tag), and we have not found the source of the difference.",
+  "caveat": "One male fly. Classes are the dataset's own tags; \"optic-lobe neurons\" here means the ol_intrinsic class only (ol_sensory, visual_projection and visual_centrifugal are counted separately). Percentages are of tagged bodies, not of every segment. The paper's abstract gives about 166,700 neurons. The release's body-annotations table (v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather) has exactly 166,700 bodies with a superclass, but the segment-property files we count list only the 165,122 bodies with status \"Traced\" (164,606 of them with a superclass). Of the 2,094 neurons not marked Traced, 1,983 are R1-R6 photoreceptors of the eyes with the label \"Out of scope\" (our count, 2026-12-06; script repro/malecns/recount_neurons_types.py). Counted against all 166,700, ol_intrinsic is 53.6% instead of 54.3%.",
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/gUOvtLpf19c",
@@ -1317,7 +1317,7 @@
   "claim": "cells predicted to be microglia vs OPCs in this human cortex sample, about 3 to 2; another 2,102 look-alike cells could not be classified, enough to change the order",
   "map": "h01",
   "method": "Published Science article (PDF marked \"Corrected 16 May 2024\"), main text, cell census: \"Because of the similar morphologies of OPCs and microglia, a self-supervised machine learning approach (SegCLR) was used to distinguish these types ..., with 2517 cells predicted to be microglia, 1626 predicted to be OPCs, and 2102 that were unclassified (Fig. 4G and fig. S6).\" Paper values; our arithmetic: 2517 / 1626 = 1.55; unclassified 2102 of 6245 = 34%. Mouse cross-check (ours): MICrONS cell table aibs_cell_info (v1300), cell_type microglia 2,635 and OPC 1,663 (1.58), mostly model-predicted.",
-  "caveat": "Classes are a model's predictions, not checked cell by cell. The unclassified group (2,102) is larger than the gap between the two classes (891), so the order is not settled. The Fig. 4G legend gives 6,702 cell bodies of microglia and OPCs, which does not equal 2,517 + 1,626 + 2,102 = 6,245; we have not found why. One sample (human temporal cortex, epilepsy surgery). The public somas.csv keeps microglia and OPCs under one label (MG_OPC).",
+  "caveat": "Classes are a model's predictions, not checked cell by cell. The unclassified group (2,102) is larger than the gap between the two classes (891), so the order is not settled. The Fig. 4G legend gives 6,702 cell bodies of microglia and OPCs, which does not equal 2,517 + 1,626 + 2,102 = 6,245. 6,702 equals the hand counts in Table S5 of the published Supplementary Materials, microglia/OPC 6,536 + C-shaped microglia/OPC 166, so the figure is consistent with showing all hand-counted microglia and OPCs, while the SegCLR groups add up to 457 fewer; the paper does not say which cells were left out of the SegCLR analysis (our arithmetic, 2026-12-06). One sample (human temporal cortex, epilepsy surgery). The public somas.csv keeps microglia and OPCs under one label (MG_OPC).",
   "source": "paper",
   "post": null,
   "video": "https://youtu.be/4MvZXSnmJsk",
