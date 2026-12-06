@@ -1414,7 +1414,7 @@
   "caveat": "One sample each, from different brain areas, and the two tables were built differently, so this compares two tables, not two species. The mouse table does not say why a nucleus is blank; the blank nuclei are small (median nuc_volume 84 vs 278 for excitatory neurons and 110 for non-neurons), but size alone does not tell what they are. The human paper's Table S5 (published Supplementary Materials) counts 678 unclassified cells, 14 fewer than the 692 UNKNOWN rows in the public somas.csv; we have not found the source of the difference. somas.csv does not list the endothelial cells and pericytes that Table S5 counts separately.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/bJ3VxosKIkY",
   "date": "2026-12-05",
   "provenance": {
    "datasets": [
@@ -1447,6 +1447,40 @@
     }
    ],
    "script": "scripts/unlabelled-cells.py"
+  }
+ },
+ {
+  "id": "layer4-not-most",
+  "value": "3rd of 4",
+  "claim": "is where layer 4, the input layer, ranks by number of excitatory cells in this mouse visual cortex map: 14,767 labelled layer 4, after layer 2/3 (19,744) and layer 6 (18,591)",
+  "map": "microns",
+  "method": "MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv). Neurons (broad_type excitatory or inhibitory) by cell_type: 23P 19,744 (30.8%), 6P-IT + 6P-CT + 6P-U 18,591 (29.0%), 4P 14,767 (23.0%), 5P-IT + 5P-ET + 5P-NP 11,096 (17.3%); total 64,198 (counts ours). Label names from the MICrONS release notes (version 795): 23P \"Layer 2/3 cells\", 4P \"Layer 4 cells\", all excitatory. Human comparison (ours): H01 somas.csv, PYRAMIDAL + SPINY_ATYPICAL + SPINY_STELLATE by layer: layers 2 + 3 4,625 (layer 2 alone 2,952) vs layer 4 2,622. Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer4-not-most.py",
+  "caveat": "Counts inside one mapped volume, not densities: they depend on how thick each layer is and how much of it lies in the volume. Most labels are model predictions from the cell body and nucleus, not traced by hand. One sample (mouse visual cortex); the human sample is a different brain area. Layer 2/3 is counted as one label in the mouse table but as two layers in the human table.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-06",
+  "provenance": {
+   "datasets": [
+    "MICrONS",
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/layer4-not-most.py"
   }
  }
 ]
