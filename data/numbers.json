@@ -1458,7 +1458,7 @@
   "caveat": "Counts inside one mapped volume, not densities: they depend on how thick each layer is and how much of it lies in the volume. Most labels are model predictions from the cell body and nucleus, not traced by hand. One sample (mouse visual cortex); the human sample is a different brain area. Layer 2/3 is counted as one label in the mouse table but as two layers in the human table.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/cHBHYbAsTsM",
   "date": "2026-12-06",
   "provenance": {
    "datasets": [
@@ -1481,6 +1481,33 @@
     }
    ],
    "script": "scripts/layer4-not-most.py"
+  }
+ },
+ {
+  "id": "fly-neuron-pairs",
+  "value": "45%",
+  "claim": "of the neuron types in the Male CNS connectome of one male fruit fly are exactly one pair, one neuron on the left and one on the right (5,246 of 11,751 types); those pairs hold 6% of the neurons",
+  "map": "male-cns",
+  "method": "Public Janelia Male CNS v1.0 body-annotation table (gs://flyem-male-cns/v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather). Neuron = body with a non-empty superclass (166,700); type = distinct non-empty type name (11,751 types on 164,506 neurons); side = column somaSide. Types with exactly one neuron with somaSide L and one with R: 5,246 = 44.6% (ours); 3 to 9 neurons 4,806 (40.9%); 10 to 99 neurons 1,089 (9.3%); 100 or more 180 (1.5%); other types with 1 or 2 neurons 430 (3.7%). Neurons in the one-pair types: 10,492 of 164,506 = 6.4% (ours). Largest type: R1-R6 photoreceptors, 3,377 neurons. Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-neuron-pairs.py",
+  "caveat": "One male fly. Types are the dataset's own names; some names are placeholders (for example names containing \"unclear\" or \"TBD\"). The paper's abstract gives 11,710 neuron types; counting distinct type names in the public v1.0 table gives 11,751, and we found no rule that gives 11,710 (our recount, repro/malecns). A type with one neuron per side can still be a group that other studies split or merge differently.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-07",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/body-annotations (Feather)",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-neuron-pairs.py"
   }
  }
 ]
