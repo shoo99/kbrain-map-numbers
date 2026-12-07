@@ -40,6 +40,8 @@ for s in sides.values():
 for k in ["exactly one left + one right neuron", "3 to 9 neurons", "10 to 99 neurons",
           "100 or more neurons", "1 or 2 neurons, not a left-right pair"]:
     print("  %-40s %6d  %4.1f%%" % (k, bins[k], 100 * bins[k] / n_types))
+lr = bins["exactly one left + one right neuron"]
+print("neurons in those left-right pair types: %d of %d typed neurons = %.1f%%" % (2 * lr, len(typed), 100 * 2 * lr / len(typed)))
 two = [s for s in sides.values() if len(s) == 2]
 print("types with exactly 2 neurons: %d, of which one left + one right: %d" % (len(two), bins["exactly one left + one right neuron"]))
 print("largest types:", ", ".join("%s %d" % (t, len(s)) for t, s in sorted(sides.items(), key=lambda x: -len(x[1]))[:3]))
