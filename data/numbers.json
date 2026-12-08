@@ -1492,7 +1492,7 @@
   "caveat": "One male fly. Types are the dataset's own names; some names are placeholders (for example names containing \"unclear\" or \"TBD\"). The paper's abstract gives 11,710 neuron types; counting distinct type names in the public v1.0 table gives 11,751, and we found no rule that gives 11,710 (our recount, repro/malecns). A type with one neuron per side can still be a group that other studies split or merge differently.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/TBPbu8uxtuM",
   "date": "2026-12-07",
   "provenance": {
    "datasets": [
@@ -1508,6 +1508,33 @@
     }
    ],
    "script": "scripts/fly-neuron-pairs.py"
+  }
+ },
+ {
+  "id": "fly-acetylcholine",
+  "value": "63%",
+  "claim": "of the neurons in the Male CNS connectome of one male fruit fly are predicted to use acetylcholine as their transmitter (103,692 of 164,606)",
+  "map": "male-cns",
+  "method": "Tag consensusNt in the public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property/info), counted over the 164,606 bodies with a superclass tag: acetylcholine 103,692 (63.0%), glutamate 29,295 (17.8%), gaba 22,051 (13.4%), histamine 5,904 (3.6%), unclear 2,957 (1.8%), dopamine 392, octopamine 101, serotonin 48, no tag 166 (counts ours). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-acetylcholine.py",
+  "caveat": "Predicted, not measured chemically: consensusNt is the release's predicted transmitter, and the release does not explain in that file how the prediction was made. One male fly. Percentages are of bodies with a superclass tag (164,606); the paper counts 166,700 neurons, most of the difference being photoreceptors not marked Traced (see fly-optic-lobes). The dopamine count here (392) is not the same as the 390 named dopamine neurons of fly-dopamine-neurons, which uses named cell types.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-08",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-acetylcholine.py"
   }
  }
 ]
