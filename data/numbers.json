@@ -1519,7 +1519,7 @@
   "caveat": "Predicted, not measured chemically: consensusNt is the release's predicted transmitter, and the release does not explain in that file how the prediction was made. One male fly. Percentages are of bodies with a superclass tag (164,606); the paper counts 166,700 neurons, most of the difference being photoreceptors not marked Traced (see fly-optic-lobes). The dopamine count here (392) is not the same as the 390 named dopamine neurons of fly-dopamine-neurons, which uses named cell types.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/bCv_G2puj5U",
   "date": "2026-12-08",
   "provenance": {
    "datasets": [
