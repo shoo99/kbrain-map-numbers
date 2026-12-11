@@ -37,7 +37,7 @@
   "value": "20,139 vs 16,087",
   "claim": "oligodendrocytes outnumber neurons in this human cortex sample",
   "map": "h01",
-  "method": "Cell types in H01 somas.csv (our count); matches the paper's Table S5 exactly.",
+  "method": "Cell types in H01 somas.csv (c3), whole volume: OLIGO 20,139; neurons (PYRAMIDAL, SPINY_ATYPICAL, SPINY_STELLATE, INTERNEURON, UNCLASSIFIED_NEURON) 16,087 (our count); matches the paper's Table S5 exactly. Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/oligodendrocytes-vs-neurons.py",
   "caveat": "Driven by the white matter in the sample: in the grey-matter layers alone neurons outnumber oligodendrocytes (15,005 vs 9,350).",
   "source": "ours",
   "post": "/blog/most-common-cell-human-brain",
@@ -53,7 +53,7 @@
      "kind": "public-file",
      "dataset": "H01",
      "file": "somas.csv",
-     "release": null
+     "release": "c3"
     },
     {
      "kind": "paper",
@@ -66,7 +66,7 @@
      "page_note": null
     }
    ],
-   "script": null
+   "script": "scripts/oligodendrocytes-vs-neurons.py"
   }
  },
  {
@@ -216,7 +216,7 @@
   "value": "22,196 of 164,606",
   "claim": "fruit-fly neurons (about 1 in 7) are wired into the nerve cord, in the Male CNS connectome of one male fly",
   "map": "male-cns",
-  "method": "Superclass tags in the public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property/info): nerve-cord classes (vnc_*) 20,350 + ascending_neuron 1,846 = 22,196 of 164,606 tagged bodies (ours; recounted 2026-12-06 with the same result). Independent check: MANC ~23,500 incl. 1,328 descending → ~22,200.",
+  "method": "Superclass tags in the public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property/info): nerve-cord classes (vnc_*) 20,350 + ascending_neuron 1,846 = 22,196 of 164,606 tagged bodies (ours; recounted 2026-12-06 with the same result). Independent check: MANC ~23,500 incl. 1,328 descending → ~22,200. Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-nerve-cord.py",
   "caveat": "Only neurons with a superclass tag counted. The paper's abstract gives about 166,700 neurons. The release's body-annotations table (v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather) has exactly 166,700 bodies with a superclass, but the segment-property files we count list only the 165,122 bodies with status \"Traced\" (164,606 of them with a superclass). Of the 2,094 neurons not marked Traced, 1,983 are R1-R6 photoreceptors of the eyes with the label \"Out of scope\" (our count, 2026-12-06; script repro/malecns/recount_neurons_types.py). Counted against all 166,700, the nerve-cord share is 13.3% instead of 13.5%.",
   "source": "ours",
   "post": null,
@@ -235,7 +235,7 @@
      "release": "v1.0"
     }
    ],
-   "script": null
+   "script": "scripts/fly-nerve-cord.py"
   }
  },
  {
@@ -243,7 +243,7 @@
   "value": "390",
   "claim": "predicted dopamine neurons in the Male CNS connectome of one male fruit fly",
   "map": "male-cns",
-  "method": "Neurotransmitter predictions of named cell types; all 390 are named neurons, together making 803,309 output synapses.",
+  "method": "consensusNt tag dopamine in the public Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property): 392 bodies, of which the 2 DPM neurons are left out because experiments tie them to other transmitters (serotonin, Lee et al. 2011; GABA, Haynes et al. 2015) = 390, all with a cell type; their output synapses (syn_downstream in numeric_properties) 803,309 (860,301 with DPM) (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-dopamine-neurons.py",
   "caveat": "Transmitter identity is predicted from EM, not measured chemically.",
   "source": "ours",
   "post": "/blog/dopamine-not-pleasure-chemical",
@@ -258,11 +258,11 @@
     {
      "kind": "public-file",
      "dataset": "Male CNS",
-     "file": "neurotransmitter predictions (file not named on the card)",
-     "release": null
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
     }
    ],
-   "script": null
+   "script": "scripts/fly-dopamine-neurons.py"
   }
  },
  {
