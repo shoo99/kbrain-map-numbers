@@ -6,18 +6,30 @@ MICrONS (mouse visual cortex): aibs_cell_info, materialization v1300.
   MICrONS Consortium 2025, Nature 640:435. The table has no header row;
   column names come from aibs_cell_info_header.csv in the same folder.
 
+Male CNS (fruit fly): segment-properties files under
+  gs://flyem-male-cns/v1.0/segmentation/<name>/info, Berg et al. 2026, Cell, CC BY.
+
 Python 3 standard library only. Files are kept in a cache folder
 (first command-line argument, default ./cache).
+
+Every downloaded file is checked against the SHA-256 pinned in checksums.json
+(same folder as this file). A file whose hash differs stops the script: the
+public file has changed since the card was counted, so the card may not apply to it.
 """
 import csv
 import gzip
+import hashlib
 import io
+import json
 import os
 import sys
 import urllib.request
 
 H01_SOMAS = "https://storage.googleapis.com/h01-release/data/20210601/c3/tables/somas.csv"
 MICRONS = "https://storage.googleapis.com/mat_dbs/public/minnie65_phase3_v1/v1300/"
+
+MCNS = "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/"
+CHECKSUMS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "checksums.json")
 
 H01_NEURONS = {"PYRAMIDAL", "SPINY_ATYPICAL", "SPINY_STELLATE", "INTERNEURON",
                "UNCLASSIFIED_NEURON"}
@@ -30,13 +42,44 @@ def cache_dir():
     return d
 
 
-def fetch(url):
-    path = os.path.join(cache_dir(), url.rsplit("/", 1)[1])
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def _pinned():
+    if not os.path.exists(CHECKSUMS):
+        return {}
+    with open(CHECKSUMS, encoding="utf-8") as f:
+        return json.load(f)["files"]
+
+
+def fetch(url, name=None):
+    """Download url once into the cache (as name, default its last path part) and check its SHA-256."""
+    name = name or url.rsplit("/", 1)[1]
+    path = os.path.join(cache_dir(), name)
     if not os.path.exists(path):
         print("downloading", url, file=sys.stderr)
         urllib.request.urlretrieve(url, path + ".part")
         os.replace(path + ".part", path)
+    pinned = _pinned().get(name)
+    got = sha256(path)
+    if pinned is None:
+        print("note: no pinned checksum for %s (sha256 %s)" % (name, got), file=sys.stderr)
+    elif got != pinned["sha256"]:
+        sys.exit("checksum mismatch for %s: got %s, pinned %s (%s). The public file has changed "
+                 "since the cards were counted; delete the cached copy only if you mean to recount."
+                 % (name, got, pinned["sha256"], pinned["url"]))
     return path
+
+
+def mcns_load(name):
+    """Male CNS v1.0 segment properties <name>/info (cached as mcns_<name>.json): the "inline" block."""
+    with open(fetch(MCNS + name + "/info", "mcns_" + name + ".json"), encoding="utf-8") as f:
+        return json.load(f)["inline"]
 
 
 def h01_somas():

@@ -13,20 +13,7 @@ import json
 import os
 import sys
 import urllib.request
-from _tables import cache_dir
-
-BASE = "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/"
-
-
-def load(name):
-    """Download <name>/info once (cached as mcns_<name>.json) and return its inline block."""
-    path = os.path.join(cache_dir(), "mcns_" + name + ".json")
-    if not os.path.exists(path):
-        print("downloading", BASE + name + "/info", file=sys.stderr)
-        urllib.request.urlretrieve(BASE + name + "/info", path + ".part")
-        os.replace(path + ".part", path)
-    with open(path, encoding="utf-8") as f:
-        return json.load(f)["inline"]
+from _tables import mcns_load as load
 
 
 P = load("tags_property")["properties"][0]

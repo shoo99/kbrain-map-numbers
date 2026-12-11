@@ -1,0 +1,42 @@
+{
+ "note": "SHA-256 of every public file the card scripts read, downloaded fresh on 2026-12-11. identical_copy_since = earliest local copy with the same hash (the cards were counted on these files). _tables.fetch() stops if a download differs.",
+ "checked": "2026-12-11",
+ "files": {
+  "somas.csv": {
+   "url": "https://storage.googleapis.com/h01-release/data/20210601/c3/tables/somas.csv",
+   "sha256": "cc38c8670bbeb3d61f58af44a529392111a59196ca0b9e0f74849b0afe1ffaff",
+   "bytes": 6258384,
+   "identical_copy_since": "2026-12-03"
+  },
+  "aibs_cell_info.csv.gz": {
+   "url": "https://storage.googleapis.com/mat_dbs/public/minnie65_phase3_v1/v1300/aibs_cell_info.csv.gz",
+   "sha256": "d5d2421dc99f5bf8e821ca0bcffa3507c5db77236f6d116ae3176eeffad0baf5",
+   "bytes": 5992153,
+   "identical_copy_since": "2026-12-03"
+  },
+  "aibs_cell_info_header.csv": {
+   "url": "https://storage.googleapis.com/mat_dbs/public/minnie65_phase3_v1/v1300/aibs_cell_info_header.csv",
+   "sha256": "6ad42d607d1d8c5f4213092f25e8b6d84c1b333f900b63cf98aa6a380bbbe788",
+   "bytes": 354,
+   "identical_copy_since": "2026-12-03"
+  },
+  "mcns_tags_property.json": {
+   "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/tags_property/info",
+   "sha256": "64f6dd80b1f647a025d278a9f8302715ba92e572b493b1ee73b149649129aeb1",
+   "bytes": 4915532,
+   "identical_copy_since": "2026-10-17"
+  },
+  "mcns_type_property.json": {
+   "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/type_property/info",
+   "sha256": "4734f63bacdcd6d789a74fbd53885a217bcce3b8099b95a9a2455a010835110c",
+   "bytes": 3019896,
+   "identical_copy_since": "2026-09-30"
+  },
+  "mcns_numeric_properties.json": {
+   "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/numeric_properties/info",
+   "sha256": "0afcfbb1ea45d42583e4ce3ab673a74fd8c1ca3e871a56a206cedefc6094389f",
+   "bytes": 5027942,
+   "identical_copy_since": "2026-12-11"
+  }
+ }
+}

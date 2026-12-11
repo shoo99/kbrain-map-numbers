@@ -34,6 +34,7 @@ import io
 import os
 import sys
 import urllib.request
+from _tables import fetch as _fetch
 
 H01_SOMAS = "https://storage.googleapis.com/h01-release/data/20210601/c3/tables/somas.csv"
 MICRONS = "https://storage.googleapis.com/mat_dbs/public/minnie65_phase3_v1/v1300/"
@@ -48,13 +49,8 @@ MOUSE_GLIA = {"astrocyte", "oligo", "microglia", "OPC"}
 
 
 def fetch(url, cache):
-    path = os.path.join(cache, url.rsplit("/", 1)[1])
-    if not os.path.exists(path):
-        print("downloading", url, file=sys.stderr)
-        tmp = path + ".part"
-        urllib.request.urlretrieve(url, tmp)
-        os.replace(tmp, path)
-    return path
+    """Shared download with the pinned SHA-256 check (cache folder comes from the command line)."""
+    return _fetch(url)
 
 
 def human(cache):
