@@ -1,0 +1,2717 @@
+{
+ "bucket_prefix": "gs://h01-release/data/20210601/c3/tables/segments/counts",
+ "files": [
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000000.csv.gz",
+   "size": 8697260,
+   "md5": "hKzxM0q4oTXWRrcag3gmxQ==",
+   "generation": "1629744793292111"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000001.csv.gz",
+   "size": 9811186,
+   "md5": "hHYETL4aYfwG8BihlxF9NQ==",
+   "generation": "1629744793328480"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000002.csv.gz",
+   "size": 10011722,
+   "md5": "MpncQHtja5bFVPFugnBn/g==",
+   "generation": "1629744793234797"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000003.csv.gz",
+   "size": 8082033,
+   "md5": "EGlCVmWV156e+SwdDOoF6A==",
+   "generation": "1629744793257512"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000004.csv.gz",
+   "size": 9178813,
+   "md5": "GpWbmnmpK6CGOlVlzA/g2Q==",
+   "generation": "1629744793201284"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000005.csv.gz",
+   "size": 10692595,
+   "md5": "3oCEHDqxHV/IHrsmcRSGLg==",
+   "generation": "1629744793474586"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000006.csv.gz",
+   "size": 7072727,
+   "md5": "wHgup7w2rHRh7DUB7ymnKw==",
+   "generation": "1629744793274502"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000007.csv.gz",
+   "size": 8951608,
+   "md5": "XkfYJziO2GurqNgTQx7RjQ==",
+   "generation": "1629744793368045"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000008.csv.gz",
+   "size": 8666719,
+   "md5": "dutysCaGuGy/dkQHAxMY0w==",
+   "generation": "1629744793289905"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000009.csv.gz",
+   "size": 10197354,
+   "md5": "CLBwqpF1jAprYo6NuagGsA==",
+   "generation": "1629744793397008"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000010.csv.gz",
+   "size": 8375958,
+   "md5": "vLN5K65nlajuznJfEf+bTQ==",
+   "generation": "1629744793958394"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000011.csv.gz",
+   "size": 8569961,
+   "md5": "PZrrEHaQTsDESYekRj4+Bg==",
+   "generation": "1629744793558752"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000012.csv.gz",
+   "size": 9119954,
+   "md5": "htGpNMNgJA0+UP4gz8TMyg==",
+   "generation": "1629744793627476"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000013.csv.gz",
+   "size": 9248836,
+   "md5": "NNwBgtUO/cZk2D3z3B2CiA==",
+   "generation": "1629744793526776"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000014.csv.gz",
+   "size": 9921193,
+   "md5": "IkEVgnJAb6Stzhyv0PP1CA==",
+   "generation": "1629744793598405"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000015.csv.gz",
+   "size": 9312104,
+   "md5": "fS03s31hxdkE9ZrOa/ahkg==",
+   "generation": "1629744793885216"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000016.csv.gz",
+   "size": 6361719,
+   "md5": "ugwSv67UGg0AofZ0rA/pyw==",
+   "generation": "1629744793544800"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000017.csv.gz",
+   "size": 7006681,
+   "md5": "nXh3u5CiLdlRopHaTawkrA==",
+   "generation": "1629744793780222"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000018.csv.gz",
+   "size": 8251462,
+   "md5": "y2J3XjZc7D3J6D/zHab7yA==",
+   "generation": "1629744793828928"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000019.csv.gz",
+   "size": 8484644,
+   "md5": "bYFuuMMUXnuMKZDkKx2T9Q==",
+   "generation": "1629744793753641"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000020.csv.gz",
+   "size": 7505071,
+   "md5": "fNKJudp+nqUb6BoaQfAzvA==",
+   "generation": "1629744793603707"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000021.csv.gz",
+   "size": 8577397,
+   "md5": "NWBJJ1Tzs6uqb2DdBM6SnQ==",
+   "generation": "1629744793817254"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000022.csv.gz",
+   "size": 7504384,
+   "md5": "4lqJy3R0HH8t2QnhQbNOqQ==",
+   "generation": "1629744793639683"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000023.csv.gz",
+   "size": 9378745,
+   "md5": "Hc2UMPGkycQ0A1haHzCcvQ==",
+   "generation": "1629744793976237"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000024.csv.gz",
+   "size": 9127175,
+   "md5": "OOR6gAP61C6waQnRThRPqA==",
+   "generation": "1629744793841738"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000025.csv.gz",
+   "size": 8035521,
+   "md5": "uTalaJ0VpN5LQ1ug7SCVmw==",
+   "generation": "1629744793731798"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000026.csv.gz",
+   "size": 8542366,
+   "md5": "wx9bcBElY/xgqKLVHAu0iQ==",
+   "generation": "1629744793790723"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000027.csv.gz",
+   "size": 7376326,
+   "md5": "+SpE6a+xh+x622YAPaBeyw==",
+   "generation": "1629744793689875"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000028.csv.gz",
+   "size": 7647212,
+   "md5": "NvfrT0RF6Mzbg8l3Rz4VNw==",
+   "generation": "1629744793835657"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000029.csv.gz",
+   "size": 9084687,
+   "md5": "fNCl/m8ZoL/mR+RXv0ZIrA==",
+   "generation": "1629744793877084"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000030.csv.gz",
+   "size": 7831241,
+   "md5": "J0wNCvY3t9U3Rsu12KIBoA==",
+   "generation": "1629744793941960"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000031.csv.gz",
+   "size": 9055285,
+   "md5": "6BNtbiFIH9dn2edb+8kiuA==",
+   "generation": "1629744793894826"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000032.csv.gz",
+   "size": 6692361,
+   "md5": "KKiRV9GeNpHlZ/zDN0u/5g==",
+   "generation": "1629744793883125"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000033.csv.gz",
+   "size": 8484915,
+   "md5": "ZgLD5X4pSTQi42HbSqa68g==",
+   "generation": "1629744793930279"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000034.csv.gz",
+   "size": 9469615,
+   "md5": "nwiZiSNUo/Di6acnUeQbvQ==",
+   "generation": "1629744793978063"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000035.csv.gz",
+   "size": 8824774,
+   "md5": "LG+TwAXNn2J+MeLTpzcjUQ==",
+   "generation": "1629744793755519"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000036.csv.gz",
+   "size": 8181719,
+   "md5": "34Q9Z6vii1yJu8+BgDJI8w==",
+   "generation": "1629744793863580"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000037.csv.gz",
+   "size": 7882842,
+   "md5": "NkxZpGjmeLqDVni4CKQx1w==",
+   "generation": "1629744793991580"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000038.csv.gz",
+   "size": 8665792,
+   "md5": "bIv8JTwVIKw/XKLb5smM6A==",
+   "generation": "1629744793940785"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000039.csv.gz",
+   "size": 8673157,
+   "md5": "trxR2rzVqICHw02TIhsYiQ==",
+   "generation": "1629744793915598"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000040.csv.gz",
+   "size": 8138342,
+   "md5": "8c8G+G4l3txqI98etv7OAQ==",
+   "generation": "1629744793992917"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000041.csv.gz",
+   "size": 9546414,
+   "md5": "Xn7VVjc4fNKb95eBf4Gs9Q==",
+   "generation": "1629744794150821"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000042.csv.gz",
+   "size": 7929381,
+   "md5": "gDTTe0Ljo/fCsnJh56aZ2Q==",
+   "generation": "1629744793820819"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000043.csv.gz",
+   "size": 8003344,
+   "md5": "GbqX+GfmClsjuIBJStvpgQ==",
+   "generation": "1629744793948476"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000044.csv.gz",
+   "size": 8810761,
+   "md5": "84wuCly2+QLIOfkyrh/tGQ==",
+   "generation": "1629744794629479"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000045.csv.gz",
+   "size": 8900963,
+   "md5": "u9e2c0IwhGRqAt1N17uvKA==",
+   "generation": "1629744794345628"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000046.csv.gz",
+   "size": 7294713,
+   "md5": "gJxj2vvxzLFqPFeQ7Da9zQ==",
+   "generation": "1629744793833243"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000047.csv.gz",
+   "size": 9492475,
+   "md5": "yhCvWGtUK/C5cMeN01401A==",
+   "generation": "1629744794193835"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000048.csv.gz",
+   "size": 10246998,
+   "md5": "H/8hC57yypKFoovYID9KhQ==",
+   "generation": "1629744794227586"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000049.csv.gz",
+   "size": 9414753,
+   "md5": "PorhrPNXQ+gZvDyh1eGzyA==",
+   "generation": "1629744793870197"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000050.csv.gz",
+   "size": 8728330,
+   "md5": "LZFqvBwLd3kQweGOovqy9Q==",
+   "generation": "1629744793910622"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000051.csv.gz",
+   "size": 8189992,
+   "md5": "jr3zekeqKSKJ6HHaPx62Ow==",
+   "generation": "1629744794158524"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000052.csv.gz",
+   "size": 7879571,
+   "md5": "XuzziMcB3OxWtkWO/ADuWA==",
+   "generation": "1629744794052102"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000053.csv.gz",
+   "size": 7037964,
+   "md5": "pl745FPERMcj/TQ45+4PVA==",
+   "generation": "1629744793841438"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000054.csv.gz",
+   "size": 9428890,
+   "md5": "BxT05CC2MACURuqRIoCYQg==",
+   "generation": "1629744793894788"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000055.csv.gz",
+   "size": 7983336,
+   "md5": "myNgXXey+wx4rF+5g5vn6A==",
+   "generation": "1629744794207401"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000056.csv.gz",
+   "size": 8610980,
+   "md5": "5CBj7Ioufs0HFGpDLaul3g==",
+   "generation": "1629744794048476"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000057.csv.gz",
+   "size": 9897228,
+   "md5": "vVlfzmvXXepuNI0K3rgpYw==",
+   "generation": "1629744794025064"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000058.csv.gz",
+   "size": 8900595,
+   "md5": "7QsWUw9F8Q3ig+Yyd39iZw==",
+   "generation": "1629744794282690"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000059.csv.gz",
+   "size": 10761414,
+   "md5": "O06dz0FDHehQBcO/CEID3A==",
+   "generation": "1629744794091531"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000060.csv.gz",
+   "size": 7370696,
+   "md5": "XyhiOfVtofOp81WWuHYGCA==",
+   "generation": "1629744794191570"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000061.csv.gz",
+   "size": 9285531,
+   "md5": "NaFV9n+aTE+rnRVVHbgMAQ==",
+   "generation": "1629744794270418"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000062.csv.gz",
+   "size": 7819895,
+   "md5": "WtqjVJ7xrbIUvW5prku29A==",
+   "generation": "1629744794099258"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000063.csv.gz",
+   "size": 6526108,
+   "md5": "Q80EK9IPY94LPqdzsWS8xg==",
+   "generation": "1629744794100986"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000064.csv.gz",
+   "size": 8359580,
+   "md5": "cVkFASRYt2AKXMQH3Gu/Yg==",
+   "generation": "1629744794118139"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000065.csv.gz",
+   "size": 8089239,
+   "md5": "+fxmveUnFuUGJ3gk4PeQUA==",
+   "generation": "1629744794125451"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000066.csv.gz",
+   "size": 8347318,
+   "md5": "JEdUyBubqEUkSNU7HqpD7w==",
+   "generation": "1629744793917188"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000067.csv.gz",
+   "size": 10149575,
+   "md5": "ZGSDyc6HUnz2NxYWDxQ/Gg==",
+   "generation": "1629744793982353"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000068.csv.gz",
+   "size": 6533052,
+   "md5": "D8nXVOGZe6ZldkvG8rBKZw==",
+   "generation": "1629744793900953"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000069.csv.gz",
+   "size": 8396374,
+   "md5": "wt7QTgNIlrnMZU24M7VWig==",
+   "generation": "1629744793964416"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000070.csv.gz",
+   "size": 7664180,
+   "md5": "kP3dti4ZPtUsbJ/wDW7WDw==",
+   "generation": "1629744794092674"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000071.csv.gz",
+   "size": 8238071,
+   "md5": "B5BRs+2SKLmtwwU921Q7JQ==",
+   "generation": "1629744794351955"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000072.csv.gz",
+   "size": 7190818,
+   "md5": "rTrYkTkQTyMrQ/LtJS8PRQ==",
+   "generation": "1629744793923615"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000073.csv.gz",
+   "size": 6218291,
+   "md5": "0YjTnsZ6NxlFH/i97+VmdA==",
+   "generation": "1629744794111235"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000074.csv.gz",
+   "size": 8791253,
+   "md5": "ZjstSjO+vOf+YNxewbElLQ==",
+   "generation": "1629744794181245"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000075.csv.gz",
+   "size": 7845443,
+   "md5": "oldhsNMDKvew20o0JSK4ug==",
+   "generation": "1629744794075552"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000076.csv.gz",
+   "size": 7174751,
+   "md5": "DIy4OrO3gUqsxAlpdEv+vg==",
+   "generation": "1629744794067328"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000077.csv.gz",
+   "size": 7937464,
+   "md5": "SGX6/hf6XRo9to38n2DKEg==",
+   "generation": "1629744794044594"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000078.csv.gz",
+   "size": 8809895,
+   "md5": "eH45mBji+m1ZNk06W+hUPQ==",
+   "generation": "1629744794089498"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000079.csv.gz",
+   "size": 8599396,
+   "md5": "g85F2pwYui0TdH41dRPpSQ==",
+   "generation": "1629744794133611"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000080.csv.gz",
+   "size": 8968117,
+   "md5": "uAQpOoNX5tJTFYzb6vmoqQ==",
+   "generation": "1629744794090207"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000081.csv.gz",
+   "size": 9084115,
+   "md5": "2sEnV86GFq1cLc2XwkNT3g==",
+   "generation": "1629744794051584"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000082.csv.gz",
+   "size": 8678967,
+   "md5": "Pq26rO+kkcT/D+LOZjzNhQ==",
+   "generation": "1629744794327831"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000083.csv.gz",
+   "size": 7297213,
+   "md5": "Rsy3jtqr+tMUtH6KVcHsTQ==",
+   "generation": "1629744794193184"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000084.csv.gz",
+   "size": 7323758,
+   "md5": "tnCjKsWxua7hORiJq9X1Og==",
+   "generation": "1629744794078097"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000085.csv.gz",
+   "size": 6350915,
+   "md5": "5SUeXT8iQly36pZm2nTCyg==",
+   "generation": "1629744794229002"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000086.csv.gz",
+   "size": 6857049,
+   "md5": "XHoMk/sjFm4AGdeyfWIL+g==",
+   "generation": "1629744794155164"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000087.csv.gz",
+   "size": 7984209,
+   "md5": "j8ya6RXQYKdVkwKfDrxGKA==",
+   "generation": "1629744794386103"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000088.csv.gz",
+   "size": 8043090,
+   "md5": "cb82toxBCO2K3p0b8DCN0g==",
+   "generation": "1629744793986719"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000089.csv.gz",
+   "size": 8098187,
+   "md5": "sd0NZ7WuYkM7zyzDmIlamg==",
+   "generation": "1629744794140071"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000090.csv.gz",
+   "size": 7537231,
+   "md5": "lHvX2R5yCwvHgGgzrCGUtg==",
+   "generation": "1629744794062588"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000091.csv.gz",
+   "size": 6692580,
+   "md5": "QyBpgbfkZCZjzqpYvLF2Cw==",
+   "generation": "1629744794183936"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000092.csv.gz",
+   "size": 8718505,
+   "md5": "n7prgAuVbxc5KJl7xSnmcA==",
+   "generation": "1629744794197257"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000093.csv.gz",
+   "size": 8532726,
+   "md5": "K6PeCeXaz7BN0o05zIEeJw==",
+   "generation": "1629744794270971"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000094.csv.gz",
+   "size": 8659099,
+   "md5": "HttsCFTxK5PvQsBCrLqkiA==",
+   "generation": "1629744794280637"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000095.csv.gz",
+   "size": 6446342,
+   "md5": "mJV+PjaZHnEV0wuW+W7qQA==",
+   "generation": "1629744794170169"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000096.csv.gz",
+   "size": 8723630,
+   "md5": "6CXfRjGqLJoFQxNjsrbWxw==",
+   "generation": "1629744794080919"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000097.csv.gz",
+   "size": 7199375,
+   "md5": "XS+SfwtMuPs7dbFb3psg6g==",
+   "generation": "1629744794239395"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000098.csv.gz",
+   "size": 6781439,
+   "md5": "YSWlh/H1G/2BUEKzYpTWCA==",
+   "generation": "1629744794514519"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000099.csv.gz",
+   "size": 7982945,
+   "md5": "R0HQsJIV0TfHButtXziR2A==",
+   "generation": "1629744794035750"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000100.csv.gz",
+   "size": 8297029,
+   "md5": "Wj/BtRlvwCtUzn/3d50KAQ==",
+   "generation": "1629744794265434"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000101.csv.gz",
+   "size": 7562570,
+   "md5": "Qp7c44LoyGafQs4QhlEapg==",
+   "generation": "1629744794073099"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000102.csv.gz",
+   "size": 6813802,
+   "md5": "FXoNCEz/8A89Va7lPrgJ0g==",
+   "generation": "1629744794330595"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000103.csv.gz",
+   "size": 9368697,
+   "md5": "nGeB1m+qWU9kAXb6LyJ+sQ==",
+   "generation": "1629744794413027"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000104.csv.gz",
+   "size": 7765416,
+   "md5": "o/1UIgm7yJsBE0l6C4wI3Q==",
+   "generation": "1629744794245259"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000105.csv.gz",
+   "size": 8383473,
+   "md5": "1f9ClRgSvS4hCjFx0XfJaQ==",
+   "generation": "1629744794090180"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000106.csv.gz",
+   "size": 7821522,
+   "md5": "zp2vIIRi9dDFWXSSsDrC3w==",
+   "generation": "1629744794350343"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000107.csv.gz",
+   "size": 6312379,
+   "md5": "CMPAtPhjmCEQSJ3KU9bE2A==",
+   "generation": "1629744794452624"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000108.csv.gz",
+   "size": 6724192,
+   "md5": "lHMsZ2vSy1VIzdT0XSBteQ==",
+   "generation": "1629744794045763"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000109.csv.gz",
+   "size": 7674860,
+   "md5": "HH3X63F3W7/d+iIEvUWqbQ==",
+   "generation": "1629744794103595"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000110.csv.gz",
+   "size": 7458334,
+   "md5": "gC9OdHh3L6vH8TMY3/vTZg==",
+   "generation": "1629744794258539"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000111.csv.gz",
+   "size": 8209608,
+   "md5": "Rbk9Ey+vG9zEvCbM89A2hw==",
+   "generation": "1629744794138174"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000112.csv.gz",
+   "size": 6358733,
+   "md5": "UDJUHfd/C/6IFUF3gf7L0Q==",
+   "generation": "1629744794443097"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000113.csv.gz",
+   "size": 7585241,
+   "md5": "57VJktFpIG+FcrInue88yA==",
+   "generation": "1629744794428930"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000114.csv.gz",
+   "size": 7423944,
+   "md5": "wm4sBRwW55oVWNdKPR1lCQ==",
+   "generation": "1629744794335653"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000115.csv.gz",
+   "size": 7872494,
+   "md5": "Ft9tiLQdDz/by7K3aB+IoA==",
+   "generation": "1629744794219306"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000116.csv.gz",
+   "size": 8391269,
+   "md5": "V0l5oGbk2cb/dGFQnS8aew==",
+   "generation": "1629744794172172"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000117.csv.gz",
+   "size": 7343114,
+   "md5": "ncZ3YOlGNuhtMVlv6oxD8w==",
+   "generation": "1629744794062670"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000118.csv.gz",
+   "size": 8905272,
+   "md5": "PRYFRgFrh3Y57+Jd1X7tpw==",
+   "generation": "1629744794296434"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000119.csv.gz",
+   "size": 7661328,
+   "md5": "rAPlcOzd+bIC4kkjB0SR6g==",
+   "generation": "1629744794206462"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000120.csv.gz",
+   "size": 8582088,
+   "md5": "o2G3E+yJorPQ8mFpv6ZICA==",
+   "generation": "1629744794496256"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000121.csv.gz",
+   "size": 6696707,
+   "md5": "9vHPWkSylNLsNWrlcqh8hg==",
+   "generation": "1629744794113746"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000122.csv.gz",
+   "size": 8238385,
+   "md5": "+uylNzQTQRNlR62onYBSAA==",
+   "generation": "1629744794128380"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000123.csv.gz",
+   "size": 7128933,
+   "md5": "KMvzuTmZVatSQtzD5jfR9A==",
+   "generation": "1629744794388484"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000124.csv.gz",
+   "size": 10313047,
+   "md5": "/xKvlJB51tr4fJ1fYQt3Ww==",
+   "generation": "1629744794469106"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000125.csv.gz",
+   "size": 7923062,
+   "md5": "l2Bbse/vM7uoLJ4h2eeJgg==",
+   "generation": "1629744794142755"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000126.csv.gz",
+   "size": 7408814,
+   "md5": "F+9r2UxNklLW6bpgvyFaoQ==",
+   "generation": "1629744794282972"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000127.csv.gz",
+   "size": 6604173,
+   "md5": "sZ6liEB/5W1MywacwCNXzQ==",
+   "generation": "1629744794104115"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000128.csv.gz",
+   "size": 9721336,
+   "md5": "wNaR/6RHWX9Xd+JTgaEhlA==",
+   "generation": "1629744794453993"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000129.csv.gz",
+   "size": 9957141,
+   "md5": "7dPq5lxqFzbogxCSGVjpgQ==",
+   "generation": "1629744794480794"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000130.csv.gz",
+   "size": 8240798,
+   "md5": "km9DWeFM2lVYRZdDmsLiEg==",
+   "generation": "1629744794265391"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000131.csv.gz",
+   "size": 8993924,
+   "md5": "S3j/HrVD7zjT3O9U+WAR/A==",
+   "generation": "1629744794328851"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000132.csv.gz",
+   "size": 7278073,
+   "md5": "6UYDSrRs/6vOfWZ/ePA1qQ==",
+   "generation": "1629744794114081"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000133.csv.gz",
+   "size": 7287036,
+   "md5": "BOghqmOirskR4iW1uVY/ow==",
+   "generation": "1629744794335403"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000134.csv.gz",
+   "size": 8245290,
+   "md5": "/anwsiPx/17kxXaKurywlA==",
+   "generation": "1629744794405579"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000135.csv.gz",
+   "size": 7109356,
+   "md5": "eC5I6z7gkvXTNhRwXFgDtg==",
+   "generation": "1629744794352239"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000136.csv.gz",
+   "size": 8407386,
+   "md5": "nsIAN7HPGQ9k64YVCuFiLQ==",
+   "generation": "1629744794281206"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000137.csv.gz",
+   "size": 6686922,
+   "md5": "ZPE/8d2KDPDYu9T/IUQ0lg==",
+   "generation": "1629744794399249"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000138.csv.gz",
+   "size": 7698920,
+   "md5": "+4mJw7THvWxKk5EyMcQD0w==",
+   "generation": "1629744794122975"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000139.csv.gz",
+   "size": 8728346,
+   "md5": "/Y+Wl/btwVeLjSfh1S+Ccg==",
+   "generation": "1629744794178335"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000140.csv.gz",
+   "size": 8515873,
+   "md5": "vsLqUtm2i/iVVvtzOtjo7g==",
+   "generation": "1629744794291113"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000141.csv.gz",
+   "size": 7930538,
+   "md5": "JIsEF7yskvY2nyZ5fr64ZQ==",
+   "generation": "1629744794406714"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000142.csv.gz",
+   "size": 7791117,
+   "md5": "svetxKKujeA5xACrPs13gg==",
+   "generation": "1629744794465905"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000143.csv.gz",
+   "size": 10753483,
+   "md5": "sgqzqWSCPK1Jqvec7R97pQ==",
+   "generation": "1629744794575667"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000144.csv.gz",
+   "size": 7061712,
+   "md5": "c0DeJdQPa7QxExF1SI69pw==",
+   "generation": "1629744794295614"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000145.csv.gz",
+   "size": 7844303,
+   "md5": "38zYHDBvWdYBJHpvaJQcCw==",
+   "generation": "1629744794255290"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000146.csv.gz",
+   "size": 9066141,
+   "md5": "hvlOwH5R3p7X/9TgwDLFQA==",
+   "generation": "1629744794393825"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000147.csv.gz",
+   "size": 8204154,
+   "md5": "BSj+bjkg2g4ZmjUCqqG3iw==",
+   "generation": "1629744794296793"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000148.csv.gz",
+   "size": 6844668,
+   "md5": "s3KAL7CHtGqURsSoMc3zOg==",
+   "generation": "1629744794112964"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000149.csv.gz",
+   "size": 7795813,
+   "md5": "r4eftOVRQAb/RDnVQtU4lQ==",
+   "generation": "1629744794331154"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000150.csv.gz",
+   "size": 7682307,
+   "md5": "XbLGtVXjfLl5ntQV1iI+PA==",
+   "generation": "1629744794335936"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000151.csv.gz",
+   "size": 8938458,
+   "md5": "4q4CMlxhvK+qwBu0h7sqww==",
+   "generation": "1629744794538333"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000152.csv.gz",
+   "size": 7768725,
+   "md5": "POxlb66RAwufkdPwtMqJVA==",
+   "generation": "1629744794356602"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000153.csv.gz",
+   "size": 9209456,
+   "md5": "69ATi/RxPCNlDRMk/tTzDA==",
+   "generation": "1629744794525071"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000154.csv.gz",
+   "size": 10339829,
+   "md5": "ZhXYWjZ/SVZdtSaqnLyZxw==",
+   "generation": "1629744794469275"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000155.csv.gz",
+   "size": 7391953,
+   "md5": "Rwmmm4EZ9+2zooA31RAZrg==",
+   "generation": "1629744794349498"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000156.csv.gz",
+   "size": 8118790,
+   "md5": "orkt/bdIYaFXOwwNaDzOZw==",
+   "generation": "1629744794398577"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000157.csv.gz",
+   "size": 10292794,
+   "md5": "twFd0BZtQFKaLNIy2hcLvg==",
+   "generation": "1629744794245692"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000158.csv.gz",
+   "size": 8268368,
+   "md5": "4QhMtUHRzTAee9QQmUMn5Q==",
+   "generation": "1629744794181806"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000159.csv.gz",
+   "size": 7866810,
+   "md5": "WzCVx2jIFtF+Kn4JjU854w==",
+   "generation": "1629744794361590"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000160.csv.gz",
+   "size": 7679926,
+   "md5": "X71RufyZRMP0bla/V5tU4g==",
+   "generation": "1629744794319315"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000161.csv.gz",
+   "size": 11348928,
+   "md5": "34Kx1jPL+Q0GNFpEEVSnGA==",
+   "generation": "1629744794641208"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000162.csv.gz",
+   "size": 9686884,
+   "md5": "avTn3eJTxm5pf9CUv+TV6g==",
+   "generation": "1629744794465866"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000163.csv.gz",
+   "size": 7341942,
+   "md5": "YKialNm7Fvd+bsnZaW3lkQ==",
+   "generation": "1629744794140865"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000164.csv.gz",
+   "size": 8182878,
+   "md5": "LROyeZLrujrZDO8whlrE5g==",
+   "generation": "1629744794306764"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000165.csv.gz",
+   "size": 7330607,
+   "md5": "B+cmvczCyNZf2UUSbh1MRw==",
+   "generation": "1629744794225525"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000166.csv.gz",
+   "size": 9108136,
+   "md5": "tw9Che4kk2YAP4nLaUY/7g==",
+   "generation": "1629744794258910"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000167.csv.gz",
+   "size": 8142642,
+   "md5": "Op+Lsc8MIVL3ys2yA6ucMA==",
+   "generation": "1629744794181805"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000168.csv.gz",
+   "size": 7520927,
+   "md5": "JJVGbhuyucBMgO2mZtxrIA==",
+   "generation": "1629744794267141"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000169.csv.gz",
+   "size": 7213339,
+   "md5": "3bg5kwYHfA0PSHnsiBCTHg==",
+   "generation": "1629744794221739"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000170.csv.gz",
+   "size": 8751536,
+   "md5": "ESsXu+1L9dHwUhr39ZML4g==",
+   "generation": "1629744794434864"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000171.csv.gz",
+   "size": 8316954,
+   "md5": "BasIdp2DHRugwgr52BVFGw==",
+   "generation": "1629744794301597"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000172.csv.gz",
+   "size": 7741575,
+   "md5": "10eJBoXuIw9KZbh/1VxNvA==",
+   "generation": "1629744794362352"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000173.csv.gz",
+   "size": 8694619,
+   "md5": "+mFujSSt8bi+a1E3ePEu/Q==",
+   "generation": "1629744794290355"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000174.csv.gz",
+   "size": 8018884,
+   "md5": "vlSTS3kDudMRT/LEn5lvkw==",
+   "generation": "1629744794380391"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000175.csv.gz",
+   "size": 7792524,
+   "md5": "wqle/APxeCvsXq0plBGAuQ==",
+   "generation": "1629744794363175"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000176.csv.gz",
+   "size": 10244509,
+   "md5": "7JiMXcNoUXQcs0l+MePFYw==",
+   "generation": "1629744794676092"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000177.csv.gz",
+   "size": 8871405,
+   "md5": "NRN/Xoflx7cHkIgZ+k5kxg==",
+   "generation": "1629744794320567"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000178.csv.gz",
+   "size": 8980544,
+   "md5": "uPxy/NpxkXSFXj49y+zbdA==",
+   "generation": "1629744794261929"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000179.csv.gz",
+   "size": 8371357,
+   "md5": "5qKN+/yVEvq5la0ydy7hmA==",
+   "generation": "1629744794407003"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000180.csv.gz",
+   "size": 8290576,
+   "md5": "4NvoHQUFcEZWl8cbiKF+aA==",
+   "generation": "1629744794437387"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000181.csv.gz",
+   "size": 8453763,
+   "md5": "SEK0qW3MjEquFQQ+bYipuQ==",
+   "generation": "1629744794673786"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000182.csv.gz",
+   "size": 8590084,
+   "md5": "hhJeFCCQD8hdCuSurgdS5A==",
+   "generation": "1629744794484171"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000183.csv.gz",
+   "size": 8795677,
+   "md5": "s+OSQdR0mZCG1WQx4LEl4Q==",
+   "generation": "1629744794599760"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000184.csv.gz",
+   "size": 7716838,
+   "md5": "eb4TVD1axT7B/tx84is0rQ==",
+   "generation": "1629744794386210"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000185.csv.gz",
+   "size": 10171694,
+   "md5": "AdpL6XFeZvw+qmfOBRFc2A==",
+   "generation": "1629744794976376"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000186.csv.gz",
+   "size": 10235325,
+   "md5": "WoudkNDnG0uOFpZtHqEnvA==",
+   "generation": "1629744794887916"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000187.csv.gz",
+   "size": 8448205,
+   "md5": "b7pjuGxgJzH2+mTRusXqoQ==",
+   "generation": "1629744794478599"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000188.csv.gz",
+   "size": 8374877,
+   "md5": "Uc/PG+Gux+tNq6jXhBVjzg==",
+   "generation": "1629744794315664"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000189.csv.gz",
+   "size": 7978795,
+   "md5": "4cDZ69ZcKx+dLR8JeWEaXg==",
+   "generation": "1629744794270343"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000190.csv.gz",
+   "size": 8731194,
+   "md5": "N5+kgNlPWrM4b4a3ONfs6Q==",
+   "generation": "1629744794335407"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000191.csv.gz",
+   "size": 8731927,
+   "md5": "kd5C7QcZQZieswBO5BUFiw==",
+   "generation": "1629744794433803"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000192.csv.gz",
+   "size": 7545492,
+   "md5": "ybr1agxlRc13WYyrodPzAQ==",
+   "generation": "1629744794483964"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000193.csv.gz",
+   "size": 9048505,
+   "md5": "opB31DcaypNS28ns9osH2Q==",
+   "generation": "1629744794465530"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000194.csv.gz",
+   "size": 9118739,
+   "md5": "Pk1uzT1Lm9uaOlVnRR8eeQ==",
+   "generation": "1629744794492906"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000195.csv.gz",
+   "size": 8347888,
+   "md5": "zFH1dZRIZmPZ/+bZ3qx4mQ==",
+   "generation": "1629744794514824"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000196.csv.gz",
+   "size": 8814360,
+   "md5": "LxCJq8Gt8gHYfB9JhWcmZw==",
+   "generation": "1629744794564826"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000197.csv.gz",
+   "size": 8651594,
+   "md5": "t0q4UppND761IyPAi/O3nQ==",
+   "generation": "1629744794675754"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000198.csv.gz",
+   "size": 9247815,
+   "md5": "NQFGEh6PJU7FUOjxAWDvPw==",
+   "generation": "1629744794951690"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000199.csv.gz",
+   "size": 7709091,
+   "md5": "6IeItWba1DIvWmC67hVO7A==",
+   "generation": "1629744794399526"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000200.csv.gz",
+   "size": 8326776,
+   "md5": "xavoZe/oowpon6zv2jLOlA==",
+   "generation": "1629744794388694"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000201.csv.gz",
+   "size": 9670904,
+   "md5": "hjQ1DwH51+bFIqyEq2SwcQ==",
+   "generation": "1629744794594526"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000202.csv.gz",
+   "size": 7606158,
+   "md5": "tdrow6OCEh8J2viZNvPNNg==",
+   "generation": "1629744794587909"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000203.csv.gz",
+   "size": 7332654,
+   "md5": "EN0R3/PSm3+45l4I7PYI8A==",
+   "generation": "1629744794335612"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000204.csv.gz",
+   "size": 9253421,
+   "md5": "44c7G6HsCOi3GS7rhOrAig==",
+   "generation": "1629744794552124"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000205.csv.gz",
+   "size": 7825098,
+   "md5": "Kdup3HGCURqevnaSDG7mvQ==",
+   "generation": "1629744794512489"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000206.csv.gz",
+   "size": 8520631,
+   "md5": "mZ6rEm23Krx25/Fq6005JA==",
+   "generation": "1629744794364017"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000207.csv.gz",
+   "size": 9906907,
+   "md5": "xgfPaIqD4Pg3mQiB5+HFEA==",
+   "generation": "1629744794551949"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000208.csv.gz",
+   "size": 9550976,
+   "md5": "VQ/IjE4I+3aS6RCkd5Yq4Q==",
+   "generation": "1629744794614251"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000209.csv.gz",
+   "size": 9556906,
+   "md5": "KqeZXXjBioc50p1srAf7Vg==",
+   "generation": "1629744794421505"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000210.csv.gz",
+   "size": 9073149,
+   "md5": "s7QBckcPyGlJnGeWddr0Pg==",
+   "generation": "1629744794486834"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000211.csv.gz",
+   "size": 9539613,
+   "md5": "NrlnQmIa3gDC5+H3B6rIIQ==",
+   "generation": "1629744794619384"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000212.csv.gz",
+   "size": 7434266,
+   "md5": "qIhqKa2ZNcx6cX1mSrJg7w==",
+   "generation": "1629744794570938"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000213.csv.gz",
+   "size": 7748577,
+   "md5": "v7UqKviTAmV7nrh1Q/2p+g==",
+   "generation": "1629744794566977"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000214.csv.gz",
+   "size": 8984530,
+   "md5": "EvC+OokswnzDHtSGADlvAQ==",
+   "generation": "1629744794791651"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000215.csv.gz",
+   "size": 10163848,
+   "md5": "RWfcE2spO8bhOISKmWesjA==",
+   "generation": "1629744794701318"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000216.csv.gz",
+   "size": 8362340,
+   "md5": "liw2kQcrJuHV5wh3ztMLXw==",
+   "generation": "1629744794547424"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000217.csv.gz",
+   "size": 8925335,
+   "md5": "OGczKZlhov05ijMTJtdwXw==",
+   "generation": "1629744794584630"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000218.csv.gz",
+   "size": 8008690,
+   "md5": "DbRDK5SNzhncPdx5jc8USg==",
+   "generation": "1629744794491048"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000219.csv.gz",
+   "size": 7227770,
+   "md5": "HeZ5Ro5au73ucFs3o+nCRw==",
+   "generation": "1629744794627396"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000220.csv.gz",
+   "size": 9653966,
+   "md5": "mDO2K20oUJa/dcNl089G0w==",
+   "generation": "1629744794980291"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000221.csv.gz",
+   "size": 8647985,
+   "md5": "m9ueXbn2uwkWmR1aUov7nA==",
+   "generation": "1629744794610698"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000222.csv.gz",
+   "size": 7183549,
+   "md5": "FDnBLJ7Zt4LK5nguPjqRTA==",
+   "generation": "1629744794692612"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000223.csv.gz",
+   "size": 9510001,
+   "md5": "QHbATL+lNipsvLC+O8BBuQ==",
+   "generation": "1629744794756505"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000224.csv.gz",
+   "size": 8441815,
+   "md5": "6lbPUsFWLjkOVzVFgQJ45Q==",
+   "generation": "1629744794553681"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000225.csv.gz",
+   "size": 9237810,
+   "md5": "4SQK27AKTv1R0BND6RH3FQ==",
+   "generation": "1629744795148745"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000226.csv.gz",
+   "size": 8217669,
+   "md5": "oo/aXV0WpXLb+v/b1ARHHg==",
+   "generation": "1629744794755727"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000227.csv.gz",
+   "size": 8637494,
+   "md5": "CmRML4/49BLSmfnX1olb7g==",
+   "generation": "1629744794549003"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000228.csv.gz",
+   "size": 7054657,
+   "md5": "B8rVDCUq3Jz9ek5Ql5hPpw==",
+   "generation": "1629744794804765"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000229.csv.gz",
+   "size": 7029453,
+   "md5": "xL6UPMZNTjoDQyYCjMJxHQ==",
+   "generation": "1629744794721303"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000230.csv.gz",
+   "size": 9013257,
+   "md5": "qgyx1riYX3VfkNz1GMuxUg==",
+   "generation": "1629744794828001"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000231.csv.gz",
+   "size": 8342368,
+   "md5": "ztnotPfhRgyUhFa7aAPU9Q==",
+   "generation": "1629744794880018"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000232.csv.gz",
+   "size": 7889275,
+   "md5": "G0bpHCHmzX9pEAbExhAqKg==",
+   "generation": "1629744794714421"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000233.csv.gz",
+   "size": 8167024,
+   "md5": "AtZnGhgoyQhP7gcWhaRz9w==",
+   "generation": "1629744794763435"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000234.csv.gz",
+   "size": 9493165,
+   "md5": "X/X8VWSqUW2EogwlpeDENQ==",
+   "generation": "1629744794898903"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000235.csv.gz",
+   "size": 8611034,
+   "md5": "KM8bEuoheyO9k+DkzDwpIg==",
+   "generation": "1629744795009659"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000236.csv.gz",
+   "size": 7632540,
+   "md5": "2JJcjKXoovMsjRCt2UV85A==",
+   "generation": "1629744794723022"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000237.csv.gz",
+   "size": 8677090,
+   "md5": "f0GQhopt9CZicEczmWCCwg==",
+   "generation": "1629744794881585"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000238.csv.gz",
+   "size": 9214419,
+   "md5": "UsmHVcfu6c7ZJZAgZIf0gw==",
+   "generation": "1629744795002793"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000239.csv.gz",
+   "size": 8535344,
+   "md5": "x1jPEdbssznDu/Mv3pq5cg==",
+   "generation": "1629744794831020"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000240.csv.gz",
+   "size": 9324997,
+   "md5": "SMo22ydPlZs/8Kr6YlTsMA==",
+   "generation": "1629744795140885"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000241.csv.gz",
+   "size": 8455607,
+   "md5": "R2qiWs0Jf/G9vjCdEZCE7A==",
+   "generation": "1629744794909272"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000242.csv.gz",
+   "size": 8264854,
+   "md5": "NqAEPIk9Nma91sqIpsqgUw==",
+   "generation": "1629744794955579"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000243.csv.gz",
+   "size": 7529784,
+   "md5": "0gOzRW/CXMTJ3OqTjPkUcQ==",
+   "generation": "1629744794761911"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000244.csv.gz",
+   "size": 7250491,
+   "md5": "MZiITK1vgNbAxLxTkThUBw==",
+   "generation": "1629744794940177"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000245.csv.gz",
+   "size": 8539816,
+   "md5": "g1BXhYrZJ6azr2Ne1aMOlA==",
+   "generation": "1629744794821439"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000246.csv.gz",
+   "size": 7541488,
+   "md5": "NGNyUFW8bW5i+1IyEhLb2Q==",
+   "generation": "1629744795009886"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000247.csv.gz",
+   "size": 8437016,
+   "md5": "BSZl7CmZmVu+0p8MY1ZXnQ==",
+   "generation": "1629744794722094"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000248.csv.gz",
+   "size": 8436659,
+   "md5": "glKiLbnw1W4w0NIy8ZZ97g==",
+   "generation": "1629744794846810"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000249.csv.gz",
+   "size": 8367961,
+   "md5": "d0mwJZ+WholDKTSaThj5rw==",
+   "generation": "1629744795003703"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000250.csv.gz",
+   "size": 9304092,
+   "md5": "JQt8lyzxsomICwhWYJSiog==",
+   "generation": "1629744795204741"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000251.csv.gz",
+   "size": 6593789,
+   "md5": "Km5OsPMdygwf1Bl6Mt6gtQ==",
+   "generation": "1629744795256283"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000252.csv.gz",
+   "size": 9690734,
+   "md5": "E3hPoNvo1FHqwFCJKM5W8Q==",
+   "generation": "1629744795142346"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000253.csv.gz",
+   "size": 8401137,
+   "md5": "KGIg6DF5yZsYvvTAJv2ZbA==",
+   "generation": "1629744795103008"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000254.csv.gz",
+   "size": 8814226,
+   "md5": "CS7DJuefvIMvNRG9LSuSqQ==",
+   "generation": "1629744795146269"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000255.csv.gz",
+   "size": 7243743,
+   "md5": "ZU0nAHCIWpkrSzswVzq5Dg==",
+   "generation": "1629744794948842"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000256.csv.gz",
+   "size": 6916388,
+   "md5": "1uzdrXdBgnkg7H+ugBL2gA==",
+   "generation": "1629744794964488"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000257.csv.gz",
+   "size": 8932407,
+   "md5": "AnuLIVSa30pZFDusQGoFew==",
+   "generation": "1629744794965383"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000258.csv.gz",
+   "size": 9332128,
+   "md5": "Dfypdw7B0Qq1YlF9Itrb0w==",
+   "generation": "1629744795049135"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000259.csv.gz",
+   "size": 8472689,
+   "md5": "+Ew5va27Owek3SZztpCZlA==",
+   "generation": "1629744795036806"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000260.csv.gz",
+   "size": 9727414,
+   "md5": "EI1WUgDMrJQ1hjuP+EqWDg==",
+   "generation": "1629744795328695"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000261.csv.gz",
+   "size": 8128148,
+   "md5": "vAmYC9kmlOhjeCmBSa2PEQ==",
+   "generation": "1629744794915866"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000262.csv.gz",
+   "size": 8080364,
+   "md5": "ZlROHjfymSecMPO/TO07Nw==",
+   "generation": "1629744795097573"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000263.csv.gz",
+   "size": 10604148,
+   "md5": "JIjeLUHnPq/UIkU33+kfig==",
+   "generation": "1629744795177689"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000264.csv.gz",
+   "size": 9179141,
+   "md5": "ZIEtKH6uOfybGtHLQtxZCA==",
+   "generation": "1629744795132654"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000265.csv.gz",
+   "size": 7169825,
+   "md5": "MaqOwFh81MkDgfZ5szLy1A==",
+   "generation": "1629744794992918"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000266.csv.gz",
+   "size": 8033059,
+   "md5": "o1xIoGEPbNIH2ArkW+pMYA==",
+   "generation": "1629744794937282"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000267.csv.gz",
+   "size": 8260606,
+   "md5": "Qy4UGyz8fPw3uKhUVjUJZw==",
+   "generation": "1629744794942914"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000268.csv.gz",
+   "size": 8048077,
+   "md5": "e7x6hkQ/715H1RZU6mdQKA==",
+   "generation": "1629744795127936"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000269.csv.gz",
+   "size": 9547092,
+   "md5": "glT4chK7UsRQ37svFuADmw==",
+   "generation": "1629744795252437"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000270.csv.gz",
+   "size": 9352215,
+   "md5": "AI9k5tkI6nRyAWkbwajD3A==",
+   "generation": "1629744795081774"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000271.csv.gz",
+   "size": 8626899,
+   "md5": "fdz6i3iGtC9cI3yqJqbeFw==",
+   "generation": "1629744795369395"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000272.csv.gz",
+   "size": 9266133,
+   "md5": "x3SbDwmv5jvJtyBMidQUKQ==",
+   "generation": "1629744795387172"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000273.csv.gz",
+   "size": 7772698,
+   "md5": "wCaufLe/elYtn3gM9wSIWQ==",
+   "generation": "1629744795051609"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000274.csv.gz",
+   "size": 8161601,
+   "md5": "oQa9+AcGPTiI2vO8IkDKKg==",
+   "generation": "1629744795069957"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000275.csv.gz",
+   "size": 8486012,
+   "md5": "DJHxG2NhiWvWoaW+RxiRmg==",
+   "generation": "1629744795277628"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000276.csv.gz",
+   "size": 8314989,
+   "md5": "WwX5IyjMMmyxqNLwvGDfIQ==",
+   "generation": "1629744795119037"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000277.csv.gz",
+   "size": 9904621,
+   "md5": "yD/NxUB9IoE2LubptMP6Eg==",
+   "generation": "1629744795195120"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000278.csv.gz",
+   "size": 10731201,
+   "md5": "vsPHt4KJByHlumzFhalV3A==",
+   "generation": "1629744795379264"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000279.csv.gz",
+   "size": 8556412,
+   "md5": "3CfuJtyzEEL1jQGr+bwp9A==",
+   "generation": "1629744795224374"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000280.csv.gz",
+   "size": 7124551,
+   "md5": "5wK3N5hT9OOv82OamTm/ug==",
+   "generation": "1629744795266355"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000281.csv.gz",
+   "size": 7656965,
+   "md5": "3y1Gm1qO6kvmUjH/jJ3hCg==",
+   "generation": "1629744795183239"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000282.csv.gz",
+   "size": 9645066,
+   "md5": "2R2EETJxBdgUvougwZFMNA==",
+   "generation": "1629744795432521"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000283.csv.gz",
+   "size": 10204233,
+   "md5": "MuX9fOQlBZqDXfoVgO8bjg==",
+   "generation": "1629744795594590"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000284.csv.gz",
+   "size": 8440794,
+   "md5": "kuoYODsnDfiMcBe+W+XDbA==",
+   "generation": "1629744795111950"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000285.csv.gz",
+   "size": 7098817,
+   "md5": "H9o7da/qowAC5r73wbYeRA==",
+   "generation": "1629744795185395"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000286.csv.gz",
+   "size": 8326216,
+   "md5": "byO75AmEjvXAKW2He2RNbg==",
+   "generation": "1629744795305050"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000287.csv.gz",
+   "size": 8798026,
+   "md5": "nt7Sa7Q5wfdYV9ESi1tHhQ==",
+   "generation": "1629744795236546"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000288.csv.gz",
+   "size": 8046257,
+   "md5": "7MtdMLAGS9tYgsHv7kATbA==",
+   "generation": "1629744795315238"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000289.csv.gz",
+   "size": 9267946,
+   "md5": "dQGaeSA1uB6BokrKl6W/IQ==",
+   "generation": "1629744795249156"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000290.csv.gz",
+   "size": 9084699,
+   "md5": "mZ75xsi4y2l4Xo9igQR+ug==",
+   "generation": "1629744795336255"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000291.csv.gz",
+   "size": 8973325,
+   "md5": "FCc+0aeqqxf/HWKsy+s9Jg==",
+   "generation": "1629744795147417"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000292.csv.gz",
+   "size": 8051886,
+   "md5": "dTMfi5ThQmH5dIRSXIvEBQ==",
+   "generation": "1629744795274523"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000293.csv.gz",
+   "size": 9466596,
+   "md5": "cIKkIwmI6spIo2vTH7Zifw==",
+   "generation": "1629744795255755"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000294.csv.gz",
+   "size": 7339180,
+   "md5": "i5bizvdjZ2S9jrE9hn3okg==",
+   "generation": "1629744795277361"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000295.csv.gz",
+   "size": 7954101,
+   "md5": "yp5+5WgU5lgYxbq3quWm5Q==",
+   "generation": "1629744795337851"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000296.csv.gz",
+   "size": 7131441,
+   "md5": "jkZKgPSPki1fNXKlL4heGg==",
+   "generation": "1629744795195315"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000297.csv.gz",
+   "size": 8133309,
+   "md5": "FDANLobzLOYKGwmVpN90UA==",
+   "generation": "1629744795133986"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000298.csv.gz",
+   "size": 7950076,
+   "md5": "36jt4LB01wXdxrwar3cHww==",
+   "generation": "1629744795202581"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000299.csv.gz",
+   "size": 9120973,
+   "md5": "nZ5usidxfKCdznv8M34Ljw==",
+   "generation": "1629744795494516"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000300.csv.gz",
+   "size": 7847540,
+   "md5": "Y/opvmhcuqEVx8+2++sAnw==",
+   "generation": "1629744795345994"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000301.csv.gz",
+   "size": 7463632,
+   "md5": "Qok75tqEvEqkKwonGKQVgQ==",
+   "generation": "1629744795233141"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000302.csv.gz",
+   "size": 9179762,
+   "md5": "l6/+WGtrOZ+5PMkBf5Dsjw==",
+   "generation": "1629744795425269"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000303.csv.gz",
+   "size": 8299192,
+   "md5": "eg0s8qh7OtWtOkHYYjKy8w==",
+   "generation": "1629744795382210"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000304.csv.gz",
+   "size": 8171444,
+   "md5": "GgVivhxyJ542BkceMqbM2w==",
+   "generation": "1629744795305958"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000305.csv.gz",
+   "size": 8698124,
+   "md5": "vbvdfgedG14r65eRjKOjPA==",
+   "generation": "1629744795367396"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000306.csv.gz",
+   "size": 7875860,
+   "md5": "hkLrqXAWICXp9+l2fpOLQA==",
+   "generation": "1629744795376212"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000307.csv.gz",
+   "size": 8679206,
+   "md5": "S1IOpPo0yK9H39DLch0uqg==",
+   "generation": "1629744795300533"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000308.csv.gz",
+   "size": 8655684,
+   "md5": "ZmJ4uyTumLvlX1M4OZPYmg==",
+   "generation": "1629744795408654"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000309.csv.gz",
+   "size": 8490101,
+   "md5": "xdwwZta+85zQc8kTmCHm/w==",
+   "generation": "1629744795368854"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000310.csv.gz",
+   "size": 8919749,
+   "md5": "zh/KOea/S+lTObj8P06RZg==",
+   "generation": "1629744795613076"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000311.csv.gz",
+   "size": 8880392,
+   "md5": "BKlw9F3lzE0GbiUqyuUpBQ==",
+   "generation": "1629744795460769"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000312.csv.gz",
+   "size": 8487303,
+   "md5": "OLdD001FaS6/gE6xNoLuEw==",
+   "generation": "1629744795359672"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000313.csv.gz",
+   "size": 8831328,
+   "md5": "Vzoayx20/SrOWlhWswIfKQ==",
+   "generation": "1629744795283438"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000314.csv.gz",
+   "size": 7602719,
+   "md5": "a0OvwVqNWYBbEoDHPZqytw==",
+   "generation": "1629744795536436"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000315.csv.gz",
+   "size": 7763489,
+   "md5": "wZVo5BSu2xGc5pOK9aDuEw==",
+   "generation": "1629744795393261"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000316.csv.gz",
+   "size": 8378275,
+   "md5": "bS897lOjvDA26kzf6jPdzQ==",
+   "generation": "1629744795312108"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000317.csv.gz",
+   "size": 8377641,
+   "md5": "+35zIkXf9QunN+oWqpy8ZA==",
+   "generation": "1629744795201110"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000318.csv.gz",
+   "size": 7339635,
+   "md5": "njiA7SJWZYzyprbPXh1E2w==",
+   "generation": "1629744795230092"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000319.csv.gz",
+   "size": 6923673,
+   "md5": "X6+0mVra5vjSrE7W9mEiXA==",
+   "generation": "1629744795206377"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000320.csv.gz",
+   "size": 8409603,
+   "md5": "PAwdcP42UXn79dDdjKVD1Q==",
+   "generation": "1629744795450280"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000321.csv.gz",
+   "size": 7918978,
+   "md5": "FHWz2PKNKd66B/WJYSAB3Q==",
+   "generation": "1629744795398844"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000322.csv.gz",
+   "size": 8483733,
+   "md5": "c5JhHecvLACK0bdJwH5Ptg==",
+   "generation": "1629744795497507"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000323.csv.gz",
+   "size": 10327147,
+   "md5": "WmVB/NxP//Duu35PmSRqtw==",
+   "generation": "1629744795222337"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000324.csv.gz",
+   "size": 8560146,
+   "md5": "fdfxogzSZjOiZKNnw9dONw==",
+   "generation": "1629744795222483"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000325.csv.gz",
+   "size": 6772898,
+   "md5": "2b/1hcrwRC3TcU9r2gV2kg==",
+   "generation": "1629744795428698"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000326.csv.gz",
+   "size": 9476637,
+   "md5": "dy/w0olDBKn9S+9xGTH+qg==",
+   "generation": "1629744795439393"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000327.csv.gz",
+   "size": 7118477,
+   "md5": "G9ZgfQPo1Bi7XswmbMSm0g==",
+   "generation": "1629744795442110"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000328.csv.gz",
+   "size": 8597344,
+   "md5": "s11LIIV1MYI0I8LIRQ5yVA==",
+   "generation": "1629744795722248"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000329.csv.gz",
+   "size": 7330225,
+   "md5": "XVHjNkJ36ygC3eq89TrMgA==",
+   "generation": "1629744795429962"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000330.csv.gz",
+   "size": 8005969,
+   "md5": "sE2GqbTm/icV6QfTTygj1Q==",
+   "generation": "1629744795413985"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000331.csv.gz",
+   "size": 9804218,
+   "md5": "BEfUsJlLNlynci6Y85StmA==",
+   "generation": "1629744795378101"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000332.csv.gz",
+   "size": 8204042,
+   "md5": "whIRZ4NdXDhIR9MsNPv1Qw==",
+   "generation": "1629744795456406"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000333.csv.gz",
+   "size": 8515965,
+   "md5": "DNIhFrZ5sqzBMtUoHw0rsg==",
+   "generation": "1629744795365440"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000334.csv.gz",
+   "size": 8802442,
+   "md5": "/47y3GjIceCA1ehLNZcB5A==",
+   "generation": "1629744795477077"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000335.csv.gz",
+   "size": 7076618,
+   "md5": "zIMOLU16B27JDiw6JHDohA==",
+   "generation": "1629744795372218"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000336.csv.gz",
+   "size": 9230600,
+   "md5": "VSMjR6HklvZpsa/tIvNv/Q==",
+   "generation": "1629744795533481"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000337.csv.gz",
+   "size": 11117659,
+   "md5": "lX5c6DOXUaZM+kv9I51OjA==",
+   "generation": "1629744795743380"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000338.csv.gz",
+   "size": 8313766,
+   "md5": "RtLH2jMYpFKr52kn335p7g==",
+   "generation": "1629744795293082"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000339.csv.gz",
+   "size": 7830773,
+   "md5": "+2IhOaVfDNv2slMM97kB+Q==",
+   "generation": "1629744795297272"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000340.csv.gz",
+   "size": 7479245,
+   "md5": "4ZZk+4zxXrPeeMqu67P9XQ==",
+   "generation": "1629744795417988"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000341.csv.gz",
+   "size": 9900671,
+   "md5": "EYgsJs9FeYodJbalVrArgA==",
+   "generation": "1629744795620655"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000342.csv.gz",
+   "size": 6244654,
+   "md5": "aKDsQo/TAmwEHCkoWgO9WQ==",
+   "generation": "1629744795275347"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000343.csv.gz",
+   "size": 8476205,
+   "md5": "TjRmXg26/AtXTcxLRSEt6A==",
+   "generation": "1629744795514532"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000344.csv.gz",
+   "size": 9252734,
+   "md5": "4kygLDqhQ+vVK+GmTs3h+g==",
+   "generation": "1629744795328762"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000345.csv.gz",
+   "size": 6852001,
+   "md5": "05qYDzJj12JiV9iE/jmfBQ==",
+   "generation": "1629744795337741"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000346.csv.gz",
+   "size": 7586033,
+   "md5": "iSlSsqzO2+VbLydSe8VsRw==",
+   "generation": "1629744795560662"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000347.csv.gz",
+   "size": 8194211,
+   "md5": "lE0oKJR66UcQVbwjuxZRTQ==",
+   "generation": "1629744795501920"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000348.csv.gz",
+   "size": 8266547,
+   "md5": "Pgpw7OZUEAkGzycNM86awQ==",
+   "generation": "1629744795427960"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000349.csv.gz",
+   "size": 9395377,
+   "md5": "/vgeVfgvih9tez/2v26SXA==",
+   "generation": "1629744795357472"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000350.csv.gz",
+   "size": 8213558,
+   "md5": "Nmt2P8oP12bixOsSU4OejQ==",
+   "generation": "1629744795441176"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000351.csv.gz",
+   "size": 8888736,
+   "md5": "qbgZYgyvBHMuY+iGN23iXw==",
+   "generation": "1629744795524824"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000352.csv.gz",
+   "size": 8206091,
+   "md5": "57cINl+V2HKlZtcZI4769Q==",
+   "generation": "1629744795328762"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000353.csv.gz",
+   "size": 6966973,
+   "md5": "+qhvINxQhVk0LcgVkIsPRw==",
+   "generation": "1629744795291052"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000354.csv.gz",
+   "size": 6678091,
+   "md5": "ocx+dHxszyCNJuaRqSX/pQ==",
+   "generation": "1629744795321657"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000355.csv.gz",
+   "size": 7119236,
+   "md5": "+vDqZDFiyWc+dTCws33ODQ==",
+   "generation": "1629744795510908"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000356.csv.gz",
+   "size": 7032479,
+   "md5": "zAe8Ipqtg7PDOd6Oz4jpJw==",
+   "generation": "1629744795507760"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000357.csv.gz",
+   "size": 11068058,
+   "md5": "J6Urds8w5cyq9E0VwVxiMA==",
+   "generation": "1629744795520600"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000358.csv.gz",
+   "size": 9850351,
+   "md5": "4edH1ctlYhnbc1U6q91c1g==",
+   "generation": "1629744795832768"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000359.csv.gz",
+   "size": 7949629,
+   "md5": "wdOHzx7lBjGhOENZFl7siQ==",
+   "generation": "1629744795362775"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000360.csv.gz",
+   "size": 8096774,
+   "md5": "8jwkmLhgDK+/nmP4crZXwQ==",
+   "generation": "1629744795342168"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000361.csv.gz",
+   "size": 9473498,
+   "md5": "lONvbHPXDzr4xDXPcjME8A==",
+   "generation": "1629744795378885"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000362.csv.gz",
+   "size": 7307771,
+   "md5": "eU7PRYf/uZZV1lnv7+ZAlQ==",
+   "generation": "1629744795436355"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000363.csv.gz",
+   "size": 6980613,
+   "md5": "eKk3zLVig1aJNtUGtz2B0g==",
+   "generation": "1629744795401544"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000364.csv.gz",
+   "size": 6856029,
+   "md5": "TTfUAaTQSQQ1CNwh7Un0pw==",
+   "generation": "1629744795459212"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000365.csv.gz",
+   "size": 8636694,
+   "md5": "YpE6kzlibLm+f8WD3FsLBw==",
+   "generation": "1629744795515626"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000366.csv.gz",
+   "size": 8883535,
+   "md5": "6uZ2yEzaAvwYeZjtR6KK3Q==",
+   "generation": "1629744795618365"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000367.csv.gz",
+   "size": 7294134,
+   "md5": "ZVlYj2chitaAtf3HkHcmaw==",
+   "generation": "1629744795627836"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000368.csv.gz",
+   "size": 7872311,
+   "md5": "RRjMiC54oOgojL/1v4Druw==",
+   "generation": "1629744795295054"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000369.csv.gz",
+   "size": 7560946,
+   "md5": "6K3wl7ImtIYrHJWP+mRK0w==",
+   "generation": "1629744795413217"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000370.csv.gz",
+   "size": 7507914,
+   "md5": "B8GjZz70/2WQNBOlALLPeA==",
+   "generation": "1629744795534572"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000371.csv.gz",
+   "size": 7805288,
+   "md5": "rFyW1h41uS/tJi3hvVbRtQ==",
+   "generation": "1629744795528430"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000372.csv.gz",
+   "size": 10062367,
+   "md5": "PtD08+ED2a+DZLClRo/Frg==",
+   "generation": "1629744795900197"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000373.csv.gz",
+   "size": 9985730,
+   "md5": "QHlsLxUeUYBXphax+VpOdg==",
+   "generation": "1629744795799522"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000374.csv.gz",
+   "size": 7151670,
+   "md5": "YHYCpbhozPWDO5XhrN2xMA==",
+   "generation": "1629744795539011"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000375.csv.gz",
+   "size": 6944497,
+   "md5": "6A9SRFgnslmLAJkL/uZaIA==",
+   "generation": "1629744795540224"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000376.csv.gz",
+   "size": 7734364,
+   "md5": "lEEluf3uCBdeqUCnoyd/iA==",
+   "generation": "1629744795570516"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000377.csv.gz",
+   "size": 8036469,
+   "md5": "8W6Z4oFfHIlyfqd8Ng7foQ==",
+   "generation": "1629744795493149"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000378.csv.gz",
+   "size": 7792703,
+   "md5": "7E6HWgVMdTaZlaQezHY2wA==",
+   "generation": "1629744795515317"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000379.csv.gz",
+   "size": 8223350,
+   "md5": "0CSlqjRCMYODn/26LHc+2w==",
+   "generation": "1629744795506674"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000380.csv.gz",
+   "size": 7144232,
+   "md5": "2Ka5Ao7SHaejD8F+nEZuEA==",
+   "generation": "1629744795398475"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000381.csv.gz",
+   "size": 7665950,
+   "md5": "tkpFPkrF8TM8pForlkvcUw==",
+   "generation": "1629744795433247"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000382.csv.gz",
+   "size": 8748323,
+   "md5": "9pz5Rc1cM763oTFNsix77w==",
+   "generation": "1629744795622638"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000383.csv.gz",
+   "size": 8205968,
+   "md5": "M7MlQxZVJEczeF+/lcNLjw==",
+   "generation": "1629744795529222"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000384.csv.gz",
+   "size": 7412494,
+   "md5": "uUev0aTQZE4S2F7r1bKVsQ==",
+   "generation": "1629744795539009"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000385.csv.gz",
+   "size": 7999263,
+   "md5": "deyvhJhG2RfRPYH3jB2r6g==",
+   "generation": "1629744795400778"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000386.csv.gz",
+   "size": 7952955,
+   "md5": "3bPB9jlr3ejgK0QYBI1+Dw==",
+   "generation": "1629744795357342"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000387.csv.gz",
+   "size": 7100039,
+   "md5": "0KYfzYUEp8wdFDczmQK+nA==",
+   "generation": "1629744795682782"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000388.csv.gz",
+   "size": 8816349,
+   "md5": "MsYdLmh55mjdHs/Lx2CRtA==",
+   "generation": "1629744795595096"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000389.csv.gz",
+   "size": 6921127,
+   "md5": "Y178v8R1ozMTt2OdcxLSLQ==",
+   "generation": "1629744795336134"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000390.csv.gz",
+   "size": 6030975,
+   "md5": "Ug4WdKK+XePuAt0SRgXvvg==",
+   "generation": "1629744795521228"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000391.csv.gz",
+   "size": 6369226,
+   "md5": "XmAEbsLxjdPBIteOdZoHlw==",
+   "generation": "1629744795570803"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000392.csv.gz",
+   "size": 7821229,
+   "md5": "Yv4UCH55FaghVQp/e9mLnA==",
+   "generation": "1629744795328406"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000393.csv.gz",
+   "size": 7421107,
+   "md5": "rKXoOCPjYUbGOWlsNRwnLg==",
+   "generation": "1629744795354962"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000394.csv.gz",
+   "size": 8293756,
+   "md5": "rUnTyfl7JOB/9XxTmAKxcQ==",
+   "generation": "1629744795379228"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000395.csv.gz",
+   "size": 8742270,
+   "md5": "KCEIwuiPgaGx/+2JEPpa7w==",
+   "generation": "1629744795628330"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000396.csv.gz",
+   "size": 8937491,
+   "md5": "8zqetpk5kmJZmL9XYNviPA==",
+   "generation": "1629744795585752"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000397.csv.gz",
+   "size": 7232299,
+   "md5": "TXPTtDE1QFmzg7IbOg9PeQ==",
+   "generation": "1629744795406688"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000398.csv.gz",
+   "size": 9605931,
+   "md5": "eYWAx59OXKnf2Ik+3wUuRQ==",
+   "generation": "1629744795486133"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000399.csv.gz",
+   "size": 7823892,
+   "md5": "MEH7FdWNiLmYYveZR/g4Qw==",
+   "generation": "1629744795418214"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000400.csv.gz",
+   "size": 7035300,
+   "md5": "qgVq0Zfe2XFz2CBoRESHXg==",
+   "generation": "1629744795554576"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000401.csv.gz",
+   "size": 7514387,
+   "md5": "+7mZvQMxOHgVejW834Wrqg==",
+   "generation": "1629744795573145"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000402.csv.gz",
+   "size": 6164337,
+   "md5": "rephD/vyb5Wv8iUcoBEf7A==",
+   "generation": "1629744795350378"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000403.csv.gz",
+   "size": 7051923,
+   "md5": "p9dlpDYDY1/F8mH7h/wG4w==",
+   "generation": "1629744795711166"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000404.csv.gz",
+   "size": 7383835,
+   "md5": "4UkX3mb1x57u6KDq/jXfEw==",
+   "generation": "1629744795458149"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000405.csv.gz",
+   "size": 8294500,
+   "md5": "0ywaMFE/kcxdXtjXimiYxQ==",
+   "generation": "1629744795615547"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000406.csv.gz",
+   "size": 8115054,
+   "md5": "LDc2zQ97Vt+QE2QVbGAbfw==",
+   "generation": "1629744795397458"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000407.csv.gz",
+   "size": 8703063,
+   "md5": "vmvpXyKowqoYP1ePvFWvjA==",
+   "generation": "1629744795536911"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000408.csv.gz",
+   "size": 8308459,
+   "md5": "3wrUz3YNyNxBsm6GrmGhDg==",
+   "generation": "1629744795891892"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000409.csv.gz",
+   "size": 7506965,
+   "md5": "tIVbxB4uNo+LMk9tHAmn6A==",
+   "generation": "1629744795623130"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000410.csv.gz",
+   "size": 8532805,
+   "md5": "2jp2n4R6rEtcNQ/F41TjNw==",
+   "generation": "1629744795625968"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000411.csv.gz",
+   "size": 6656477,
+   "md5": "h1sq+664U+pMBES+v+n4tw==",
+   "generation": "1629744795776222"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000412.csv.gz",
+   "size": 8547717,
+   "md5": "hKAbAzWUgO0NVHzOx4GD4w==",
+   "generation": "1629744795557516"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000413.csv.gz",
+   "size": 7339753,
+   "md5": "8WQnAbubAkMTDwVmBQ/FfQ==",
+   "generation": "1629744795596926"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000414.csv.gz",
+   "size": 6613863,
+   "md5": "5y7w0XaAsVOVngLXprtyEg==",
+   "generation": "1629744795642836"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000415.csv.gz",
+   "size": 7557536,
+   "md5": "NewaDtj2JI/bl1Cg0gmhQQ==",
+   "generation": "1629744795580208"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000416.csv.gz",
+   "size": 6823851,
+   "md5": "x/5nFFI+MDyaAB3OabEYQw==",
+   "generation": "1629744795484904"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000417.csv.gz",
+   "size": 7578849,
+   "md5": "HKfSZme1HkgQwXBIXrx26g==",
+   "generation": "1629744796977022"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000418.csv.gz",
+   "size": 7164809,
+   "md5": "Et2GueGm1aLupe0ml0VENA==",
+   "generation": "1629744795762906"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000419.csv.gz",
+   "size": 6675937,
+   "md5": "AVfDSeZ0oj0GnFPZtIjZJA==",
+   "generation": "1629744795769525"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000420.csv.gz",
+   "size": 7408425,
+   "md5": "hUvvEgXaJtmIlAtP4l5mLg==",
+   "generation": "1629744795610055"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000421.csv.gz",
+   "size": 8574535,
+   "md5": "8jmdwiXi9jfQtf9CpeMKPg==",
+   "generation": "1629744795775931"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000422.csv.gz",
+   "size": 7216396,
+   "md5": "8DBWwBBzfNPsIFLm9a7xQQ==",
+   "generation": "1629744795576280"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000423.csv.gz",
+   "size": 7511415,
+   "md5": "gl1mj8PVmVXpuHB9Onkeww==",
+   "generation": "1629744795638242"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000424.csv.gz",
+   "size": 6432947,
+   "md5": "5RFG0w3ZIOpOPy+8ttrOzA==",
+   "generation": "1629744795630500"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000425.csv.gz",
+   "size": 6915668,
+   "md5": "PBzMMQQbxOpgHD3KZoKFoQ==",
+   "generation": "1629744795766129"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000426.csv.gz",
+   "size": 7111149,
+   "md5": "cnwGcVaa88sy1xS6p7/Xfw==",
+   "generation": "1629744795507657"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000427.csv.gz",
+   "size": 6889307,
+   "md5": "cSAQWhP+tgZI+zZfcvvG4Q==",
+   "generation": "1629744795587579"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000428.csv.gz",
+   "size": 6412559,
+   "md5": "b40qYtsOfjqtheib1cO5Kg==",
+   "generation": "1629744795748217"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000429.csv.gz",
+   "size": 5671713,
+   "md5": "vIL/9/y6EWrhNGQPhs+m+A==",
+   "generation": "1629744795561683"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000430.csv.gz",
+   "size": 8871709,
+   "md5": "emtrBn2/cOWk2NSuxicplQ==",
+   "generation": "1629744795765689"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000431.csv.gz",
+   "size": 7562161,
+   "md5": "SbEfnjZhyn8nT9UoxRqE9Q==",
+   "generation": "1629744795598919"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000432.csv.gz",
+   "size": 6995673,
+   "md5": "7N1e4ughGjqIa2NZo4QIzA==",
+   "generation": "1629744795757190"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000433.csv.gz",
+   "size": 6679530,
+   "md5": "n5In2jbjYPTRoAEsCqUQBQ==",
+   "generation": "1629744795835420"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000434.csv.gz",
+   "size": 8084156,
+   "md5": "aSqzwdFVjnnx4lxh+tjHQg==",
+   "generation": "1629744795616032"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000435.csv.gz",
+   "size": 9219860,
+   "md5": "eSF3HF2Q5rXXc28VBZg12A==",
+   "generation": "1629744795814400"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000436.csv.gz",
+   "size": 8450399,
+   "md5": "Swi9beZfoHAIvxhdMX5Fcw==",
+   "generation": "1629744795820975"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000437.csv.gz",
+   "size": 7197534,
+   "md5": "21240bAaniYHCVXu+mv2Zg==",
+   "generation": "1629744795701267"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000438.csv.gz",
+   "size": 7305589,
+   "md5": "QrpIrRkwJyFp1q8z/qjvPA==",
+   "generation": "1629744795840188"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000439.csv.gz",
+   "size": 8220495,
+   "md5": "p/DC3AnnmiMiIqW/A6m+Ag==",
+   "generation": "1629744795796935"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000440.csv.gz",
+   "size": 9018114,
+   "md5": "UCo656/T007GfZq5mvBP9A==",
+   "generation": "1629744796064437"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000441.csv.gz",
+   "size": 8221614,
+   "md5": "j5wIrG0lswXS1kOnM9ROIQ==",
+   "generation": "1629744795957926"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000442.csv.gz",
+   "size": 7673108,
+   "md5": "jRQkLqSHyj2ZQnaib+RIAQ==",
+   "generation": "1629744795822292"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000443.csv.gz",
+   "size": 6979319,
+   "md5": "gxEgYOqnPhRE7Sxgq5IGcw==",
+   "generation": "1629744795877682"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000444.csv.gz",
+   "size": 6721773,
+   "md5": "Pe9OAJIxYm8H4Z47hR6rAg==",
+   "generation": "1629744795881611"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000445.csv.gz",
+   "size": 7886642,
+   "md5": "bawnyd66LWP1Rm3hlxWf5A==",
+   "generation": "1629744795901951"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000446.csv.gz",
+   "size": 8489693,
+   "md5": "KjZWpmjTN9txtazwnFJdhg==",
+   "generation": "1629744795838045"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000447.csv.gz",
+   "size": 8680295,
+   "md5": "WcbJZiyCxIkAdSdBPoxLGw==",
+   "generation": "1629744795849047"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000448.csv.gz",
+   "size": 6867750,
+   "md5": "adJJI7tSXBwEIIKfd6R+9g==",
+   "generation": "1629744795807502"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000449.csv.gz",
+   "size": 7397248,
+   "md5": "3NLKLBXB+k/2bPcbfsPLOA==",
+   "generation": "1629744795680761"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000450.csv.gz",
+   "size": 6434055,
+   "md5": "3omLh+ddIHRjkmGNzN7P6w==",
+   "generation": "1629744795620307"
+  },
+  {
+   "name": "data/20210601/c3/tables/segments/counts000000000451.csv.gz",
+   "size": 7135890,
+   "md5": "W83F8Ucdd5PybMxX5DUBeg==",
+   "generation": "1629744795777381"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "source": "repro/h01/h01_synapse_counts.py (this repository), full pass over all 452 per-segment count files of gs://h01-release/data/20210601/c3/tables/segments/, every file's md5 checked against the bucket (h01_synapse_counts_manifest.json), run 2026-12-11",
+ "files": 452,
+ "rows": 777154918,
+ "incomingTotal": 149871669,
+ "num_incoming_excitatory": 109214941,
+ "num_incoming_inhibitory": 40656728,
+ "paper": {
+  "total": 149871669,
+  "excitatory": 111272315,
+  "inhibitory": 38599354
+ },
+ "same_as_2026-10-18_private_run": true
+}
