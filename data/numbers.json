@@ -4,7 +4,7 @@
   "value": "98%",
   "claim": "of neurons in this human cortex sample sit within 50 µm of a blood vessel",
   "map": "h01",
-  "method": "10,441 neuron cell-body centres (somas.csv, away from the sample edges) to the nearest vertex of the finest blood-vessel meshes (1,477 segments). Median 22.9 µm; max 141 µm.",
+  "method": "10,441 neuron cell-body centres (somas.csv, away from the sample edges) to the nearest vertex of the finest blood-vessel meshes (1,477 segments). Median 22.9 µm; max 141 µm. Within 50 µm: 10,223 of 10,441 = 97.9% (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/neurons-near-vessels.py (needs DracoPy and numpy).",
   "caveat": "Distance to mesh vertices (spacing ~1.6 µm); the vessel segmentation may miss some capillaries, so true distances may be shorter. One ~1 mm³ sample of human temporal cortex.",
   "source": "ours",
   "post": "/blog/how-close-are-neurons-to-blood-vessels",
@@ -29,7 +29,7 @@
      "release": null
     }
    ],
-   "script": null
+   "script": "scripts/neurons-near-vessels.py"
   }
  },
  {
@@ -135,7 +135,7 @@
   "value": "almost all",
   "claim": "inputs within 20 µm of the cell body of one pyramidal neuron in this human cortex sample are inhibitory",
   "map": "h01",
-  "method": "All input synapses of cell 6644185383 in both public synapse releases; within 20 µm of the soma centre: 97.7% (20210601) and 96.5% (20210729, the release that matches the paper).",
+  "method": "All input synapses of cell 6644185383 in both public synapse releases; within 20 µm of the soma centre: 97.7% (20210601) and 96.5% (20210729, the release that matches the paper). Soma centre: densest 10 µm cell of the cell mesh, refined by mean-shift (radius 15 µm) (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/inhibition-near-soma.py (needs DracoPy and numpy).",
   "caveat": "One cell. Labels partly depend on whether a synapse sits on a spine.",
   "source": "ours",
   "post": "/blog/which-h01-release-synapse-tables",
@@ -154,7 +154,7 @@
      "release": "20210601, 20210729"
     }
    ],
-   "script": null
+   "script": "scripts/inhibition-near-soma.py"
   }
  },
  {
@@ -189,7 +189,7 @@
   "value": "245 µm²",
   "claim": "of a glial cell's surface pressed against a neuron's cell body in this human cortex sample",
   "map": "h01",
-  "method": "Finest meshes of the gallery's 'parasitic_glial' cells: glial surface within 0.25 µm of the neuron (8% of the glial surface; ~5% of the neuron's cell-body surface).",
+  "method": "Finest meshes of the gallery's 'parasitic_glial' cells (glial cell 3036468700 at the finest level, neuron 2104939055 at the next level; the finest level gives 246 µm²): glial surface in triangles whose three vertices all lie within 0.25 µm of a neuron mesh vertex = 245 µm² of 3,067 µm² (8%). The ~5% is a share of mesh vertices, not of area: 3,276 of the 60,354 neuron vertices within 12 µm of its cell-body centre lie within 0.25 µm of the glial cell (5.4%) (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/glia-on-neuron.py (needs DracoPy and numpy).",
   "caveat": "One pair of cells; the glial cell is labelled microglia/OPC.",
   "source": "ours",
   "post": null,
@@ -208,7 +208,7 @@
      "release": null
     }
    ],
-   "script": null
+   "script": "scripts/glia-on-neuron.py"
   }
  },
  {
