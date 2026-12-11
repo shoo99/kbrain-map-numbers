@@ -1536,5 +1536,38 @@
    ],
    "script": "scripts/fly-acetylcholine.py"
   }
+ },
+ {
+  "id": "fly-male-specific",
+  "value": "266 types",
+  "claim": "of neuron types in the Male CNS connectome of one male fruit fly are labelled male-specific (312 with \"potentially male-specific\"; the paper's abstract says 289); they hold 1,258 neurons, under 1% of the nervous system",
+  "map": "male-cns",
+  "method": "dimorphism tags in the public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/tags_property), cell types from type_property. Neurons = 164,606 bodies with a superclass tag. dimorphism:male-specific: 1,258 neurons (0.76%) in 266 types; with potentially_male-specific: 1,420 neurons (0.86%) in 312 types (ours). Second check: 1,036 of the 1,258 (82.4%) also carry a fruDsx tag (fruitless / doublesex expression), against 5,012 of all 164,606 neurons (3.0%) (ours). Paper: Berg et al. 2026, Cell, abstract: \"289 male-specific ... types\". Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-male-specific.py",
+  "caveat": "One male fly. The dimorphism and fruDsx labels are the release's own annotations; this card counts them as given and does not check how they were assigned. The paper's 289 cannot be reproduced exactly from the public labels: 266 counts only \"male-specific\", 312 adds \"potentially male-specific\". The release's companion website (Dimorphism Explorer) listed 312 male-specific types when we checked it on 2026-12-04.",
+  "source": "ours + paper",
+  "post": null,
+  "video": null,
+  "date": "2026-12-11",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours + paper",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/type_property",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-male-specific.py"
+  }
  }
 ]
