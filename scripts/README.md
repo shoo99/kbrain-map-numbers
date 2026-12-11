@@ -2,11 +2,13 @@
 
 One script per card, named after the card `id`. Each script downloads or reads the public files it needs and prints the card's value, so anyone can check it.
 
-15 scripts cover 16 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`). Seven cards with a value of our own have no script here yet: `oligodendrocytes-vs-neurons`, `inhibition-near-soma` and `fly-dopamine-neurons` (scripts not yet standalone), and `neurons-near-vessels`, `whorled-axon`, `glia-on-neuron` and `fly-nerve-cord` (they need cell meshes or fly segment data). For these, the card's `method` field describes how the value was obtained.
+26 scripts cover 27 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`). One card with a value of our own has no script yet: `whorled-axon` (see its `method` field).
 
 To run every script and see each result under its card's value: `python run_all.py`.
 
-Requirements: Python 3, standard library only. Run from any folder; downloads are kept in `./cache` (or the folder given as the first argument).
+Requirements: Python 3. All scripts use the standard library only, except the three H01 mesh scripts `neurons-near-vessels.py`, `inhibition-near-soma.py` and `glia-on-neuron.py`, which decode 3D meshes and need `pip install DracoPy numpy` (`run_all.py` reports them as skipped without these). Run from any folder; downloads are kept in `./cache` (or the folder given as the first argument).
+
+**Pinned inputs.** Every whole file the scripts download is checked against the SHA-256 in `checksums.json` (recorded 2026-12-11; each entry notes the earliest local copy with the same hash, i.e. the file the card was counted from). If a public file changes, the script stops instead of printing a number from different data. The H01 mesh and synapse shards are read by HTTP byte range; `_h01.py` records each object's generation and MD5 and stops if the generation changes. The fly annotation files used by `fly-neuron-pairs.py` are pinned in `../repro/malecns/checksums.json`.
 
 | Card | Script | Prints |
 |---|---|---|
@@ -25,5 +27,16 @@ Requirements: Python 3, standard library only. Run from any folder; downloads ar
 | layer5-et-biggest-nuclei | `layer5-et-biggest-nuclei.py` | 437.7 (5P-ET) vs 295.9 (23P) µm³ median nucleus, 1.48× |
 | most-common-glia | `most-common-glia.py` | human layers 1-6: oligodendrocytes 48.6%, astrocytes 24.4% of glia; mouse: astrocytes 40.9%, oligodendrocytes 36.7% |
 | layer6-ct-minority | `layer6-ct-minority.py` | layer 6 pyramidal 18,591: 6P-CT 6,823 (36.7%) vs 6P-IT 11,740 (63.1%); hand-typed 143 of 363 CT (39.4%) |
+| oligodendrocytes-vs-neurons | `oligodendrocytes-vs-neurons.py` | OLIGO 20,139 vs neurons 16,087 (whole volume; matches Table S5) |
+| neurons-near-vessels | `neurons-near-vessels.py` | 10,223 of 10,441 neurons away from the edges within 50 µm of a vessel-mesh vertex (97.9%); median 22.9 µm, max 141 µm |
+| inhibition-near-soma | `inhibition-near-soma.py` | cell 6644185383, inputs within 20 µm of the soma centre: 97.7% inhibitory (release 20210601), 96.5% (20210729) |
+| glia-on-neuron | `glia-on-neuron.py` | 245 µm² of the glial cell's 3,067 µm² surface within 0.25 µm of the neuron (8%); 5.4% of the neuron's cell-body vertices |
+| unlabelled-cells | `unlabelled-cells.py` | MICrONS 32.4% of 144,120 nuclei without broad_type; H01 692 UNKNOWN = 1.4% |
+| layer4-not-most | `layer4-not-most.py` | MICrONS excitatory labels: 23P 19,744, layer 6 18,591, 4P 14,767 (3rd) |
+| fly-acetylcholine | `fly-acetylcholine.py` | consensusNt acetylcholine 103,692 of 164,606 (63.0%) |
+| fly-descending-few | `fly-descending-few.py` | descending_neuron 1,314 of 164,606 (0.80%) |
+| fly-neuron-pairs | `fly-neuron-pairs.py` | 5,246 of 11,751 types are exactly one left + one right neuron (45%); 6.4% of typed neurons |
+| fly-nerve-cord | `fly-nerve-cord.py` | vnc_* 20,350 + ascending 1,846 = 22,196 of 164,606 (13.5%) |
+| fly-dopamine-neurons | `fly-dopamine-neurons.py` | 392 tagged dopamine, 390 without the 2 DPM neurons; 803,309 output synapses |
 
-`_tables.py` holds the shared download and table-reading code for the scripts above.
+`_tables.py` holds the shared download (with the checksum check) and table-reading code; `_h01.py` reads the H01 precomputed meshes and synapse annotations (sharded index, Draco meshes).

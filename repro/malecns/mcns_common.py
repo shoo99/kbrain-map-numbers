@@ -5,6 +5,7 @@ https://storage.googleapis.com/flyem-male-cns/<path>. They are cached in
 ./data next to this script. Nothing larger than ~40 MB is fetched.
 """
 import collections
+import hashlib
 import json
 import os
 import sys
@@ -40,6 +41,17 @@ def fetch(name, url=None):
         with urllib.request.urlopen(req) as r, open(path + ".part", "wb") as f:
             f.write(r.read())
         os.replace(path + ".part", path)
+    pins = os.path.join(HERE, "checksums.json")
+    if os.path.exists(pins):
+        with open(pins, encoding="utf-8") as f:
+            pin = json.load(f)["files"].get(name)
+        if pin:
+            h = hashlib.sha256()
+            with open(path, "rb") as f:
+                for block in iter(lambda: f.read(1 << 20), b""):
+                    h.update(block)
+            if h.hexdigest() != pin["sha256"]:
+                sys.exit("checksum mismatch for %s: the public file has changed since the counts were made" % name)
     return path
 
 

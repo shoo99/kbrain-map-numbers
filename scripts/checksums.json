@@ -1,5 +1,5 @@
 {
- "note": "SHA-256 of every public file the card scripts read, downloaded fresh on 2026-12-11. identical_copy_since = earliest local copy with the same hash (the cards were counted on these files). _tables.fetch() stops if a download differs.",
+ "note": "SHA-256 of every public file the card scripts read, downloaded fresh on 2026-12-11. identical_copy_since = earliest local copy with the same hash (the cards were counted on these files). _tables.fetch() stops if a download differs. H01 mesh/synapse shard files are read by HTTP byte range (cache/h01_ranges); _h01.py records each object's generation and md5 and stops if the generation changes. Some H01 info files are stored gzip-compressed in the bucket; their hash is of the bytes as served.",
  "checked": "2026-12-11",
  "files": {
   "somas.csv": {
@@ -36,6 +36,54 @@
    "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/segmentation/numeric_properties/info",
    "sha256": "0afcfbb1ea45d42583e4ce3ab673a74fd8c1ca3e871a56a206cedefc6094389f",
    "bytes": 5027942,
+   "identical_copy_since": "2026-12-11"
+  },
+  "h01_c3_info.json": {
+   "url": "https://storage.googleapis.com/h01-release/data/20210601/c3/info",
+   "sha256": "006bdd54434e4153c8f2fd256c9f8d99ba27f2f5823815721fbebd49c1e032b5",
+   "bytes": 778,
+   "identical_copy_since": "2026-12-11"
+  },
+  "h01_c3_mesh_info.json": {
+   "url": "https://storage.googleapis.com/h01-release/data/20210601/c3/mesh/info",
+   "sha256": "e012dddc855f03403604eaa7067dc0651032a5cab4566abc9693a461c6e2b052",
+   "bytes": 440,
+   "identical_copy_since": "2026-12-11"
+  },
+  "h01_synapses_20210601_info.json": {
+   "url": "https://storage.googleapis.com/h01-release/data/20210601/c3/synapses/precomputed/info",
+   "sha256": "af4eb49db43580f72c18c92edc641fcfa9daa5defca9a678a96e0d55e57b37e4",
+   "bytes": 798,
+   "identical_copy_since": "2026-12-11"
+  },
+  "h01_synapses_20210729_info.json": {
+   "url": "https://storage.googleapis.com/h01-release/data/20210729/c3/synapses/precomputed/info",
+   "sha256": "3b81ffe96235db87df8c906cce615a386342fa28a8bc4d9b8ab18068d30cdd35",
+   "bytes": 5955,
+   "identical_copy_since": "2026-12-11"
+  },
+  "h01_blood_vessels_segmented_info.json": {
+   "url": "https://storage.googleapis.com/h01-release/data/20210601/blood_vessels_segmented/info",
+   "sha256": "a202b96d671d8977d7a562ff63b7038bc287ab37c63b39a418380702287f90e4",
+   "bytes": 586,
+   "identical_copy_since": "2026-12-11"
+  },
+  "h01_blood_vessels_segmented_mesh_info.json": {
+   "url": "https://storage.googleapis.com/h01-release/data/20210601/blood_vessels_segmented/mesh/info",
+   "sha256": "714205c8d2c5bdcc8d7058a010cf0eff1104e006b55ae2ebceb5e9993ead66d1",
+   "bytes": 443,
+   "identical_copy_since": "2026-12-11"
+  },
+  "h01_gallery_blood_vessels.json": {
+   "url": "https://storage.googleapis.com/h01-release/assets/neuroglancer_states/20210601/gallery/blood_vessels.json",
+   "sha256": "04486aa90f40b0020123f50a106d89b02b93a65b5ae1d5267750a9762cb2e050",
+   "bytes": 27088,
+   "identical_copy_since": "2026-12-11"
+  },
+  "h01_gallery_parasitic_glial.json": {
+   "url": "https://storage.googleapis.com/h01-release/assets/neuroglancer_states/20210601/gallery/parasitic_glial.json",
+   "sha256": "7cc8501413f63d51b45df826f1232a38ce91ddf4ba59a9fe4c063a47ee6923ae",
+   "bytes": 5874,
    "identical_copy_since": "2026-12-11"
   }
  }

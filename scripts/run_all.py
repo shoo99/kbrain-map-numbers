@@ -2,8 +2,10 @@
 """Run every card script and print its output under the card's value and claim, for checking by eye.
 
 Usage (from any folder):  python run_all.py [cache_dir]
-Python 3, standard library only. The first run downloads about 12 MB of public tables into ./cache
-(or cache_dir) and the fly tag files; later runs reuse them.
+Python 3. All scripts use the standard library only, except the three H01 mesh scripts
+(neurons-near-vessels, inhibition-near-soma, glia-on-neuron), which need  pip install DracoPy numpy
+and are reported as SKIPPED without them. Downloads are cached in ./cache (or cache_dir) and checked
+against checksums.json; later runs reuse them.
 """
 import json
 import os
@@ -26,6 +28,8 @@ for n in names:
     print(r.stdout.strip() or "(no output)")
     if r.returncode == 0:
         ok += 1
+    elif "No module named 'DracoPy'" in r.stderr or "No module named 'numpy'" in r.stderr:
+        print("SKIPPED: this script decodes 3D meshes and needs  pip install DracoPy numpy")
     else:
         print("ERROR (exit %d): %s" % (r.returncode, r.stderr.strip()[-400:]))
 print("=" * 78)
