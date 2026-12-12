@@ -6,6 +6,9 @@ date-released: "2026-12-12"
 doi: "10.5281/zenodo.24770777"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25125914"
+    description: "Version 1.1.0"
+  - type: doi
     value: "10.5281/zenodo.24781569"
     description: "Version 1.0.3"
   - type: doi
