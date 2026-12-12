@@ -1,0 +1,311 @@
+==============================================================================
+CARD  fly-acetylcholine   value on the card: 63%
+CLAIM of the neurons in the Male CNS connectome of one male fruit fly are predicted to use acetylcholine as their transmitter (103,692 of 164,606)
+------------------------------------------------------------------------------
+Neurons with a superclass tag: 164606
+  acetylcholine   103692   63.0%
+  glutamate        29295   17.8%
+  gaba             22051   13.4%
+  histamine         5904    3.6%
+  unclear           2957    1.8%
+  dopamine           392    0.2%
+  (no tag)           166    0.1%
+  octopamine         101    0.1%
+  serotonin           48    0.0%
+acetylcholine: 103692 of 164606 = 63.0%
+==============================================================================
+CARD  fly-descending-few   value on the card: 0.8%
+CLAIM of the fruit-fly neurons in the Male CNS connectome are descending neurons, the cells that carry signals from the brain down to the nerve cord (1,314 of 164,606, about 1 in 125)
+------------------------------------------------------------------------------
+Bodies with a superclass tag: 164606
+descending_neuron: 1314 = 0.80% (about 1 in 125)
+All superclasses with 'descending': {'descending_neuron': 1314, 'sensory_descending': 12, 'efferent_descending': 4} = 1330 (0.81%)
+All superclasses with 'ascending':  {'ascending_neuron': 1846, 'sensory_ascending': 537, 'efferent_ascending': 8, 'sensory_ascending_tbc': 2} = 2393 (1.45%)
+ascending_neuron vs descending_neuron: 1846 vs 1314
+==============================================================================
+CARD  fly-dopamine-neurons   value on the card: 390
+CLAIM predicted dopamine neurons in the Male CNS connectome of one male fruit fly
+------------------------------------------------------------------------------
+tagged consensusNt:dopamine: 392 (of which DPM: 2)
+predicted dopamine neurons, DPM left out: 390 (without a cell type: 0)
+their output synapses (syn_downstream): 803309 (with DPM: 860301)
+==============================================================================
+CARD  fly-histamine-neurons   value on the card: 8
+CLAIM named histamine neurons outside the visual system, in the Male CNS connectome of one male fruit fly
+------------------------------------------------------------------------------
+Histamine-predicted bodies: 5910
+  superclass:ol_sensory: 4114
+  superclass:ol_intrinsic: 1782
+  superclass:?: 6
+  superclass:ascending_neuron: 4
+  superclass:cb_intrinsic: 2
+  superclass:vnc_intrinsic: 2
+Outside the optic lobes: 14
+  with a cell-type name: 8 ['AN27X004', 'AN27X004', 'AN27X008', 'AN27X008', 'GNG043', 'GNG043', 'IN27X004', 'IN27X004']
+  without a type name: 6
+==============================================================================
+CARD  fly-male-specific   value on the card: 266 types
+CLAIM of neuron types in the Male CNS connectome of one male fruit fly are labelled male-specific (312 with "potentially male-specific"; the paper's abstract says 289); they hold 1,258 neurons, under 1% of the nervous system
+------------------------------------------------------------------------------
+neurons with a superclass tag: 164606
+  male-specific                    neurons  1258  types  266  with a fruDsx tag  1036
+  potentially_male-specific        neurons   162  types   47  with a fruDsx tag    93
+  sexually_dimorphic               neurons   771  types  103  with a fruDsx tag   282
+  potentially_sexually_dimorphic   neurons   177  types   65  with a fruDsx tag    36
+male-specific: 266 types (312 with 'potentially'); paper abstract: 289
+male-specific neurons: 1258 of 164606 = 0.76% (1420 = 0.86% with 'potentially')
+of the male-specific neurons, 1036 carry a fruDsx tag = 82.4%
+for comparison, all neurons with a fruDsx tag: 5012 of 164606 = 3.0%
+==============================================================================
+CARD  fly-nerve-cord   value on the card: 22,196 of 164,606
+CLAIM fruit-fly neurons (about 1 in 7) are wired into the nerve cord, in the Male CNS connectome of one male fly
+------------------------------------------------------------------------------
+vnc_intrinsic         13151
+  vnc_sensory            6365
+  vnc_motor               708
+  vnc_efferent             94
+  vnc_endocrine            22
+  vnc_sensory_tbc           9
+  vnc_tbc                   1
+  ascending_neuron       1846
+nerve-cord neurons: vnc_* 20350 + ascending 1846 = 22196 of 164606 = 13.5% (about 1 in 7)
+==============================================================================
+CARD  fly-neuron-pairs   value on the card: 45%
+CLAIM of the neuron types in the Male CNS connectome of one male fruit fly are exactly one pair, one neuron on the left and one on the right (5,246 of 11,751 types); those pairs hold 6% of the neurons
+------------------------------------------------------------------------------
+neurons (superclass non-empty): 166700; with a type: 164506; types: 11751
+  exactly one left + one right neuron        5246  44.6%
+  3 to 9 neurons                             4806  40.9%
+  10 to 99 neurons                           1089   9.3%
+  100 or more neurons                         180   1.5%
+  1 or 2 neurons, not a left-right pair       430   3.7%
+neurons in those left-right pair types: 10492 of 164506 typed neurons = 6.4%
+types with exactly 2 neurons: 5357, of which one left + one right: 5246
+largest types: R1-R6 3377, Tm3 2054, T3 1940
+==============================================================================
+CARD  fly-optic-lobes   value on the card: 54%
+CLAIM of the fruit-fly neurons in the Male CNS connectome are optic-lobe neurons (89,390 of 164,606); the central brain holds about 1 in 5 (32,160)
+------------------------------------------------------------------------------
+Bodies with a superclass tag: 164606 (without: 463)
+  ol_intrinsic            89390   54.3%
+  cb_intrinsic            32160   19.5%
+  vnc_intrinsic           13151    8.0%
+  visual_projection        9201    5.6%
+  vnc_sensory              6365    3.9%
+  cb_sensory               4868    3.0%
+  ol_sensory               4114    2.5%
+  ascending_neuron         1846    1.1%
+  descending_neuron        1314    0.8%
+  vnc_motor                 708    0.4%
+  visual_centrifugal        563    0.3%
+  sensory_ascending         537    0.3%
+  cb_motor                  107    0.1%
+  vnc_efferent               94    0.1%
+  cb_endocrine               72    0.0%
+  ENS                        47    0.0%
+  vnc_endocrine              22    0.0%
+  sensory_descending         12    0.0%
+  vnc_sensory_tbc             9    0.0%
+  efferent_ascending          8    0.0%
+  cb_sensory_tbc              5    0.0%
+  efferent_descending         4    0.0%
+  cb_efferent                 4    0.0%
+  visual_projection_tbc       2    0.0%
+  sensory_ascending_tbc       2    0.0%
+  vnc_tbc                     1    0.0%
+Optic-lobe intrinsic (ol_intrinsic): 54.3%
+Central-brain intrinsic (cb_intrinsic): 19.5%
+==============================================================================
+CARD  glia-on-neuron   value on the card: 245 µm²
+CLAIM of a glial cell's surface pressed against a neuron's cell body in this human cortex sample
+------------------------------------------------------------------------------
+gallery segments 2104939055, 2934875093, 3036468700; 2104939055 is PYRAMIDAL, 3036468700 is MG_OPC; soma centres 14.6 um apart
+meshes: neuron LOD 1 1961563 vertices, glial cell LOD 0 576209 vertices / 1134209 triangles
+glial surface 3067 um2; within 0.25 um of the neuron: 245 um2 (8%)
+neuron vertices within 12 um of its soma centre: 60354; within 0.25 um of the glial cell: 3276 (5.4%)
+==============================================================================
+CARD  glia-per-neuron-human-mouse   value on the card: 1.3 vs 0.25
+CLAIM glia per neuron in human cortex grey matter (H01) vs mouse visual cortex (MICrONS): this human sample has about five times more glia for each neuron than this mouse map
+------------------------------------------------------------------------------
+Human H01, layers 1-6: glia 19238 / neurons 15005 = 1.28 glia per neuron
+Mouse MICrONS v1300: glia 19184 (OPC 1663, astrocyte 7851, microglia 2635, oligo 7035) / neurons 75405 (excitatory 66388 + inhibitory 9017) = 0.25 glia per neuron
+Mouse rows with no broad_type: 46739 of 144120 (32%); if all were glia: 0.87
+Human / mouse: 5.0 times
+==============================================================================
+CARD  inhibition-near-soma   value on the card: almost all
+CLAIM inputs within 20 µm of the cell body of one pyramidal neuron in this human cortex sample are inhibitory
+------------------------------------------------------------------------------
+cell 6644185383: soma centre (nm) 1941583, 1912884, 28397, from 337757 mesh vertices (LOD 2)
+release 20210601: 6131 input synapses (2119 inhibitory); within 20 um of the soma centre: 129, of which 126 inhibitory = 97.7%
+release 20210729: 4797 input synapses (1256 inhibitory); within 20 um of the soma centre: 86, of which 83 inhibitory = 96.5%
+==============================================================================
+CARD  inhibitory-third   value on the card: 31%
+CLAIM of the neurons in this human cortex sample are inhibitory — almost 1 in 3, versus about 12% in a mouse cortex map
+------------------------------------------------------------------------------
+Human H01 inhibitory share: 4688 of 15219 = 30.8%
+  with 868 unclassified neurons added: 4688 of 16087 = 29.1%
+Mouse MICrONS inhibitory share: 9017 of 75405 = 12.0%
+==============================================================================
+CARD  layer1-astrocytes   value on the card: 37%
+CLAIM of the cells in layer 1 of this human cortex sample are astrocytes — the most common cell in the cortex's top layer
+------------------------------------------------------------------------------
+Layer-1 cells that are astrocytes: 1688 of 4595 = 36.7%
+Astrocytes that sit in layer 1: 1688 of 5474 = 30.8%
+==============================================================================
+CARD  layer1-few-neurons   value on the card: 18% vs 70%
+CLAIM of the cells are neurons in layer 1, the cortex's top layer, versus layer 2 just below, in this human cortex sample
+------------------------------------------------------------------------------
+Layer 1: neurons 827 of 4595 = 18.0% (interneurons 586, pyramidal 72)
+Layer 2: neurons 4656 of 6651 = 70.0% (interneurons 1594, pyramidal 2641)
+==============================================================================
+CARD  layer4-not-most   value on the card: 3rd of 4
+CLAIM is where layer 4, the input layer, ranks by number of excitatory cells in this mouse visual cortex map: 14,767 labelled layer 4, after layer 2/3 (19,744) and layer 6 (18,591)
+------------------------------------------------------------------------------
+MICrONS aibs_cell_info v1300, neurons by cell_type (excitatory layer labels): 64198
+  1. layer 2/3 (23P)                   19744  30.8%
+  2. layer 6 (6P-IT, 6P-CT, 6P-U)      18591  29.0%
+  3. layer 4 (4P)                      14767  23.0%
+  4. layer 5 (5P-IT, 5P-ET, 5P-NP)     11096  17.3%
+H01 somas.csv, excitatory cells (PYRAMIDAL, SPINY_ATYPICAL, SPINY_STELLATE) by layer:
+  Layer 1          85
+  Layer 2        2952
+  Layer 3        1673
+  Layer 4        2622
+  Layer 5        1665
+  Layer 6         906
+  White matter    395
+  layers 2 + 3: 4625 vs layer 4: 2622
+==============================================================================
+CARD  layer5-et-biggest-nuclei   value on the card: 438 µm³
+CLAIM median nucleus of layer 5 "ET" pyramidal neurons in the MICrONS mouse map, the largest of 13 neuron types and about 1.5 times a layer 2/3 pyramidal cell (296 µm³)
+------------------------------------------------------------------------------
+cell_type  n  median  | hand-typed n  median
+5P-ET    2193   437.7  |   38   474.4
+WM-P       20   330.9  |   20   330.9
+BC       3377   301.0  |   59   337.5
+5P-IT    7959   298.0  |  137   294.0
+23P     19744   295.9  |  349   302.4
+6P-U       28   289.5  |   28   289.5
+MC       2486   286.2  |   41   303.3
+NGC       591   278.1  |   17   303.1
+6P-IT   11740   275.7  |  192   288.9
+6P-CT    6823   268.7  |  143   275.7
+4P      14767   254.2  |  266   262.0
+5P-NP     944   245.4  |   10   267.0
+BPC      1502   225.8  |   33   221.6
+5P-ET / 23P = 1.48
+==============================================================================
+CARD  layer6-ct-minority   value on the card: 37%
+CLAIM of the layer 6 pyramidal neurons in this mouse visual cortex map are labelled corticothalamic (CT), the type named for sending signals to the thalamus; most (63%) are labelled intratelencephalic (IT), the type named for staying inside the cerebrum
+------------------------------------------------------------------------------
+all labels: layer 6 pyramidal 18591 = 6P-IT 11740 (63.1%), 6P-CT 6823 (36.7%), 6P-U 28; IT / CT = 1.72
+hand-typed only: layer 6 pyramidal 363 = 6P-IT 192 (52.9%), 6P-CT 143 (39.4%), 6P-U 28; IT / CT = 1.34
+label sources: {'aibs_metamodel_celltypes_v661': 18132, 'allen_v1_column_types_slanted_ref': 363, 'aibs_metamodel_celltypes_v661_corrections': 96}
+==============================================================================
+CARD  most-common-glia   value on the card: 2 : 1
+CLAIM oligodendrocytes to astrocytes among the glia of this human cortex sample (layers 1 to 6); in the MICrONS mouse map astrocytes lead, narrowly (41% vs 37% of glia)
+------------------------------------------------------------------------------
+Human H01, layers 1-6: glia 19238 = ASTROCYTE 4693 (24%), OLIGO 9350 (49%), MG_OPC 5034 (26%), C_SHAPED 161 (1%)
+Human H01, white matter: glia 12164 = ASTROCYTE 703 (6%), OLIGO 10110 (83%), MG_OPC 1348 (11%), C_SHAPED 3 (0%)
+Mouse MICrONS v1300: glia 19184 = astrocyte 7851 (41%), oligo 7035 (37%), microglia 2635 (14%), OPC 1663 (9%)
+Mouse rows with no broad_type: 46739 of 144120
+==============================================================================
+CARD  mouse-basket-cells   value on the card: 37%
+CLAIM of the neurons labelled inhibitory ("brake") in this mouse visual cortex sample are labelled basket cells, the type that grips other neurons around their cell bodies; most labels come from a model that reads the cell body and nucleus
+------------------------------------------------------------------------------
+cell_type BC among broad_type inhibitory: 3374 of 9017 = 37.4%
+  label source aibs_metamodel_celltypes_v661: 3283
+  label source allen_v1_column_types_slanted_ref: 59
+  label source aibs_metamodel_celltypes_v661_corrections: 32
+mtype PTC among broad_type inhibitory: 3054 of 9017 = 33.9%
+broad_type inhibitory but excitatory cell_type: 933
+==============================================================================
+CARD  mouse-nucleus-size   value on the card: ~4×
+CLAIM bigger: the typical neuron nucleus vs the typical microglia nucleus in this mouse visual cortex sample (about 280 vs 73 cubic microns)
+------------------------------------------------------------------------------
+Neurons: 75405, median 278.3
+Microglia: 2635, median 72.5
+Ratio: 3.84
+Hand-typed only: neurons 1333 median 287.7, microglia 60 median 74.2, ratio 3.88
+Pericytes: 2780, median 50.9
+==============================================================================
+CARD  neurons-near-vessels   value on the card: 98%
+CLAIM of neurons in this human cortex sample sit within 50 µm of a blood vessel
+------------------------------------------------------------------------------
+vessel segments in the gallery state: 1479, with a mesh: 1477; LOD 0 vertices: 784810
+neurons in somas.csv: 16087; away from the edges: 10441
+distance from soma centre to the nearest vessel-mesh vertex: median 22.9 um, max 141 um
+within 50 um: 10223 of 10441 = 97.9% (within 30 um 75%, within 20 um 39%)
+==============================================================================
+CARD  not-all-v1   value on the card: 65%
+CLAIM of the neurons in the MICrONS mouse map are labelled primary visual cortex (V1); the rest sit in three neighbouring visual areas
+------------------------------------------------------------------------------
+Neurons 75405: V1 49168 (65.2%), RL 17363 (23.0%), AL 8489 (11.3%), LM 385 (0.5%)
+All cells 144120: V1 90765 (63.0%), RL 31622 (21.9%), AL 20859 (14.5%), LM 874 (0.6%)
+==============================================================================
+CARD  oligodendrocytes-vs-neurons   value on the card: 20,139 vs 16,087
+CLAIM oligodendrocytes outnumber neurons in this human cortex sample
+------------------------------------------------------------------------------
+H01 somas.csv: 49379 rows
+  OLIGO                 20139
+  PYRAMIDAL              8803  (neuron)
+  MG_OPC                 6536
+  ASTROCYTE              5474
+  INTERNEURON            4688  (neuron)
+  SPINY_ATYPICAL         1535  (neuron)
+  UNCLASSIFIED_NEURON     868  (neuron)
+  UNKNOWN                 692
+  BLOOD_VESSEL_CELL       285
+  SPINY_STELLATE          193  (neuron)
+  C_SHAPED                166
+oligodendrocytes 20139 vs neurons 16087 (ratio 1.25)
+==============================================================================
+CARD  proofread-by-hand   value on the card: ~2% vs 104
+CLAIM of the neurons in the mouse MICrONS map have a hand-checked axon (about 1,700 of 75,000); in the human H01 map, 104 neurons were proofread, at a median of 223 minutes each
+------------------------------------------------------------------------------
+Neurons: 75405
+axon_cleaned = t: 1711 (2.3%)
+dendrite_cleaned = t: 1853 (2.5%)
+axon_strategy among axon_cleaned = t: partially_extended 1447, interareal 130, fully_extended 127, none 7
+==============================================================================
+CARD  unlabelled-cells   value on the card: 32% vs 1.4%
+CLAIM of the cells in the public cell tables have no class label: about 1 in 3 nuclei in this mouse visual cortex map (MICrONS) vs 1.4% of the cells in this human cortex sample (H01)
+------------------------------------------------------------------------------
+H01 somas.csv: 49379 cells
+  celltype UNKNOWN: 692 = 1.4%
+  UNCLASSIFIED_NEURON (a neuron, type not given): 868 = 1.8%
+MICrONS aibs_cell_info v1300: 144120 nuclei
+  broad_type empty: 46739 = 32.4%
+  broad_type excitatory: 66388
+  broad_type inhibitory: 9017
+  broad_type nonneuron: 21976
+  label sources (broad_type_source) of the 97381 labelled nuclei:
+    baylor_log_reg_cell_type_coarse_v1             53621   55.1%
+    aibs_metamodel_celltypes_v661                  41519   42.6%
+    allen_v1_column_types_slanted_ref               1352    1.4%
+    aibs_column_nonneuronal_ref                      542    0.6%
+    aibs_metamodel_celltypes_v661_corrections        347    0.4%
+  median nuc_volume: empty 84.3, excitatory 278.0, inhibitory 281.2, nonneuron 109.7
+==============================================================================
+CARD  white-matter-neurons   value on the card: 648
+CLAIM neurons among the 13,063 cells labelled white matter in this human cortex sample (5%, 1 cell in 20); most sit near the cortex, but 1 in 5 lie more than 300 µm deep
+------------------------------------------------------------------------------
+White matter cells: 13063
+Neurons: 648 (5.0%) = PYRAMIDAL 301, UNCLASSIFIED_NEURON 142, INTERNEURON 111, SPINY_ATYPICAL 89, SPINY_STELLATE 5
+Distance to the nearest layer 6 cell (3947 cells):
+  neurons: median 139 um, 10th-90th percentile 36-405 um, farthest 766 um, within 100 um 37%, beyond 300 um 19%
+  glia (12164): median 312 um, 10th-90th percentile 91-609 um, farthest 837 um, within 100 um 12%, beyond 300 um 52%
+==============================================================================
+CARD  white-matter-oligodendrocytes   value on the card: 77%
+CLAIM of the cells in the white matter of this human cortex sample are oligodendrocytes
+------------------------------------------------------------------------------
+White-matter cells that are oligodendrocytes: 10110 of 13063 = 77.4%
+Oligodendrocytes that sit in white matter: 10110 of 20139 = 50.2%
+==============================================================================
+CARD  whorled-axon   value on the card: ≈7 µm
+CLAIM across: a flat, whorled axon coiled on a neuron's cell body in this human cortex sample
+------------------------------------------------------------------------------
+gallery segments 99: with a cell body 33734721840, 6485311589; axon pieces 97, LOD 0 1099671 vertices, 2175863 triangles
+axon vertices within 6 um of the gallery view position: 34557; extent (2-98%) along the principal axes: 11.1 x 5.3 x 1.62 um (the last = thickness)
+==============================================================================
+28 of 28 scripts ran without error. Compare each output with the value on its card.

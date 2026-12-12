@@ -1,0 +1,73 @@
+Text extract of https://www.microns-explorer.org/cortical-mm3 as fetched on 2026-12-12 (scripts, styles and markup removed; lines mentioning sizes, counts or versions kept). Quoted in the preprint, Section 4.7, Table 5.
+
+Public Data Release version 1926 is live
+A functional connectome containing 200,000 cells, 75,000 neurons with physiology, and 523 million synapses.
+Screenshot of neuroglancer data visualization in browser. Click the image to jump to this live view of pyramidal neurons
+This IARPA MICrONS dataset spans a 1.4mm x .87mm x .84 mm volume of cortex in a P87 mouse. It is 400x larger than the previously released Phase 1 dataset, which can be found
+Functional imaging data of an estimated 75,000 pyramidal neurons in the volume contains the single cell responses to a variety of visual stimuli. That same tissue was imaged with high resolution electron microscopy and processed through a machine learning driven reconstruction pipeline to generate a large scale anatomical connectome.  The anatomical data contains more than an estimated 200,000 cells, and 120,000 neurons (
+).  Automated synapse detection measured more than 523 million synapses.
+It is the largest multi-modal connectomics dataset released to date and the largest connectomics dataset by minimum dimension, number of cells, and number of connections detected (as of 2025)
+It is the first EM reconstruction of a mammalian circuit across multiple functional brain areas.
+Below you can find visualization tools, as well as instructions and links to tutorials for how to query and download portions of the dataset programmatically.   To “git started” analyzing data, checkout the MICrONS Programmatic Tutorials for anatomical data and the MICrONS Neural Data Access (NDA) repository for functional data.
+Click these links for example cells:
+bipolar cells
+basket cells
+martinotti cells
+layer 4 cells
+layer 2/3 cells
+.  For programmatic access of more systematic cell type information released thus far, explore
+Query from hundreds of millions of synapses in the volume from any of the segmented cells. To see an example visualization with one cell’s inputs and outputs annotated click the button below. We are releasing an app that you can use to query this data non-programmatically and generate a synaptic visualization for any cell. To learn how to query the data programmatically yourself, look at this
+All the functional recordings from 115,372 regions of interest and 75,902 estimated neurons are available, including the response of those units to a variety of visual stimuli. You can
+to explore how cells responded to visual stimuli. For a subset of the neurons, we have generated a correspondence between their functional recording and their anatomical reconstruction. To learn how to query the functional databases and link them to the anatomical data, you can
+Besides the interactive visualization of the imagery and flattened static segmentation above, we are making access available to tools that facilitate querying and updating of the data programmatically via python. Details on how to access different aspects of the data are listed below by category.
+can be used to programmatically download EM imagery from either location with the cloud paths below.
+There are presently 8 publicly available versions of the release: versions 117, 343, 661, 785, 943, 1078, 1181, and
+: The version 117 (June 11, 2021), 343 (February 22, 2022), and 943 (January 22, 2024), and
+: Ongoing releases of the segmentation are available available as a dynamic agglomeration of the watershed layer, under the datastack name “minnie65_public” of which version
+minnie65_public dynamic segmentation: (presently version 1300)
+Once registered, you can use the CAVEclient, to query many aspects of the data as annotation tables, including synapses.  A tutorial on how to do this can be found
+.  At present we only have queryable synapses from the larger proofread volume available.
+Alternatively, one can non-programatically query and visualize inputs and outputs of synapses from individual cells using the the
+A cell can be queried by its nucleus ID (see below), or its segmentation ID in this version.  The nucleus ID identifies the cell based upon its soma location and will more accurately track cells with cell bodies across versions of the dataset. An individual segmentation ID could contain 0, 1, or more than 1 cell bodies and there will be a new ID assigned when objects are merged or split.
+For large scale downloads of all synapses, see
+Note: An effort was made to use the nucleus segmentation to ensure that the nucleus of each cell is merged with the cytoplasm of the cell, but this was not in all cases successful, particularly for cells with fragmented segmentations.  In such cases, querying the segment that underlies the centroid of nucleus detection can return a segment which is an unmerged nucleus of a cell.
+The automated segmentation is good, but not perfect, and can be improved with human intervention. A concerted effort was made to do proofreading on a subset of neurons within the dataset, in addition, proofreading can be focused on dendrites or axons, and to varying levels of completeness.
+We are releasing a list of of cells which have undergone varying levels of proofreading as an annotation table
+A subset of nucleus detections in a 100 um column (n=2204) in VISp were manually classified by anatomists at the Allen Institute into categories of cell subclasses, first distinguishing cells into classes of non-neuronal, excitatory and inhibitory. Excitatory cells were separated into laminar sub-classes (L23, L4), 3 sub-types of layer 5 cells (ET, IT, NP) and 2 classes of layer 6 cells (IT, CT). Inhibitory cells were classified into Bipolar (BPC), Basket (BC), Martinotti (MC), or Unsure (Unsure). Those neuronal calls are available from the CAVEclient under the table name
+Non-neuronal manual cells type calls enumerate astrocytes, microglia, pericytes, oligodendrocytes (oligo), and oligodendrocyte precursor cells (OPC), and area available in the table
+. The inhibitory subclass clusters are annotated based on their broad connectivity statistics: ITC (interneuron targeting cell), PTC (proximal targeting cell), DTC (distal targeting cell), and SPC (sparsely targeting cell). Excitatory cells clusters are annotated based on their layer and subtype. See the paper for more details.
+. As described in the paper, further clustering of the inhibitory cells based on their cell type specific connectivity patterns grouped them into 20 orthogonal connectivity motifs which are available in the table
+. Each nucleus was analyzed for a variety of features, and a model trained on and independent dataset to distinguish neurons from non-neuronal detections. Non-neuron detections include both glial cells and false positive detections. The nucleus segmentation detected 171,818 connected components of nucleus objects, this model detected 82K neurons. Evaluation of this model on 1,316 cells in the volume shows the model has a recall of 99.6% for neurons, and a precision of 96.9%. All nucleus detections and the results of this model can be queried and linked to the cellular segmentation using the CAVEclient with the table name
+. Glial and epithelial cells are highly enriched within non-neurons of >25um^3 but some false detections remain.
+For the neurons, we further extracted features of the ultrastructure surrounding the somatic region of the cell, including its volume, surface area, and density of synapses. Combining those features with the nucleus features we trained a hierachical model on the labels from
+to predict cell-classes and sub-classes across a large number of neurons.
+An alternative approach was applied to a subset of cells as described in
+Briefly, spine density was calculated on individual neurons and used to train a logistic classifier as to whether they were likely inhibitory and excitatory. These results are available in a table named
+For examples querying different cell types programmatically, see the
+Skeletons (version 661)
+We have pre-generated skeletons and Meshworks available for neurons from version 661 of the MICrONS dataset.
+Most of the included h5, json and swc files represent excitatory neurons’ dendrite and soma morphologies that have been automatically reconstructed with little to no human proofreading. These span much of the millimeter cubed of the MICrONS dataset except for the edges where the majority of the morphology would be cut off. There is a smaller subset of manually-proofread excitatory and inhibitory neurons with axons, dendrite and soma reconstruction. This information is accessible in the json files.
+The swc files contain a simple graphical representation of neurons that has nodes with their 3d points in space, the estimated radius of those points and the compartment of the node (axon, (basal) dendrite, apical dendrite, soma).
+. This meshwork integrates anatomical data and other user defined annotations such as synapses. The meshworks here contain annotation tables including pre and post synaptic chemical synapses on the given neuron and the ids of the post or presynaptic neurons respectively. Unless the neuron has had a high level of proofreading, the axon has been masked and removed.
+json files contain metadata and various features of the neuron skeleton including the proofreading version of the microns dataset, the various ids of the given body, and information on masked out indices.
+identification number (segmentation id) of this specific version of this neuron. If the given neuron undergoes proofreading and some neuron segment is added or removed, it will be given a new root it. The root id recorded here was the root for this neuron in the current version (see ‘version’ value in this meta file)
+version
+MICrONS dataset materialization version from which the meshwork and skeleton was generated from. Different versions have different level of proofreading
+indices of excitatory skeleton nodes in this neuron that have been predicted to be apical nodes. Per the system we used, there could be no apicals, one apical, or multiple apicals. One apical is the most common
+Only measured in the highly proofread neurons for which we retained the axons on the skeletons. Indicates the indices of skeleton nodes that represent the axon. Compare to
+The Json metadata files also include the proofreading status indicators for the cells, which determined whether the axon was excluded from skeletonization and compartment labeling. These metrics are as follows:
+indicates that the neuron has been sufficiently proofread and that the axon has not been removed and has been included in the skeleton and not masked over in the meshwork. There are 373 such neurons in this collection.
+A custom interface was built for exploring the co-registered volumes and to facilitate manual matching between neurons from electron microscopy (EM) and units from two-photon (2P) functional scans. As of version 1300, the CAVE database contains 19,181 manual matches available in table
+. Since individual EM neurons may appear in multiple functional scans, there are 15,439 unique neurons represented in this match table. In addition to manual matching, two automated approaches were developed, producing two additional match tables described in the publication. The first automated approach used manually placed fiducials to determine transformations between EM and 2P volumes, with resulting matches available in
+. In the publication, these tables were unified by performing a merge on the common attributes:
+, in effect keeping only the “agreement” matches common to both tables. Information on methods for filtering these tables based on the confidence metrics can be found in the
+A deep neural network model trained to predict visual responses has been applied to the functional recordings in the MICrONS dataset. This model predicts neural activity in response to the visual stimuli, and also estimates important visual properties of these neurons. This includes fits of their orientation and direction selectivity, as well as an estimate of their receptive field locations.
+Anatomical information for predicted neurons
+Computed properties from an earlier version of the model (now deprecated) are available at this directory:
+: There are ongoing proofreading efforts including both manual and automated efforts (see below). We will be releasing new versions of the dataset on a regular interval through the dynamic CAVE services.  The static flat segmentation and files will be updated less regularly.  If you would be interested in receiving notifications about updates to the dataset or are interested in proofreading the dataset, please reach out with a
+There are other areas where there is a clear opportunity for the community to contribute. For example:
+Finally, as we transition to a new phase of discovery, we are putting our energies into building a community of researchers who will use the data in many ways, most of which we cannot predict. Please get in touch if we can facilitate your use of the data in a way we haven’t anticipated.
+Emmanouil Froudarakis, Jacob Reimer, Chris Xu, Tianyu Wang, Dimitre Ouzounov, Aaron Mok
+Paul Fahey, Jacob Reimer, Emmanouil Froudarakis, Saumil Patel
+Eric Cobos, Paul Fahey, Jacob Reimer, Taliah Muhammad, Fabian Sinz, Donnie Kim
+Emmanouil Froudarakis, Jacob Reimer, Fabian Sinz

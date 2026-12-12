@@ -1,5 +1,5 @@
 {
- "note": "SHA-256 of every public file the card scripts read, downloaded fresh on 2026-12-11. identical_copy_since = earliest local copy with the same hash (the cards were counted on these files). _tables.fetch() stops if a download differs. H01 mesh/synapse shard files are read by HTTP byte range (cache/h01_ranges); _h01.py records each object's generation and md5 and stops if the generation changes. Some H01 info files are stored gzip-compressed in the bucket; their hash is of the bytes as served.",
+ "note": "SHA-256 of every public file the card scripts read, downloaded fresh on 2026-12-11. identical_copy_since = earliest local copy we found with the same hash, so the file has not changed since that copy (for most files that copy is later than the card's first count). _tables.fetch() stops if a download differs. H01 mesh/synapse shard files are read by HTTP byte range (cache/h01_ranges); _h01.py records each object's generation and md5 and stops if the generation changes. Some H01 info files are stored gzip-compressed in the bucket; their hash is of the bytes as served.",
  "checked": "2026-12-11",
  "files": {
   "somas.csv": {
