@@ -1581,5 +1581,32 @@
    ],
    "script": "scripts/fly-male-specific.py"
   }
+ },
+ {
+  "id": "mouse-types-by-model",
+  "value": "93.6%",
+  "claim": "of the neurons in the MICrONS mouse visual cortex map get their cell type straight from a machine-learning model; 1.8%, in one reference column, were typed by hand, and 4.2% have no type",
+  "map": "microns",
+  "method": "MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv), column cell_type_source, neurons = broad_type excitatory or inhibitory (75,405): aibs_metamodel_celltypes_v661 70,582 (93.6%), no cell_type 3,184 (4.2%), allen_v1_column_types_slanted_ref 1,333 (1.8%), aibs_metamodel_celltypes_v661_corrections 306 (0.4%) (ours). Second check: the table's second label column, mtype, names the same layer as cell_type for 57,533 of 64,158 excitatory neurons with both labels (89.7%); for inhibitory neurons the matching pairs (BC-PTC, MC-DTC, BPC-ITC, NGC-STC) hold for 6,337 of 7,934 (79.9%) (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/mouse-types-by-model.py",
+  "caveat": "One mouse. The model reads the cell body and nucleus in the electron-microscopy images (Elabbady et al. 2025); its labels can be right or wrong, and we did not check them. cell_type and mtype describe different things (cell type and shape type), so a different layer is a different label, not proof of an error. In the H01 human sample, by contrast, cell types were assigned by people (card pyramidal-majority).",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-12",
+  "provenance": {
+   "datasets": [
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/mouse-types-by-model.py"
+  }
  }
 ]
