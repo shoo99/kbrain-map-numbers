@@ -8,7 +8,7 @@ To run every script and see each result under its card's value: `python run_all.
 
 Requirements: Python 3. All scripts use the standard library only, except the four H01 mesh scripts `neurons-near-vessels.py`, `inhibition-near-soma.py`, `glia-on-neuron.py` and `whorled-axon.py`, which decode 3D meshes and need `pip install DracoPy numpy` (`run_all.py` reports them as skipped without these). Run from any folder; downloads are kept in `./cache` (or the folder given as the first argument).
 
-**Pinned inputs.** Every whole file the scripts download is checked against the SHA-256 in `checksums.json` (recorded 2026-12-11; each entry notes the earliest local copy with the same hash, i.e. the file the card was counted from). If a public file changes, the script stops instead of printing a number from different data. The H01 mesh and synapse shards are read by HTTP byte range; `_h01.py` records each object's generation and MD5 and stops if the generation changes. The fly annotation files used by `fly-neuron-pairs.py` are pinned in `../repro/malecns/checksums.json`.
+**Pinned inputs.** Every whole file the scripts download is checked against the SHA-256 in `checksums.json` (recorded 2026-12-11; each entry notes the earliest local copy we found with the same hash, so the file has not changed since that copy; for most files that copy is later than the card's first count). If a public file changes, the script stops instead of printing a number from different data. The H01 mesh and synapse shards are read by HTTP byte range; `_h01.py` records each object's generation and MD5 and stops if the generation changes. The fly annotation files used by `fly-neuron-pairs.py` are pinned in `../repro/malecns/checksums.json`.
 
 | Card | Script | Prints |
 |---|---|---|

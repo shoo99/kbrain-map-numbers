@@ -1,0 +1,14 @@
+50/452 files
+100/452 files
+150/452 files
+200/452 files
+250/452 files
+300/452 files
+350/452 files
+400/452 files
+450/452 files
+manifest: h01_synapse_counts_manifest.json (452 files, all md5 verified)
+files 452, segment rows 777154918
+public:  total 149871669, excitatory 109214941 (72.87%), inhibitory 40656728 (27.13%)
+paper:   total 149871669, excitatory 111272315 (74.25%), inhibitory 38599354 (25.75%)
+difference: total +0, excitatory -2057374, inhibitory +2057374

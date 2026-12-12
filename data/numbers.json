@@ -266,6 +266,12 @@
      "dataset": "Male CNS",
      "file": "segmentation/tags_property",
      "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/numeric_properties",
+     "release": "v1.0"
     }
    ],
    "script": "scripts/fly-dopamine-neurons.py"

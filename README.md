@@ -4,14 +4,14 @@ A living, versioned catalogue of numbers read or measured from public connectome
 
 The same numbers are shown at **https://kbrain-map.org/numbers**, and many are explained in short videos on the YouTube channel *Inside the Connectome*.
 
-> Status: archived on Zenodo. Every release has its own DOI, listed under all versions at [doi:10.5281/zenodo.24770777](https://doi.org/10.5281/zenodo.24770777). Card values are unchanged since version 1.0.0 (3 December 2026); card wording was corrected in versions 1.0.2 and 1.0.3 (cases 10 and 11 in `CORRECTIONS.md`). The live list keeps changing after this release. 16 of the 23 cards with a value of our own can be recomputed with the scripts in `scripts/`; the other 7 are listed in the scripts README. A preprint describing this resource is in preparation. The cards have not been audited by an independent domain expert.
+> Status: archived on Zenodo. Every release has its own DOI, listed under all versions at [doi:10.5281/zenodo.24770777](https://doi.org/10.5281/zenodo.24770777). Release 1.1.0 (12 December 2026) holds 49 cards. Card values are unchanged since version 1.0.0 (3 December 2026); card wording was corrected in later versions (cases 10 to 17 in `CORRECTIONS.md`). Every one of the 29 cards with a value of our own can be recomputed with the scripts in `scripts/`, and the files they download are pinned by checksum (see the scripts README). The live list keeps changing after each release. A preprint describing this resource is in preparation. The cards have not been audited by an independent domain expert.
 
 ## What is here
 
 | Path | Content |
 |---|---|
 | `data/numbers.json` | All cards, one object per number (snapshot of the live list) |
-| `scripts/` | Scripts that recompute card values from the public data (being added) |
+| `scripts/` | Scripts that recompute every card value of our own from the public data, with pinned checksums of the files they read |
 | `schema/numbers.schema.json` | JSON Schema of the cards, including the `provenance` field |
 | `CITATION.cff` | How to cite this repository |
 | `CORRECTIONS.md` | Every correction to a published card, and every error that reached the public |
