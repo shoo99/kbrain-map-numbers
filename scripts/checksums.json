@@ -85,6 +85,12 @@
    "sha256": "7cc8501413f63d51b45df826f1232a38ce91ddf4ba59a9fe4c063a47ee6923ae",
    "bytes": 5874,
    "identical_copy_since": "2026-12-11"
+  },
+  "h01_gallery_axon_whorl.json": {
+   "url": "https://storage.googleapis.com/h01-release/assets/neuroglancer_states/20210601/gallery/axon_whorl.json",
+   "sha256": "ec36b635fd23b48b5fead69e868558c0ac6ce76abb88608099b51372459fb88b",
+   "bytes": 15794,
+   "identical_copy_since": "2026-12-11"
   }
  }
 }

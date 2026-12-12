@@ -2,11 +2,11 @@
 
 One script per card, named after the card `id`. Each script downloads or reads the public files it needs and prints the card's value, so anyone can check it.
 
-26 scripts cover 27 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`). One card with a value of our own has no script yet: `whorled-axon` (see its `method` field).
+28 scripts cover 29 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
 
 To run every script and see each result under its card's value: `python run_all.py`.
 
-Requirements: Python 3. All scripts use the standard library only, except the three H01 mesh scripts `neurons-near-vessels.py`, `inhibition-near-soma.py` and `glia-on-neuron.py`, which decode 3D meshes and need `pip install DracoPy numpy` (`run_all.py` reports them as skipped without these). Run from any folder; downloads are kept in `./cache` (or the folder given as the first argument).
+Requirements: Python 3. All scripts use the standard library only, except the four H01 mesh scripts `neurons-near-vessels.py`, `inhibition-near-soma.py`, `glia-on-neuron.py` and `whorled-axon.py`, which decode 3D meshes and need `pip install DracoPy numpy` (`run_all.py` reports them as skipped without these). Run from any folder; downloads are kept in `./cache` (or the folder given as the first argument).
 
 **Pinned inputs.** Every whole file the scripts download is checked against the SHA-256 in `checksums.json` (recorded 2026-12-11; each entry notes the earliest local copy with the same hash, i.e. the file the card was counted from). If a public file changes, the script stops instead of printing a number from different data. The H01 mesh and synapse shards are read by HTTP byte range; `_h01.py` records each object's generation and MD5 and stops if the generation changes. The fly annotation files used by `fly-neuron-pairs.py` are pinned in `../repro/malecns/checksums.json`.
 
@@ -38,5 +38,7 @@ Requirements: Python 3. All scripts use the standard library only, except the th
 | fly-neuron-pairs | `fly-neuron-pairs.py` | 5,246 of 11,751 types are exactly one left + one right neuron (45%); 6.4% of typed neurons |
 | fly-nerve-cord | `fly-nerve-cord.py` | vnc_* 20,350 + ascending 1,846 = 22,196 of 164,606 (13.5%) |
 | fly-dopamine-neurons | `fly-dopamine-neurons.py` | 392 tagged dopamine, 390 without the 2 DPM neurons; 803,309 output synapses |
+| fly-male-specific | `fly-male-specific.py` | 266 male-specific types (312 with potentially; paper 289); 1,258 neurons (0.76%); 82.4% with a fruDsx tag vs 3.0% of all neurons |
+| whorled-axon | `whorled-axon.py` | thickness 1.62 µm (2-98% extent along the thinnest principal axis); the 6 × 7 µm size is read from a picture, not computed |
 
 `_tables.py` holds the shared download (with the checksum check) and table-reading code; `_h01.py` reads the H01 precomputed meshes and synapse annotations (sharded index, Draco meshes).

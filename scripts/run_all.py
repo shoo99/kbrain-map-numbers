@@ -2,8 +2,8 @@
 """Run every card script and print its output under the card's value and claim, for checking by eye.
 
 Usage (from any folder):  python run_all.py [cache_dir]
-Python 3. All scripts use the standard library only, except the three H01 mesh scripts
-(neurons-near-vessels, inhibition-near-soma, glia-on-neuron), which need  pip install DracoPy numpy
+Python 3. All scripts use the standard library only, except the four H01 mesh scripts
+(neurons-near-vessels, inhibition-near-soma, glia-on-neuron, whorled-axon), which need  pip install DracoPy numpy
 and are reported as SKIPPED without them. Downloads are cached in ./cache (or cache_dir) and checked
 against checksums.json; later runs reuse them.
 """

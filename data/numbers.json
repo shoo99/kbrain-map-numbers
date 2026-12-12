@@ -162,7 +162,7 @@
   "value": "≈7 µm",
   "claim": "across: a flat, whorled axon coiled on a neuron's cell body in this human cortex sample",
   "map": "h01",
-  "method": "Finest public meshes of the gallery's 'axon_whorl' (97 segments); disc ≈6 × 7 µm, ~1.6 µm thick; checked against the raw electron-microscopy images.",
+  "method": "Finest public meshes (LOD 0) of the gallery's 'axon_whorl': 97 axon pieces (the 99 gallery segments without a cell body in somas.csv). Thickness, measured: principal axes of the axon vertices within 6 µm of the gallery's view position, 2–98% extent along the thinnest axis = 1.62 µm (ours). Size, read by eye, not computed: about 6 × 7 µm across the disc, from a rendered face-on view of the same meshes with a 2 µm scale bar; the same 6 µm sphere measured along its two longer axes gives 11.1 × 5.3 µm, because it also takes in the axon entering and leaving the whorl. Checked against the raw electron-microscopy images. Method text corrected 2026-12-12 (CORRECTIONS case 15); value unchanged. Script (thickness only): https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/whorled-axon.py (needs DracoPy and numpy).",
   "caveat": "Automated segmentation; which pieces form the axon was chosen by the H01 team's gallery.",
   "source": "ours",
   "post": null,
@@ -177,11 +177,17 @@
     {
      "kind": "public-file",
      "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "H01",
      "file": "Neuroglancer gallery state 'axon_whorl' (meshes)",
      "release": null
     }
    ],
-   "script": null
+   "script": "scripts/whorled-axon.py"
   }
  },
  {
