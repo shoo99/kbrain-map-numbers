@@ -2,7 +2,7 @@
 
 One script per card, named after the card `id`. Each script downloads or reads the public files it needs and prints the card's value, so anyone can check it.
 
-29 scripts cover 30 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
+30 scripts cover 31 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
 
 To run every script and see each result under its card's value: `python run_all.py`.
 
@@ -40,6 +40,7 @@ Requirements: Python 3. All scripts use the standard library only, except the fo
 | fly-dopamine-neurons | `fly-dopamine-neurons.py` | 392 tagged dopamine, 390 without the 2 DPM neurons; 803,309 output synapses |
 | fly-male-specific | `fly-male-specific.py` | 266 male-specific types (312 with potentially; paper 289); 1,258 neurons (0.76%); 82.4% with a fruDsx tag vs 3.0% of all neurons |
 | mouse-types-by-model | `mouse-types-by-model.py` | 70,582 of 75,405 neuron types straight from the model (93.6%); hand-typed column 1,333 (1.8%); mtype names the same layer for 89.7% of excitatory neurons |
+| mouse-neurons-closer | `mouse-neurons-closer.py` | nearest neuron, centre to centre, median: mouse 10.7 µm vs human 19.0 µm (ratio 1.78); human layer 2 only 15.7 µm; about 208,000 vs 27,000 neurons per mm³ within 50 µm |
 | whorled-axon | `whorled-axon.py` | thickness 1.62 µm (2-98% extent along the thinnest principal axis); the 6 × 7 µm size is read from a picture, not computed |
 
 `_tables.py` holds the shared download (with the checksum check) and table-reading code; `_h01.py` reads the H01 precomputed meshes and synapse annotations (sharded index, Draco meshes).

@@ -1608,5 +1608,39 @@
    ],
    "script": "scripts/mouse-types-by-model.py"
   }
+ },
+ {
+  "id": "mouse-neurons-closer",
+  "value": "10.7 vs 19.0 µm",
+  "claim": "from each neuron to its nearest neuron (median, centre to centre) in the MICrONS mouse visual cortex map vs the H01 human cortex sample: this mouse map packs its neurons about 1.8 times closer together",
+  "map": "microns",
+  "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv), neurons = broad_type excitatory or inhibitory (75,405), position pt_position (voxels 4 × 4 × 40 nm). Human: H01 somas.csv (c3 release), neurons = PYRAMIDAL, SPINY_ATYPICAL, SPINY_STELLATE, INTERNEURON or UNCLASSIFIED_NEURON (16,087), position x, y, z (voxels 8 × 8 × 33 nm). For every neuron, the distance to the nearest other neuron, centre to centre: median 10.7 µm in the mouse map (quartiles 9.1 to 12.7) vs 19.0 µm in the human sample (14.8 to 24.6), ratio 1.78 (ours). Second checks: only neurons at least 50 µm inside the box that holds all neurons of that map, 10.6 vs 18.5 µm; human layer 2 only, its most crowded layer, 15.7 µm; mouse V1 only, 10.5 µm (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/mouse-neurons-closer.py",
+  "caveat": "One sample per species, from different cortical areas (human temporal cortex removed in epilepsy surgery vs mouse visual cortex). Distances are in the coordinates of each electron-microscopy volume, not corrected for tissue shrinkage or compression. Each table gives one point per cell (H01 soma position, MICrONS nucleus point), so these are distances between centres, not gaps between cells. Counting the neurons within 50 µm of each inner neuron gives a median of about 208,000 per mm³ in the mouse map vs 27,000 in the human sample, about 8 times (same script); the H01 paper (Science version, main text p. 4) says its neuron density, about 16,000 per mm³, is nearly 10-fold lower than in mouse association cortex.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-13",
+  "provenance": {
+   "datasets": [
+    "MICrONS",
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/mouse-neurons-closer.py"
+  }
  }
 ]
