@@ -1591,7 +1591,7 @@
   "caveat": "One mouse. The model reads the cell body and nucleus in the electron-microscopy images (Elabbady et al. 2025); its labels can be right or wrong, and we did not check them. cell_type and mtype describe different things (cell type and shape type), so a different layer is a different label, not proof of an error. In the H01 human sample, by contrast, cell types were assigned by people (card pyramidal-majority).",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/eZ5XnJ6rIII",
   "date": "2026-12-12",
   "provenance": {
    "datasets": [
