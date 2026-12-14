@@ -1642,5 +1642,38 @@
    ],
    "script": "scripts/mouse-neurons-closer.py"
   }
+ },
+ {
+  "id": "fly-synapse-fanout",
+  "value": "6.9",
+  "claim": "receiving sites for every release site (\"T-bar\") in the Male CNS connectome of one male fruit fly: fly synapses are polyadic, so one release site feeds several partners, not one (294,758,663 receiving sites from 42,652,500 release sites)",
+  "map": "male-cns",
+  "method": "Public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/): numeric_properties syn_pre (release sites on a body) and syn_downstream (receiving sites those release sites connect to), summed over the 164,490 bodies with a superclass tag (tags_property) and synapse counts: 294,758,663 / 42,652,500 = 6.91 (ours). Per neuron, 109,123 neurons with at least 100 release sites: median 7.04, quartiles 6.02 to 7.78 (ours). Second checks: (1) raw synapse annotations of one neuron, MBON06 (body 10079; male-cns-v1.0-synapses-precomputed, relationship body_pre): 9,692 release-to-receiving records grouped by release-site position give 1,406 release sites (6.89 per site, median 7), equal to its syn_pre and syn_downstream; the release's own per-record field tbar_fanout equals our grouped count for all 1,406 sites; 4 sites feed exactly one receiving site; each site's receiving sites lie on 6.89 different bodies on average (ours). (2) A different fly map, the hemibrain: \"over 9 million T-bars and 60 million PSDs\" (Scheffer et al. 2020, eLife 9:e57443; bioRxiv 2020.04.07.030213 v1, section \"Synapse Prediction\"). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-synapse-fanout.py",
+  "caveat": "One male fly. Synapses were detected by machine learning and the counts are taken as the release gives them; some are missed or wrong. A receiving site can lie on a small unidentified fragment rather than a named neuron, so \"partners\" are bodies, not always whole cells. The ratio differs by cell class: lowest for motor neurons of the nerve cord (3.72), highest among large classes for central-brain neurons (7.31) (same script). The hemibrain figures are the paper's initial prediction, given as round numbers.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-14",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/numeric_properties",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-synapse-fanout.py"
+  }
  }
 ]

@@ -91,6 +91,12 @@
    "sha256": "ec36b635fd23b48b5fead69e868558c0ac6ce76abb88608099b51372459fb88b",
    "bytes": 15794,
    "identical_copy_since": "2026-12-11"
+  },
+  "mcns_synapses_info.json": {
+   "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/male-cns-v1.0-synapses-precomputed/info",
+   "sha256": "78b5607bdf3380e037e3edd84aded38a92d6e6ece644ac9f49613d6cd18bdb7c",
+   "bytes": 9221,
+   "identical_copy_since": "2026-12-14"
   }
  }
 }
