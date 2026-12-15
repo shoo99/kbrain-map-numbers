@@ -1618,7 +1618,7 @@
   "caveat": "One sample per species, from different cortical areas (human temporal cortex removed in epilepsy surgery vs mouse visual cortex). Distances are in the coordinates of each electron-microscopy volume, not corrected for tissue shrinkage or compression. Each table gives one point per cell (H01 soma position, MICrONS nucleus point), so these are distances between centres, not gaps between cells. Counting the neurons within 50 µm of each inner neuron gives a median of about 208,000 per mm³ in the mouse map vs 27,000 in the human sample, about 8 times (same script); the H01 paper (Science version, main text p. 4) says its neuron density, about 16,000 per mm³, is nearly 10-fold lower than in mouse association cortex.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/ETmvJ77ThRQ",
   "date": "2026-12-13",
   "provenance": {
    "datasets": [
