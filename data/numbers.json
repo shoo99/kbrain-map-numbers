@@ -1675,5 +1675,44 @@
    ],
    "script": "scripts/fly-synapse-fanout.py"
   }
+ },
+ {
+  "id": "fly-most-connected",
+  "value": "271,220",
+  "claim": "synaptic connections on CT1, the most connected neuron in the Male CNS connectome of one male fruit fly (82,705 inputs + 188,515 outputs), 193 times the median neuron; the CT1 on the other side is second",
+  "map": "male-cns",
+  "method": "Public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/): numeric_properties syn_post (receiving sites on the body, inputs), syn_downstream (receiving sites its release sites feed, outputs) and syn_connections; type_property; tags_property superclass. For all 164,490 neurons with a superclass tag and synapse counts, syn_connections = syn_post + syn_downstream. Ranked by syn_connections: CT1 body 10009, 271,220 = 82,705 + 188,515; CT1 body 10157, 253,502; APL bodies 10977 (251,878) and 10540 (248,492); median neuron 1,408 (ours). Second check: raw synapse annotations (male-cns-v1.0-synapses-precomputed, relationships body_pre and body_post) of body 10009: 188,515 outgoing and 82,705 incoming records, the same as the summary file; their optic_column field takes 888 different values (optic-lobe columns), mostly in the lobula and medulla of the right optic lobe (primary_roi); three Mi1 neurons touch 7, 5 and 5 columns (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-most-connected.py",
+  "caveat": "One male fly. Synapses were detected by machine learning and the counts are taken as the release gives them; a \"connection\" is one receiving site, so a pair of neurons linked by many synapses counts many times, and fly synapses are polyadic (see fly-synapse-fanout). Optic columns are the release's own assignment. The neuron with the most inputs is APL (body 10540, 124,656), not CT1.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-16",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/type_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/numeric_properties",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-most-connected.py"
+  }
  }
 ]
