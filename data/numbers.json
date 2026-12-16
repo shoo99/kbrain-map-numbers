@@ -782,7 +782,7 @@
   "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv). Neurons = broad_type excitatory 66,388 + inhibitory 9,017 = 75,405. Glia = broad_type nonneuron with cell_type astrocyte 7,851 + oligo 7,035 + microglia 2,635 + OPC 1,663 = 19,184 (cell_type mostly from aibs_metamodel_celltypes_v661). 19,184 / 75,405 = 0.25 (ours). Human: H01 somas.csv, layers 1 to 6 only: glia (ASTROCYTE, OLIGO, MG_OPC, C_SHAPED) 19,238 / neurons (PYRAMIDAL, SPINY_ATYPICAL, SPINY_STELLATE, INTERNEURON, UNCLASSIFIED_NEURON) 15,005 = 1.28 (ours). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/glia-per-neuron-human-mouse.py",
   "caveat": "One sample per species, different cortical areas (human temporal association cortex vs mouse visual cortex). 46,739 mouse nuclei (32%) have no class; even if all were glia the mouse ratio would be 0.87, still below the human value. Cell types come from each project's own classification (manual in H01, mostly automated in MICrONS). Why the ratio differs: across species it rises as neurons get larger and less densely packed (Herculano-Houzel 2014, Glia 62:1377).",
   "source": "ours",
-  "post": null,
+  "post": "/blog/human-vs-mouse-cortex-how-crowded",
   "video": "https://youtu.be/FDt7YCpF-oI",
   "date": "2026-11-13",
   "provenance": {
@@ -843,7 +843,7 @@
   "method": "MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv), column nuc_volume. Median 278 µm³ for 75,405 neurons (broad_type excitatory or inhibitory) vs 72.5 µm³ for 2,635 microglia (broad_type nonneuron, cell_type microglia) = 3.8× (ours). Hand-typed cells only (1,333 neurons from allen_v1_column_types_slanted_ref, 60 microglia from aibs_column_nonneuronal_ref): 288 vs 74 = 3.9×. Pericytes have the smallest median, 51 µm³ (2,780 cells). Units: the table does not state them; we measured the two nuclei in the shown EM section (minnie65, 16 nm pixels): neuron about 8 × 10 µm, microglia about 3.6 × 7.6 µm, consistent with µm³. Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/mouse-nucleus-size.py",
   "caveat": "One sample (mouse visual cortex). Nucleus volumes come from the dataset's automatic nucleus detection; most cell types are model predictions. Medians hide wide ranges (neurons 10th to 90th percentile 223 to 362 µm³ for excitatory). Why (review, not measured here): nuclear size scales with cell size, not DNA content (Cantwell & Nurse 2019, Curr Genet 65:1281).",
   "source": "ours",
-  "post": null,
+  "post": "/blog/human-vs-mouse-cortex-how-crowded",
   "video": "https://youtu.be/i9I_cfgicYw",
   "date": "2026-11-15",
   "provenance": {
@@ -1617,7 +1617,7 @@
   "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv), neurons = broad_type excitatory or inhibitory (75,405), position pt_position (voxels 4 × 4 × 40 nm). Human: H01 somas.csv (c3 release), neurons = PYRAMIDAL, SPINY_ATYPICAL, SPINY_STELLATE, INTERNEURON or UNCLASSIFIED_NEURON (16,087), position x, y, z (voxels 8 × 8 × 33 nm). For every neuron, the distance to the nearest other neuron, centre to centre: median 10.7 µm in the mouse map (quartiles 9.1 to 12.7) vs 19.0 µm in the human sample (14.8 to 24.6), ratio 1.78 (ours). Second checks: only neurons at least 50 µm inside the box that holds all neurons of that map, 10.6 vs 18.5 µm; human layer 2 only, its most crowded layer, 15.7 µm; mouse V1 only, 10.5 µm (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/mouse-neurons-closer.py",
   "caveat": "One sample per species, from different cortical areas (human temporal cortex removed in epilepsy surgery vs mouse visual cortex). Distances are in the coordinates of each electron-microscopy volume, not corrected for tissue shrinkage or compression. Each table gives one point per cell (H01 soma position, MICrONS nucleus point), so these are distances between centres, not gaps between cells. Counting the neurons within 50 µm of each inner neuron gives a median of about 208,000 per mm³ in the mouse map vs 27,000 in the human sample, about 8 times (same script); the H01 paper (Science version, main text p. 4) says its neuron density, about 16,000 per mm³, is nearly 10-fold lower than in mouse association cortex.",
   "source": "ours",
-  "post": null,
+  "post": "/blog/human-vs-mouse-cortex-how-crowded",
   "video": "https://youtu.be/ETmvJ77ThRQ",
   "date": "2026-12-13",
   "provenance": {
