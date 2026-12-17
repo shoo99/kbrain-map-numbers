@@ -1652,7 +1652,7 @@
   "caveat": "One male fly. Synapses were detected by machine learning and the counts are taken as the release gives them; some are missed or wrong. A receiving site can lie on a small unidentified fragment rather than a named neuron, so \"partners\" are bodies, not always whole cells. The ratio differs by cell class: lowest for motor neurons of the nerve cord (3.72), highest among large classes for central-brain neurons (7.31) (same script). The hemibrain figures are the paper's initial prediction, given as round numbers.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/C2IWZjtqDS8",
   "date": "2026-12-14",
   "provenance": {
    "datasets": [
