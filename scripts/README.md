@@ -2,7 +2,7 @@
 
 One script per card, named after the card `id`. Each script downloads or reads the public files it needs and prints the card's value, so anyone can check it.
 
-32 scripts cover 33 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
+33 scripts cover 34 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
 
 To run every script and see each result under its card's value: `python run_all.py`.
 
@@ -40,6 +40,7 @@ Requirements: Python 3. All scripts use the standard library only, except the fo
 | fly-synapse-fanout | `fly-synapse-fanout.py` | 294,758,663 receiving sites from 42,652,500 release sites = 6.91 per site; per-neuron median 7.04; MBON06 raw synapse records 9,692 from 1,406 sites (tbar_fanout matches all 1,406); reads the fly synapse annotations with the sharded-index reader in `_h01.py` (standard library) |
 | fly-nerve-cord | `fly-nerve-cord.py` | vnc_* 20,350 + ascending 1,846 = 22,196 of 164,606 (13.5%) |
 | fly-dopamine-neurons | `fly-dopamine-neurons.py` | 392 tagged dopamine, 390 without the 2 DPM neurons; 803,309 output synapses |
+| fly-left-right | `fly-left-right.py` | somaSide L 74,056, R 74,222, M 392 (R - L = 166, 0.22%); 79.3% of types equal on both sides; KCab-s 234 vs 423, four KCab types 885 vs 925 |
 | fly-male-specific | `fly-male-specific.py` | 266 male-specific types (312 with potentially; paper 289); 1,258 neurons (0.76%); 82.4% with a fruDsx tag vs 3.0% of all neurons |
 | mouse-types-by-model | `mouse-types-by-model.py` | 70,582 of 75,405 neuron types straight from the model (93.6%); hand-typed column 1,333 (1.8%); mtype names the same layer for 89.7% of excitatory neurons |
 | mouse-neurons-closer | `mouse-neurons-closer.py` | nearest neuron, centre to centre, median: mouse 10.7 µm vs human 19.0 µm (ratio 1.78); human layer 2 only 15.7 µm; about 208,000 vs 27,000 neurons per mm³ within 50 µm |
