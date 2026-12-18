@@ -1747,5 +1747,39 @@
    ],
    "script": "scripts/fly-left-right.py"
   }
+ },
+ {
+  "id": "synapses-human-vs-mouse",
+  "value": "3.5× vs 2.1×",
+  "claim": "per block of tissue, the MICrONS mouse map holds about 3.5 times as many synapses as the H01 human sample (524 million vs 150 million); per neuron in the map, the human sample has about 2.1 times as many (9,316 vs 4,473)",
+  "map": "microns",
+  "method": "Paper values: H01 (Science 384:eadk4858, published version, PDF marked \"Corrected 16 May 2024\"): automated pipeline 111,272,315 excitatory + 38,599,354 inhibitory = 149,871,669 synapses (Supplementary Materials), sample volume \"just over 1 mm3\" (main text p. 2). MICrONS (Nature 640:435): \"524 million synaptic clefts\" in the whole volume, 337 million in subvolume 65 (Results); pni_synapses_v2 337,312,429 rows (Extended Data Table 3); \"in vivo dimensions 1.3 × 0.87 × 0.82 mm3\" (Introduction). Neuron counts (ours): H01 somas.csv 16,087 neurons; MICrONS aibs_cell_info v1300 (subvolume 65 only) 75,405 rows with broad_type excitatory or inhibitory. Synapses per map: 524 million / 149,871,669 = 3.5; about 565 million per mm3 in the mouse map (524 million / 0.93 mm3). Synapses in the map per neuron in the map: human 149,871,669 / 16,087 = 9,316; mouse 337,312,429 / 75,405 = 4,473 (subvolume 65 for both numbers); ratio 2.08 (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/synapses-human-vs-mouse.py",
+  "caveat": "One sample of each, from different cortical areas (human temporal cortex from epilepsy surgery, mouse visual cortex). The synapse totals are each project's automated counts, made with different detectors; the H01 paper corrects its own count to about 153 million (see stop-synapses-corrected). \"Per neuron\" is synapses in the map divided by neurons in the map, not synapses counted on each neuron: many synapses come from axons of cells outside the map, and 46,739 mouse nuclei have no class. The H01 sample includes white matter.",
+  "source": "ours + paper",
+  "post": null,
+  "video": null,
+  "date": "2026-12-18",
+  "provenance": {
+   "datasets": [
+    "MICrONS",
+    "H01"
+   ],
+   "computed_by": "ours + paper",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/synapses-human-vs-mouse.py"
+  }
  }
 ]
