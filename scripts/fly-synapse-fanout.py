@@ -10,7 +10,7 @@ Usage:  python fly-synapse-fanout.py [cache_dir]
    numeric_properties (syn_pre = release sites on the body, syn_downstream = receiving sites
    those release sites connect to) and tags_property (superclass). Neurons = bodies with a
    superclass tag.
-2. One neuron read from the raw synapse annotations (male-cns-v1.0-synapses-precomputed,
+2. Single neurons read from the raw synapse annotations (MBON06; and CAPA_a, body 818725, an endocrine neuron) (male-cns-v1.0-synapses-precomputed,
    relationship body_pre): each record is one connection, release site -> receiving site.
    Grouping the records by release-site position counts the receiving sites per site, and the
    release's own per-record field tbar_fanout gives the same number. This also shows that
@@ -55,32 +55,38 @@ print("By superclass (neurons, release sites, receiving sites per site):")
 for s, (n, a, b) in sorted(by.items(), key=lambda x: -x[1][1]):
     print("  %-20s %7d %10d  %.2f" % (s, n, a, b / a))
 
-# 2. One neuron from the raw synapse annotations
+# 2. Single neurons from the raw synapse annotations
 SYN = "https://storage.googleapis.com/flyem-male-cns/v1.0/male-cns-v1.0-synapses-precomputed"
 info = fetch_json(SYN + "/info", "mcns_synapses_info.json")
 rel = next(r for r in info["relationships"] if r["id"] == "body_pre")
-buf, _, _ = shard_read(SYN + "/" + rel["key"], rel["sharding"], NEURON)
-count = struct.unpack_from("<Q", buf, 0)[0]
 REC = 64  # 6 float32 (line ends, 8 nm units) + 4 float32 + 2 uint32 + int16 + uint16 + 9 uint8, padded to 64
-sites, fanout, partners = Counter(), {}, defaultdict(set)
-for k in range(count):
-    o = 8 + k * REC
-    a = struct.unpack_from("<3f", buf, o)
-    body_pre = struct.unpack_from("<I", buf, o + 40)[0]
-    if body_pre != NEURON:
-        continue
-    key = tuple(round(v) for v in a)
-    sites[key] += 1
-    fanout[key] = buf[o + 59]  # tbar_fanout, the 8th of the nine uint8 properties
-    partners[key].add(struct.unpack_from("<I", buf, o + 44)[0])  # body_post
-records = sum(sites.values())
-sizes = sorted(sites.values())
-print("Neuron %d (MBON06): %d connection records from %d release sites = %.2f per site; median %d"
-      % (NEURON, records, len(sites), records / len(sites), statistics.median(sizes)))
-print("  same neuron in numeric_properties: syn_pre %d, syn_downstream %d"
-      % (prop["syn_pre"][str(NEURON)], prop["syn_downstream"][str(NEURON)]))
-print("  release sites with exactly 1 receiving site: %d of %d" % (sizes.count(1), len(sizes)))
-print("  release sites whose tbar_fanout equals our grouped count: %d of %d"
-      % (sum(fanout[k] == n for k, n in sites.items()), len(sites)))
-print("  distinct receiving bodies per release site: mean %.2f, median %d"
-      % (sum(len(v) for v in partners.values()) / len(partners), statistics.median(len(v) for v in partners.values())))
+
+
+def raw(neuron, name):
+    buf, _, _ = shard_read(SYN + "/" + rel["key"], rel["sharding"], neuron)
+    count = struct.unpack_from("<Q", buf, 0)[0]
+    sites, fanout, partners = Counter(), {}, defaultdict(set)
+    for k in range(count):
+        o = 8 + k * REC
+        a = struct.unpack_from("<3f", buf, o)
+        if struct.unpack_from("<I", buf, o + 40)[0] != neuron:  # body_pre
+            continue
+        key = tuple(round(v) for v in a)
+        sites[key] += 1
+        fanout[key] = buf[o + 59]  # tbar_fanout, the 8th of the nine uint8 properties
+        partners[key].add(struct.unpack_from("<I", buf, o + 44)[0])  # body_post
+    records = sum(sites.values())
+    sizes = sorted(sites.values())
+    print("Neuron %d (%s): %d connection records from %d release sites = %.2f per site; median %d"
+          % (neuron, name, records, len(sites), records / len(sites), statistics.median(sizes)))
+    print("  same neuron in numeric_properties: syn_pre %d, syn_downstream %d"
+          % (prop["syn_pre"][str(neuron)], prop["syn_downstream"][str(neuron)]))
+    print("  release sites with exactly 1 receiving site: %d of %d" % (sizes.count(1), len(sizes)))
+    print("  release sites whose tbar_fanout equals our grouped count: %d of %d"
+          % (sum(fanout[k] == n for k, n in sites.items()), len(sites)))
+    print("  distinct receiving bodies per release site: mean %.2f, median %d"
+          % (sum(len(v) for v in partners.values()) / len(partners), statistics.median(len(v) for v in partners.values())))
+
+
+raw(NEURON, "MBON06")
+raw(818725, "CAPA_a, an endocrine neuron of the nerve cord (vnc_endocrine)")
