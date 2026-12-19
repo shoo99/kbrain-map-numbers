@@ -1685,7 +1685,7 @@
   "caveat": "One male fly. Synapses were detected by machine learning and the counts are taken as the release gives them; a \"connection\" is one receiving site, so a pair of neurons linked by many synapses counts many times, and fly synapses are polyadic (see fly-synapse-fanout). Optic columns are the release's own assignment. The neuron with the most inputs is APL (body 10540, 124,656), not CT1.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/AbJe6cCqk4g",
   "date": "2026-12-16",
   "provenance": {
    "datasets": [
