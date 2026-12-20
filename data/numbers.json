@@ -1781,5 +1781,39 @@
    ],
    "script": "scripts/synapses-human-vs-mouse.py"
   }
+ },
+ {
+  "id": "microglia-keep-apart",
+  "value": "26% vs 47%",
+  "claim": "of microglia in the MICrONS mouse visual cortex map have another microglia within 30 µm, versus the share expected if the same number of cells sat at random cell positions: these microglia keep farther apart than chance",
+  "map": "microns",
+  "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv), broad_type nonneuron and cell_type microglia (2,635 cells), position pt_position (voxels 4 × 4 × 40 nm). For every microglia, the distance to the nearest other one, centre to centre: 25.7% have one within 30 µm; median distance 36.0 µm (ours). Chance: the same number of positions drawn at random from all cells in the table, within each 50 µm depth step, 100 rounds: 46.7% on average (rounds 44.3 to 49.6%), median 31.0 µm (ours). Second checks: drawing only from labelled cells, inside 100 µm cubes, gives 51.9%; mouse astrocytes (7,851), same test, 78.9% vs 82.1% by chance; H01 somas.csv (c3 release), class MG_OPC (6,536 cells, microglia and OPCs together), drawn within each layer label, 44.7% vs 60.2% (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/microglia-keep-apart.py",
+  "caveat": "One mouse and one human sample. Nearly all the mouse microglia labels come straight from a machine-learning model (2,567 of 2,635), and about 1 in 3 nuclei in the table have no label (see unlabelled-cells), so some microglia are missing. The human table does not separate microglia from OPCs. Distances are in the coordinates of each electron-microscopy volume, not corrected for tissue shrinkage, and 30 µm is our choice of cut-off; the median distance points the same way. The test is about cell bodies: it says nothing about how far the branches reach, or about how the cells come to be spaced. The astrocyte result is also about cell bodies only.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-20",
+  "provenance": {
+   "datasets": [
+    "MICrONS",
+    "H01"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/microglia-keep-apart.py"
+  }
  }
 ]
