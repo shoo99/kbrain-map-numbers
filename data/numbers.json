@@ -1724,7 +1724,7 @@
   "caveat": "One male fly. Sides and types are the dataset's own labels; the side is that of the cell body, not of the branches. The 15,936 neurons without a side tag (15,846 of them in the four sensory superclasses) are not counted on either side. A type split into subtypes can look lopsided when cells on the two sides were sorted into neighbouring subtypes, as the KCab types show.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/vwJx33pwyOE",
   "date": "2026-12-17",
   "provenance": {
    "datasets": [
