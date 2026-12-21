@@ -1815,5 +1815,50 @@
    ],
    "script": "scripts/microglia-keep-apart.py"
   }
+ },
+ {
+  "id": "layer1-astrocytes-huddle",
+  "value": "8.9 vs 35.7 µm",
+  "claim": "from an astrocyte to its nearest fellow astrocyte (median, centre to centre) in layer 1, the top layer, versus layer 5 of this human cortex sample: layer 1 astrocytes sit in tight groups",
+  "map": "h01",
+  "method": "H01 somas.csv (c3 release), celltype ASTROCYTE (5,474 cells), layer label as given, position x, y, z (voxels 8 × 8 × 33 nm). For every astrocyte, the distance to the nearest other astrocyte in any layer, centre to centre: median 8.9 µm in layer 1 (1,688 cells), 11.7 in layer 2, 23.9 in layer 3, 27.8 in layer 4, 35.7 in layer 5 (674 cells), 37.4 in layer 6, 36.5 in the white matter (ours). Second checks: (1) the same number of positions drawn at random from all 4,595 layer 1 cells, 100 rounds: 21.3 µm (rounds 19.6 to 22.6); (2) leaving out pairs whose two entries lie on the same segment (c3_rep_strict): 9.0 µm; (3) mouse, MICrONS aibs_cell_info (materialization v1300), 290 astrocytes above the first layer 2/3 pyramidal cells: 21.3 µm (ours). Linking astrocytes less than 12 µm apart, 78% of layer 1 astrocytes are in a group of 2 or more, against 8% in layer 5; the largest group has 12 (ours). The paper describes the same thing: in the more superficial parts of layer 1, astrocytes \"were often more intermingled, had a higher density, and were smaller in size\" (published version, PDF marked \"Corrected 16 May 2024\", main text; Fig. S5). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer1-astrocytes-huddle.py",
+  "caveat": "One human sample, from the temporal cortex of a person who had epilepsy surgery; these data cannot tell whether other human brains look the same, or why the cells group. Distances are between cell centres in the coordinates of the electron-microscopy volume, not corrected for tissue shrinkage. In the slice shown in the video, five separate nuclei are five entries in the table, but the automatic segmentation joins three of those cells into one segment; the second check without such pairs changes little. In the mouse table about 1 in 3 nuclei have no label (see unlabelled-cells), so its distances may be too long.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-21",
+  "provenance": {
+   "datasets": [
+    "H01",
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    },
+    {
+     "kind": "paper",
+     "dataset": "H01",
+     "where": [
+      "main text",
+      "Fig. S5"
+     ],
+     "version": "Science 384:eadk4858, published version (PDF marked \"Corrected 16 May 2024\")",
+     "author_manuscript_pages": null,
+     "page_note": null
+    }
+   ],
+   "script": "scripts/layer1-astrocytes-huddle.py"
+  }
  }
 ]
