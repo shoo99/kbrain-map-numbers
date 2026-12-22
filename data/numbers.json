@@ -1860,5 +1860,38 @@
    ],
    "script": "scripts/layer1-astrocytes-huddle.py"
   }
+ },
+ {
+  "id": "fly-motor-neurons",
+  "value": "815",
+  "claim": "motor neurons, the cells that drive the muscles, in the Male CNS connectome of one male fruit fly: 0.50% of its neurons, about 1 in 200 (708 in the nerve cord, 107 in the brain)",
+  "map": "male-cns",
+  "method": "Public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/): tags_property superclass vnc_motor 708 + cb_motor 107 = 815 of 164,606 bodies with a superclass tag = 0.50%, about 1 in 202 (ours). Second check, a different denominator (numeric_properties syn_post, the receiving sites on a body): motor neurons receive 3,224,310 of 130,404,142 receiving sites (2.47%); median per neuron 2,720 vs 368 for all other neurons, 7.4 times (ours). Their median syn_pre inside the map is 15 (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-motor-neurons.py",
+  "caveat": "One male fly. The count uses the release's own superclass tags. Other cells that leave the nervous system have their own efferent superclasses (vnc_efferent 94, efferent_ascending 8, cb_efferent 4, efferent_descending 4); with them the total is 925, still under 1,000. Synapses were detected by machine learning, and a motor neuron's output to muscles is outside the map, so its syn_pre says nothing about how many muscle contacts it makes.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-22",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/numeric_properties",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-motor-neurons.py"
+  }
  }
 ]
