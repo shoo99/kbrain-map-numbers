@@ -1757,7 +1757,7 @@
   "caveat": "One sample of each, from different cortical areas (human temporal cortex from epilepsy surgery, mouse visual cortex). The synapse totals are each project's automated counts, made with different detectors; the H01 paper corrects its own count to about 153 million (see stop-synapses-corrected). \"Per neuron\" is synapses in the map divided by neurons in the map, not synapses counted on each neuron: many synapses come from axons of cells outside the map, and 46,739 mouse nuclei have no class. The H01 sample includes white matter.",
   "source": "ours + paper",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/48NAns45uzo",
   "date": "2026-12-18",
   "provenance": {
    "datasets": [
