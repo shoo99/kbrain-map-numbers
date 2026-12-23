@@ -24,6 +24,9 @@ H01 (Shapson-Coe et al. 2024, Science 384:eadk4858, CC BY 4.0), gs://h01-release
   surface = sum of triangle areas.
   Share of the neuron's cell body: neuron mesh vertices within 12 um of its soma centre that lie
   within 0.25 um of a glial vertex, as a share of those vertices (a vertex count, not an area).
+  Added 2026-12-23: the same share as an area, from the neuron's triangles within 12 um; and where
+  the glial contact lies, by the distance of each touching glial triangle from the neuron's soma
+  centre.
 """
 import numpy as np
 
@@ -83,7 +86,7 @@ def main():
           % (", ".join(segs), NEURON, rows[NEURON]["celltype"], GLIA, rows[GLIA]["celltype"],
              np.linalg.norm(soma[NEURON] - soma[GLIA])))
 
-    nv, _ = _h01.mesh(_h01.C3, "c3", NEURON, 1)
+    nv, nt = _h01.mesh(_h01.C3, "c3", NEURON, 1)
     gv, gt = _h01.mesh(_h01.C3, "c3", GLIA, 0)
     nv, gv = nv / 1000, gv / 1000                                            # um
     print("meshes: neuron LOD 1 %d vertices, glial cell LOD 0 %d vertices / %d triangles"
@@ -95,11 +98,33 @@ def main():
     tri_touch = touch[gt].all(axis=1)
     print("glial surface %.0f um2; within %.2f um of the neuron: %.0f um2 (%.0f%%)"
           % (a.sum(), TOUCH_UM, a[tri_touch].sum(), 100 * a[tri_touch].sum() / a.sum()))
+    # Added 2026-12-23: where on the neuron that contact lies. Each touching glial triangle is
+    # placed by the distance of its centre from the neuron's soma centre.
+    dc = np.linalg.norm(gv[gt[tri_touch]].mean(axis=1) - soma[NEURON], axis=1)
+    at = a[tri_touch]
+    print("  of that, within 16 um of the neuron's soma centre: %.0f um2 (%.0f%%); farther out: %.0f um2"
+          % (at[dc < 16].sum(), 100 * at[dc < 16].sum() / at.sum(), at[dc >= 16].sum()))
+    print("  by distance from the neuron's soma centre (um: um2): %s"
+          % ", ".join("%d-%d: %.0f" % (x, x + 4, at[(dc >= x) & (dc < x + 4)].sum()) for x in range(0, 40, 4)))
 
     body = nv[np.linalg.norm(nv - soma[NEURON], axis=1) < 12]
     covered = within(gv, body, TOUCH_UM)
     print("neuron vertices within 12 um of its soma centre: %d; within %.2f um of the glial cell: "
           "%d (%.1f%%)" % (len(body), TOUCH_UM, covered.sum(), 100 * covered.mean()))
+
+    # Added 2026-12-23: the same share as an area. Neuron triangles whose three vertices lie
+    # within 12 um of its soma centre; covered when all three vertices lie within 0.25 um of the
+    # glial cell.
+    inb = np.linalg.norm(nv - soma[NEURON], axis=1) < 12
+    tb = nt[inb[nt].all(axis=1)]
+    idx = np.flatnonzero(inb)
+    cov = np.zeros(len(nv), dtype=bool)
+    cov[idx] = within(gv, nv[idx], TOUCH_UM)
+    na = area(nv, tb)
+    nc = cov[tb].all(axis=1)
+    print("neuron surface within 12 um of its soma centre: %.0f um2; covered by the glial cell "
+          "(all three vertices within %.2f um): %.0f um2 (%.1f%%)"
+          % (na.sum(), TOUCH_UM, na[nc].sum(), 100 * na[nc].sum() / na.sum()))
 
 
 if __name__ == "__main__":

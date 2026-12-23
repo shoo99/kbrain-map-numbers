@@ -193,10 +193,10 @@
  {
   "id": "glia-on-neuron",
   "value": "245 µm²",
-  "claim": "of a glial cell's surface pressed against a neuron's cell body in this human cortex sample",
+  "claim": "of a glial cell's surface pressed against a neuron in this human cortex sample; about two thirds of it (160 µm²) lies within 16 µm of the neuron's cell-body centre",
   "map": "h01",
-  "method": "Finest meshes of the gallery's 'parasitic_glial' cells (glial cell 3036468700 at the finest level, neuron 2104939055 at the next level; the finest level gives 246 µm²): glial surface in triangles whose three vertices all lie within 0.25 µm of a neuron mesh vertex = 245 µm² of 3,067 µm² (8%). The ~5% is a share of mesh vertices, not of area: 3,276 of the 60,354 neuron vertices within 12 µm of its cell-body centre lie within 0.25 µm of the glial cell (5.4%) (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/glia-on-neuron.py (needs DracoPy and numpy).",
-  "caveat": "One pair of cells; the glial cell is labelled microglia/OPC.",
+  "method": "Finest meshes of the gallery's 'parasitic_glial' cells (glial cell 3036468700 at the finest level, neuron 2104939055 at the next level; the finest level gives 246 µm²): glial surface in triangles whose three vertices all lie within 0.25 µm of a neuron mesh vertex = 245 µm² of 3,067 µm² (8%). The ~5% is a share of mesh vertices, not of area: 3,276 of the 60,354 neuron vertices within 12 µm of its cell-body centre lie within 0.25 µm of the glial cell (5.4%) (ours). Measured as an area, the glial cell covers 55 of the 1,103 µm² of neuron surface within 12 µm of its cell-body centre, 5.0% (ours, added 2026-12-23). Where the contact lies (ours, added 2026-12-23): of the 245 µm², 160 µm² (65%) lies within 16 µm of the neuron's cell-body centre and 85 µm² farther out, by the distance of each touching glial triangle from that centre. Claim corrected 2026-12-23 (CORRECTIONS case 20); value unchanged. Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/glia-on-neuron.py (needs DracoPy and numpy).",
+  "caveat": "One pair of cells; the glial cell is labelled microglia/OPC. The mesh does not mark where the cell body ends; 16 µm from the centre is our choice of boundary.",
   "source": "ours",
   "post": null,
   "video": "https://youtu.be/hEb68DS5rRc",

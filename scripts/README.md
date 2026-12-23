@@ -30,7 +30,7 @@ Requirements: Python 3. All scripts use the standard library only, except the fo
 | oligodendrocytes-vs-neurons | `oligodendrocytes-vs-neurons.py` | OLIGO 20,139 vs neurons 16,087 (whole volume; matches Table S5) |
 | neurons-near-vessels | `neurons-near-vessels.py` | 10,223 of 10,441 neurons away from the edges within 50 µm of a vessel-mesh vertex (97.9%); median 22.9 µm, max 141 µm |
 | inhibition-near-soma | `inhibition-near-soma.py` | cell 6644185383, inputs within 20 µm of the soma centre: 97.7% inhibitory (release 20210601), 96.5% (20210729) |
-| glia-on-neuron | `glia-on-neuron.py` | 245 µm² of the glial cell's 3,067 µm² surface within 0.25 µm of the neuron (8%); 5.4% of the neuron's cell-body vertices |
+| glia-on-neuron | `glia-on-neuron.py` | 245 µm² of the glial cell's 3,067 µm² surface within 0.25 µm of the neuron (8%); 5.4% of the neuron's cell-body vertices, 5.0% of its cell-body surface as an area; 160 µm² (65%) of the contact within 16 µm of the neuron's centre |
 | unlabelled-cells | `unlabelled-cells.py` | MICrONS 32.4% of 144,120 nuclei without broad_type; H01 692 UNKNOWN = 1.4% |
 | layer4-not-most | `layer4-not-most.py` | MICrONS excitatory labels: 23P 19,744, layer 6 18,591, 4P 14,767 (3rd) |
 | fly-acetylcholine | `fly-acetylcholine.py` | consensusNt acetylcholine 103,692 of 164,606 (63.0%) |
