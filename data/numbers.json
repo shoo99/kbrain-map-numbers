@@ -942,7 +942,7 @@
   "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv). Neurons = broad_type excitatory or inhibitory, 75,405; axon_cleaned = true for 1,711 (2.3%); axon_strategy fully_extended for 127 (ours). Meanings from the MICrONS tutorial (Annotation Tables): status true means false merges have been comprehensively removed; axon_fully_extended means every endpoint was identified, manually inspected and extended again if possible. Human: H01 supplementary materials p. 17, 104 randomly selected neurons proofread; median 223 min, mean 468 min, 810 person-hours in total; 16,087 neurons (Table S5). Script (mouse part): github.com/shoo99/kbrain-map-numbers/blob/main/scripts/proofread-by-hand.py",
   "caveat": "The two projects use different proofreading standards, so the shares are not a like-for-like comparison. In H01, dendritic spines of the 104 cells were not proofread (main text p. 6). One sample each (mouse visual cortex, human temporal cortex). Checking all 16,087 H01 neurons at the paper's mean time would take about 125,000 person-hours (our arithmetic).",
   "source": "ours + paper",
-  "post": null,
+  "post": "/blog/who-named-the-cells-brain-maps",
   "video": "https://youtu.be/-7QY5hGppiY",
   "date": "2026-11-18",
   "provenance": {
@@ -1425,7 +1425,7 @@
   "method": "Mouse: MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv), 144,120 nuclei; broad_type is blank for 46,739 = 32.4% (ours). The other 97,381 labels come from broad_type_source baylor_log_reg_cell_type_coarse_v1 (55.1%) and aibs_metamodel_celltypes_v661 (42.6%), both computer models; hand-typed sources (allen_v1_column_types_slanted_ref, aibs_column_nonneuronal_ref) 2.0%; corrections 0.4%. Human: H01 somas.csv, 49,379 cells; celltype UNKNOWN 692 = 1.4% (ours); another 868 are UNCLASSIFIED_NEURON (a neuron whose type is not given), 1.8%. H01 cell types were assigned by hand (Table S5, \"Manual counts of all cells in H01\", in the published Science article's Supplementary Materials, Science 384:eadk4858, PDF marked \"Corrected 16 May 2024\"). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/unlabelled-cells.py",
   "caveat": "One sample each, from different brain areas, and the two tables were built differently, so this compares two tables, not two species. The mouse table does not say why a nucleus is blank; the blank nuclei are small (median nuc_volume 84 vs 278 for excitatory neurons and 110 for non-neurons), but size alone does not tell what they are. The human paper's Table S5 (published Supplementary Materials) counts 678 unclassified cells, 14 fewer than the 692 UNKNOWN rows in the public somas.csv; we have not found the source of the difference. somas.csv does not list the endothelial cells and pericytes that Table S5 counts separately.",
   "source": "ours",
-  "post": null,
+  "post": "/blog/who-named-the-cells-brain-maps",
   "video": "https://youtu.be/bJ3VxosKIkY",
   "date": "2026-12-05",
   "provenance": {
@@ -1590,7 +1590,7 @@
   "method": "MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv), column cell_type_source, neurons = broad_type excitatory or inhibitory (75,405): aibs_metamodel_celltypes_v661 70,582 (93.6%), no cell_type 3,184 (4.2%), allen_v1_column_types_slanted_ref 1,333 (1.8%), aibs_metamodel_celltypes_v661_corrections 306 (0.4%) (ours). Second check: the table's second label column, mtype, names the same layer as cell_type for 57,533 of 64,158 excitatory neurons with both labels (89.7%); for inhibitory neurons the matching pairs (BC-PTC, MC-DTC, BPC-ITC, NGC-STC) hold for 6,337 of 7,934 (79.9%) (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/mouse-types-by-model.py",
   "caveat": "One mouse. The model reads the cell body and nucleus in the electron-microscopy images (Elabbady et al. 2025); its labels can be right or wrong, and we did not check them. cell_type and mtype describe different things (cell type and shape type), so a different layer is a different label, not proof of an error. In the H01 human sample, by contrast, cell types were assigned by people (card pyramidal-majority).",
   "source": "ours",
-  "post": null,
+  "post": "/blog/who-named-the-cells-brain-maps",
   "video": "https://youtu.be/eZ5XnJ6rIII",
   "date": "2026-12-12",
   "provenance": {
