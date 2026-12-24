@@ -1893,5 +1893,38 @@
    ],
    "script": "scripts/fly-motor-neurons.py"
   }
+ },
+ {
+  "id": "fly-kenyon-cells",
+  "value": "2,019 vs 2,045",
+  "claim": "Kenyon cells, the intrinsic neurons of the mushroom body (the fly's learning centre), on the left vs the right side in the Male CNS connectome of one male fruit fly: about 2,000 on each side, as the literature says; all 4,064 feed 97 output neurons",
+  "map": "male-cns",
+  "method": "Public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/): tags_property class:Kenyon_Cell 4,064 bodies (2.5% of 164,606 with a superclass tag), somaSide left 2,019, right 2,045; type_property families left / right: gamma 793 / 764, alpha-beta 885 / 925, alpha-prime-beta-prime 340 / 355 (ours). The claim checked: \"the parallel axons of ∼2000 Kenyon cells\" (Aso et al. 2014, eLife 3:e04577, abstract). Second check: class:MBON 97 bodies (left 48, right 49) in 37 types; 4,064 / 97 = 41.9 Kenyon cells per output neuron (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-kenyon-cells.py",
+  "caveat": "One male fly. The counts use the release's own class and side tags. \"Per output neuron\" is a division of two counts, not a count of connections; each output neuron reads only some of the Kenyon cells. The 2014 paper names 21 output neuron types; the Male CNS release tags 97 bodies in 37 types as MBON.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-24",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/type_property",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-kenyon-cells.py"
+  }
  }
 ]
