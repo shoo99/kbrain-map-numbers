@@ -1791,7 +1791,7 @@
   "caveat": "One mouse and one human sample. Nearly all the mouse microglia labels come straight from a machine-learning model (2,567 of 2,635), and about 1 in 3 nuclei in the table have no label (see unlabelled-cells), so some microglia are missing. The human table does not separate microglia from OPCs. Distances are in the coordinates of each electron-microscopy volume, not corrected for tissue shrinkage, and 30 µm is our choice of cut-off; the median distance points the same way. The test is about cell bodies: it says nothing about how far the branches reach, or about how the cells come to be spaced. The astrocyte result is also about cell bodies only.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/MBof82kirTs",
   "date": "2026-12-20",
   "provenance": {
    "datasets": [
