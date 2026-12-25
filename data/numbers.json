@@ -1926,5 +1926,39 @@
    ],
    "script": "scripts/fly-kenyon-cells.py"
   }
+ },
+ {
+  "id": "neurons-in-columns",
+  "value": "1.35× vs 1.00×",
+  "claim": "chance: how often a pyramidal neuron in this human cortex sample has another one straight above or below it, versus excitatory neurons in the MICrONS mouse visual cortex map. Loose vertical columns in the human sample, almost none in the mouse map",
+  "map": "h01",
+  "method": "Human: H01 somas.csv (c3 release), celltype PYRAMIDAL in Layer 2 to Layer 6 (8,230 neurons). Mouse: MICrONS aibs_cell_info (materialization v1300), broad_type excitatory (66,388). For every neuron we counted the others 15 to 50 µm above or below it along the depth axis, in line (less than 10 µm to the side) and off line (25 to 50 µm to the side), each per unit area; the value is in line / off line, so 1.0 means no columns (ours). The depth axis is the direction in which the layer number grows fastest, from a smooth fit to the labelled cells; it was not tuned to the result. Human 1.35 (95% range 1.26 to 1.44, resampling 200 µm blocks), mouse 1.00 (0.96 to 1.04). Second checks (ours): with the axis tilted on purpose by 60° the human value falls to 0.99 and 1.04; all human neurons, 1.29. Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/neurons-in-columns.py",
+  "caveat": "One sample per species, from different cortical areas (human temporal cortex removed in epilepsy surgery vs mouse visual cortex), so the difference may come from the area and not the species. The human value depends on how the depth axis is fitted: the sample is a thin slab, and letting the axis tilt through its thickness gives 1.25 or 1.17 instead of 1.35. In narrower windows the mouse value rises to 1.07 or 1.08 (human 1.18 or 1.37). Small mouse groups may differ from the rest: layer 5 near-projecting (5P-NP) neurons give 1.47 (1.18 to 1.83, 932 neurons). This measures where cell bodies sit; it says nothing about whether neurons in a column work together. The idea tested: the minicolumn is \"generally considered an elementary unit of the neocortex in all mammalian brains\" (Buxhoeveden & Casanova 2002, Brain Behav Evol 60:125, abstract).",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-25",
+  "provenance": {
+   "datasets": [
+    "H01",
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/neurons-in-columns.py"
+  }
  }
 ]

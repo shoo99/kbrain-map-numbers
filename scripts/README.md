@@ -2,7 +2,7 @@
 
 One script per card, named after the card `id`. Each script downloads or reads the public files it needs and prints the card's value, so anyone can check it.
 
-38 scripts cover 39 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
+39 scripts cover 40 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
 
 To run every script and see each result under its card's value: `python run_all.py`.
 
@@ -48,6 +48,7 @@ Requirements: Python 3. All scripts use the standard library only, except the fo
 | mouse-neurons-closer | `mouse-neurons-closer.py` | nearest neuron, centre to centre, median: mouse 10.7 µm vs human 19.0 µm (ratio 1.78); human layer 2 only 15.7 µm; about 208,000 vs 27,000 neurons per mm³ within 50 µm |
 | layer1-astrocytes-huddle | `layer1-astrocytes-huddle.py` | nearest other astrocyte, median: human layer 1 8.9 µm vs layer 5 35.7 µm; 21.3 µm at random layer 1 positions; mouse above layer 2/3 21.3 µm; largest layer 1 group 12 |
 | microglia-keep-apart | `microglia-keep-apart.py` | mouse microglia with another within 30 µm: 25.7% vs 46.7% by chance (same number of random cell positions, 100 rounds), median 36.0 vs 31.0 µm; astrocytes 78.9% vs 82.1%; human microglia + OPCs 44.7% vs 60.2% |
+| neurons-in-columns | `neurons-in-columns.py` | neurons in line 15 to 50 µm above or below, compared with chance: human pyramidal 1.35 (95% range 1.26 to 1.44; 1.17 to 1.25 with other fits of the depth axis), mouse excitatory 1.00 (0.96 to 1.04); 0.99 and 1.04 with the axis tilted by 60° |
 | synapses-human-vs-mouse | `synapses-human-vs-mouse.py` | paper synapse totals with our neuron counts: mouse / human per map 3.5; per neuron human 9,316 vs mouse 4,473 (2.08) |
 | whorled-axon | `whorled-axon.py` | thickness 1.62 µm (2-98% extent along the thinnest principal axis); the 6 × 7 µm size is read from a picture, not computed |
 
