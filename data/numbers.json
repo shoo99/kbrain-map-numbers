@@ -1825,7 +1825,7 @@
   "caveat": "One human sample, from the temporal cortex of a person who had epilepsy surgery; these data cannot tell whether other human brains look the same, or why the cells group. Distances are between cell centres in the coordinates of the electron-microscopy volume, not corrected for tissue shrinkage. In the slice shown in the video, five separate nuclei are five entries in the table, but the automatic segmentation joins three of those cells into one segment; the second check without such pairs changes little. In the mouse table about 1 in 3 nuclei have no label (see unlabelled-cells), so its distances may be too long.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/cNbX1FpLE-4",
   "date": "2026-12-21",
   "provenance": {
    "datasets": [
