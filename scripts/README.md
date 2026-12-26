@@ -2,7 +2,7 @@
 
 One script per card, named after the card `id`. Each script downloads or reads the public files it needs and prints the card's value, so anyone can check it.
 
-39 scripts cover 40 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
+40 scripts cover 41 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
 
 To run every script and see each result under its card's value: `python run_all.py`.
 
@@ -41,6 +41,7 @@ Requirements: Python 3. All scripts use the standard library only, except the fo
 | fly-nerve-cord | `fly-nerve-cord.py` | vnc_* 20,350 + ascending 1,846 = 22,196 of 164,606 (13.5%) |
 | fly-dopamine-neurons | `fly-dopamine-neurons.py` | 392 tagged dopamine, 390 without the 2 DPM neurons; 803,309 output synapses |
 | fly-motor-neurons | `fly-motor-neurons.py` | vnc_motor 708 + cb_motor 107 = 815 of 164,606 (0.50%); with other efferent classes 925; motor neurons receive 2.47% of receiving sites, median 2,720 vs 368 per neuron |
+| fly-80-20 | `fly-80-20.py` | the busiest 20% of 164,490 neurons hold 61.5% of all connections; 80% takes the top 42.2%; other slices 47.3% to 65.9%; busiest 1% hold 12.9% |
 | fly-kenyon-cells | `fly-kenyon-cells.py` | class:Kenyon_Cell 4,064: left 2,019, right 2,045 (families by side); class:MBON 97 in 37 types, 41.9 Kenyon cells per output neuron |
 | fly-left-right | `fly-left-right.py` | somaSide L 74,056, R 74,222, M 392 (R - L = 166, 0.22%); 79.3% of types equal on both sides; KCab-s 234 vs 423, four KCab types 885 vs 925 |
 | fly-male-specific | `fly-male-specific.py` | 266 male-specific types (312 with potentially; paper 289); 1,258 neurons (0.76%); 82.4% with a fruDsx tag vs 3.0% of all neurons |

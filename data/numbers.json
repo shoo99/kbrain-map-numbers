@@ -1960,5 +1960,38 @@
    ],
    "script": "scripts/neurons-in-columns.py"
   }
+ },
+ {
+  "id": "fly-80-20",
+  "value": "61.5%",
+  "claim": "of all synaptic connections in the Male CNS connectome of one male fruit fly are held by the busiest 20% of its neurons. The 80/20 rule does not hold here: reaching 80% takes the busiest 42% of the neurons",
+  "map": "male-cns",
+  "method": "Public Janelia Male CNS v1.0 segment properties (gs://flyem-male-cns/v1.0/segmentation/): numeric_properties syn_connections (inputs syn_post + outputs syn_downstream) for the 164,490 bodies with a superclass tag (tags_property) and synapse counts. Neurons ranked by this number; the top 20% hold 61.5% of the sum (425,162,805), and 80% of the sum takes the top 42.2% (ours). Second checks, other ways to slice it, top 20% share (ours): inputs only 65.9%, outputs only 61.5%, central brain neurons only 55.7%, optic lobe neurons only 47.3%, nerve cord neurons only 54.6%, without the visual system 59.4%. Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-80-20.py",
+  "caveat": "One male fly. The 80/20 rule is a rule of thumb, not a published claim about fly brains. A connection between two neurons counts once for each of them, as an output of one and an input of the other. Synapses were detected by machine learning, and connections outside the map (for example from motor neurons to muscles) are not counted. The number of connections says nothing about how strong or how active they are. The wiring is still uneven: the busiest 1% of neurons hold 12.9% of the connections, and the less busy half holds 15.4%.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-26",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/numeric_properties",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-80-20.py"
+  }
  }
 ]
