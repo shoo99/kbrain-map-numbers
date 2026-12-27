@@ -2,11 +2,11 @@
 
 One script per card, named after the card `id`. Each script downloads or reads the public files it needs and prints the card's value, so anyone can check it.
 
-40 scripts cover 41 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
+41 scripts cover 42 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
 
 To run every script and see each result under its card's value: `python run_all.py`.
 
-Requirements: Python 3. All scripts use the standard library only, except the four H01 mesh scripts `neurons-near-vessels.py`, `inhibition-near-soma.py`, `glia-on-neuron.py` and `whorled-axon.py`, which decode 3D meshes and need `pip install DracoPy numpy` (`run_all.py` reports them as skipped without these). Run from any folder; downloads are kept in `./cache` (or the folder given as the first argument).
+Requirements: Python 3. All scripts use the standard library only, except the four H01 mesh scripts `neurons-near-vessels.py`, `inhibition-near-soma.py`, `glia-on-neuron.py` and `whorled-axon.py`, which decode 3D meshes and need `pip install DracoPy numpy` (`run_all.py` reports them as skipped without these), and `two-way-connections.py`, which needs `pip install numpy pyarrow` and downloads 3.5 GB (whole connection tables, fly 0.5 GB and mouse 3.0 GB; about 4 minutes). Run from any folder; downloads are kept in `./cache` (or the folder given as the first argument).
 
 **Pinned inputs.** Every whole file the scripts download is checked against the SHA-256 in `checksums.json` (recorded 2026-12-11; each entry notes the earliest local copy we found with the same hash, so the file has not changed since that copy; for most files that copy is later than the card's first count). If a public file changes, the script stops instead of printing a number from different data. The H01 mesh and synapse shards are read by HTTP byte range; `_h01.py` records each object's generation and MD5 and stops if the generation changes. The fly annotation files used by `fly-neuron-pairs.py` are pinned in `../repro/malecns/checksums.json`.
 
@@ -41,6 +41,7 @@ Requirements: Python 3. All scripts use the standard library only, except the fo
 | fly-nerve-cord | `fly-nerve-cord.py` | vnc_* 20,350 + ascending 1,846 = 22,196 of 164,606 (13.5%) |
 | fly-dopamine-neurons | `fly-dopamine-neurons.py` | 392 tagged dopamine, 390 without the 2 DPM neurons; 803,309 output synapses |
 | fly-motor-neurons | `fly-motor-neurons.py` | vnc_motor 708 + cb_motor 107 = 815 of 164,606 (0.50%); with other efferent classes 925; motor neurons receive 2.47% of receiving sites, median 2,720 vs 368 per neuron |
+| two-way-connections | `two-way-connections.py` | fly central brain: 19.06% of 1,547,164 links of 5+ synapses are returned, chance 2.64% (7.2x); mouse, 1,711 neurons with hand-checked axons: 23.81% vs 16.78% (1.42x) |
 | fly-80-20 | `fly-80-20.py` | the busiest 20% of 164,490 neurons hold 61.5% of all connections; 80% takes the top 42.2%; other slices 47.3% to 65.9%; busiest 1% hold 12.9% |
 | fly-kenyon-cells | `fly-kenyon-cells.py` | class:Kenyon_Cell 4,064: left 2,019, right 2,045 (families by side); class:MBON 97 in 37 types, 41.9 Kenyon cells per output neuron |
 | fly-left-right | `fly-left-right.py` | somaSide L 74,056, R 74,222, M 392 (R - L = 166, 0.22%); 79.3% of types equal on both sides; KCab-s 234 vs 423, four KCab types 885 vs 925 |

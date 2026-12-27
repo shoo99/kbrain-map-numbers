@@ -1993,5 +1993,51 @@
    ],
    "script": "scripts/fly-80-20.py"
   }
+ },
+ {
+  "id": "two-way-connections",
+  "value": "19.1%",
+  "claim": "of the connections between neurons in the central brain of one male fruit fly run both ways: if A sends 5 or more synapses to B, B sends 5 or more back 19.1% of the time, about 7 times more often than chance. In the MICrONS mouse map it is 23.8% among hand-checked neurons, 1.4 times chance",
+  "map": "male-cns",
+  "method": "Fly: Janelia Male CNS v1.0 flat-connectome files connectome-weights (traced-only; body_pre, body_post, weight) and body-annotations; 31,997 neurons with superclass cb_intrinsic and a cell-body position; 1,547,164 links of 5 or more synapses, 19.06% have a link back (147,456 pairs) (ours). Chance: the expected share when each neuron keeps its number of partners, and links are as likely as they really are at that distance between cell bodies and between those two cell classes: 2.64%, so the real share is 7.2 times higher (95% range 6.9 to 7.6; with 101 birth-lineage groups instead of 10 classes, 7.6 times). Second check, another species: MICrONS connections_with_nuclei and aibs_cell_info (materialization v1300), 1,711 neurons with axon_cleaned true (axon checked by hand) and one nucleus on the segment; 85,158 links of 1 or more synapses among them, 23.81% returned vs 16.78% by chance with the same three things kept (cell_type for the kind of cell), 1.42 times (1.37 to 1.48) (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/two-way-connections.py",
+  "caveat": "One male fly and one mouse. The two percentages cannot be compared with each other: the fly count uses links of 5 or more synapses in the whole central brain, the mouse count uses any link among a hand-picked set of neurons in a small block of visual cortex. The number of times chance depends on what chance keeps fixed: with partner counts only it is 28.9 (fly) and 2.2 (mouse), with distance added 18.3 and 1.7; the strictest version is given here. With 1 or more synapses the fly share is 34.6% (6.8 times chance). In the mouse, inhibitory neurons return links among themselves far more often than excitatory ones (34.9% vs 4.5%), but compared with chance they are alike (1.3 and 1.5 times). Synapses were detected by machine learning. A wiring map does not show why links run both ways.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-27",
+  "provenance": {
+   "datasets": [
+    "Male CNS",
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/body-annotations (Feather)",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/connectome-weights, traced-only (Feather)",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "connections_with_nuclei",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/two-way-connections.py"
+  }
  }
 ]
