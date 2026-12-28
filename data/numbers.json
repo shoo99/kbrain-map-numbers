@@ -2039,5 +2039,38 @@
    ],
    "script": "scripts/two-way-connections.py"
   }
+ },
+ {
+  "id": "fly-six-steps",
+  "value": "4 steps",
+  "claim": "along the wiring separate a typical pair of neurons in the Male CNS connectome of one male fruit fly, and 92.5% of all pairs are within six steps: \"six degrees of separation\" mostly holds for this nervous system",
+  "map": "male-cns",
+  "method": "Janelia Male CNS v1.0 flat-connectome files connectome-weights (traced-only; body_pre, body_post, weight) and body-annotations (superclass): 166,700 neurons. A step = a connection of 5 or more synapses, followed in the direction the synapses point (6,234,868 connections). Breadth-first search from every neuron, 27,788,723,300 ordered pairs: a path exists for 92.8%, median 4 steps, mean 4.13; 92.5% of all pairs, and 99.7% of the pairs with a path, are within six steps; the longest shortest path has 13 steps, for one pair only (ours). Second checks, from 2,048 random starting neurons (ours): without the 1,667 busiest neurons (1%, by number of connections), a path exists for 92.0%, median 5 steps, 86.8% within six; with 1 or more synapses, median 3 steps, 96.7% within six; with 10 or more, median 5 steps, 78.2% within six; with the receivers shuffled at random, median 3 steps. Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-six-steps.py",
+  "caveat": "One male fly. A path in the wiring does not mean that a signal takes it, and the steps say nothing about time or strength. The answer depends on how many synapses count as a connection (see the method). Of the 7.2% of pairs without a path, 98.3% have a first neuron with no output, or a last neuron with no input, of 5 or more synapses inside the map; many sensory cells get their input, and motor neurons send their output, outside it. The busiest 1% of neurons take part in 21.8% of the connections. The wiring is less of a shortcut than a random one with the same numbers of connections (4 steps against 3). \"Six degrees of separation\" is a saying about people, not a published claim about the fly.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-28",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/body-annotations (Feather)",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/connectome-weights, traced-only (Feather)",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-six-steps.py"
+  }
  }
 ]

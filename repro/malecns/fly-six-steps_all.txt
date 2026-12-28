@@ -1,0 +1,18 @@
+# python fly-six-steps.py <cache_dir> --all, run 2026-12-28 (numpy 2, 8 threads)
+5+ synapses, EVERY pair: 166700 neurons, 6234868 links, 166700 starts, 27788723300 ordered pairs
+  a path exists for 92.8%; median 4 steps, mean 4.13, longest 13; within 6 steps: 92.5% of all pairs, 99.71% of pairs with a path
+  exactly h steps: 1: 6234868 (0.02%)  2: 471289331 (1.70%)  3: 4731311143 (17.03%)  4: 12641667621 (45.49%)  5: 6939935266 (24.97%)  6: 911751887 (3.28%)  7: 69335364 (0.25%)  8: 5215930 (0.02%)  9: 539542 (0.00%)  10: 39831 (0.00%)  11: 1779 (0.00%)  12: 43 (0.00%)  13: 1 (0.00%)  [706 s]
+  no path: 2011400694 pairs (7.2%); of these 98.3% because the first neuron has no output or the last no input of 5+ synapses (6552 and 5524 neurons)
+1+ synapses: 166700 neurons, 25558571 links, 2048 starts, 341399552 ordered pairs
+  a path exists for 96.7%; median 3 steps, mean 3.22, longest 8; within 6 steps: 96.7% of all pairs, 100.00% of pairs with a path
+  exactly h steps: 1: 315754 (0.09%)  2: 33898339 (9.93%)  3: 195071403 (57.14%)  4: 95703570 (28.03%)  5: 5140791 (1.51%)  6: 96288 (0.03%)  7: 772 (0.00%)  8: 3 (0.00%)  [36 s]
+10+ synapses: 166700 neurons, 2749111 links, 2048 starts, 341399552 ordered pairs
+  a path exists for 85.1%; median 5 steps, mean 5.02, longest 18; within 6 steps: 78.2% of all pairs, 91.89% of pairs with a path
+  exactly h steps: 1: 33724 (0.01%)  2: 1793925 (0.53%)  3: 17350018 (5.08%)  4: 71177879 (20.85%)  5: 110402084 (32.34%)  6: 66322554 (19.43%)  7: 19603106 (5.74%)  8: 3263464 (0.96%)  9: 506994 (0.15%)  10: 125625 (0.04%)  11: 43501 (0.01%)  12: 13151 (0.00%)  13: 4566 (0.00%)  14: 2895 (0.00%)  15: 1279 (0.00%)  16: 189 (0.00%)  17: 13 (0.00%)  18: 1 (0.00%)  [6 s]
+busiest 1%: 1667 neurons, in 21.8% of the links
+5+ synapses, busiest 1% removed: 165033 neurons, 4872776 links, 2021 starts, 333529672 ordered pairs
+  a path exists for 92.0%; median 5 steps, mean 4.93, longest 19; within 6 steps: 86.8% of all pairs, 94.29% of pairs with a path
+  exactly h steps: 1: 58784 (0.02%)  2: 1788263 (0.54%)  3: 20695992 (6.21%)  4: 79821970 (23.93%)  5: 122288241 (36.66%)  6: 64782465 (19.42%)  7: 13950573 (4.18%)  8: 2514808 (0.75%)  9: 647779 (0.19%)  10: 225936 (0.07%)  11: 80151 (0.02%)  12: 49934 (0.01%)  13: 31093 (0.01%)  14: 19644 (0.01%)  15: 8092 (0.00%)  16: 2244 (0.00%)  17: 314 (0.00%)  18: 25 (0.00%)  19: 3 (0.00%)  [12 s]
+5+ synapses, receivers shuffled: 166700 neurons, 6234868 links, 2048 starts, 341399552 ordered pairs
+  a path exists for 93.0%; median 3 steps, mean 3.38, longest 7; within 6 steps: 93.0% of all pairs, 100.00% of pairs with a path
+  exactly h steps: 1: 76313 (0.02%)  2: 8705026 (2.55%)  3: 181909089 (53.28%)  4: 123485368 (36.17%)  5: 3465907 (1.02%)  6: 22363 (0.01%)  7: 67 (0.00%)  [8 s]
