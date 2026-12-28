@@ -1870,7 +1870,7 @@
   "caveat": "One male fly. The count uses the release's own superclass tags. Other cells that leave the nervous system have their own efferent superclasses (vnc_efferent 94, efferent_ascending 8, cb_efferent 4, efferent_descending 4); with them the total is 925, still under 1,000. Synapses were detected by machine learning, and a motor neuron's output to muscles is outside the map, so its syn_pre says nothing about how many muscle contacts it makes.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/izBdwmzUgrc",
   "date": "2026-12-22",
   "provenance": {
    "datasets": [
