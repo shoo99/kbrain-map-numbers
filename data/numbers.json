@@ -2072,5 +2072,38 @@
    ],
    "script": "scripts/fly-six-steps.py"
   }
+ },
+ {
+  "id": "fly-eye-to-leg",
+  "value": "2 neurons",
+  "claim": "are enough to link the eye to the legs along the wiring of one male fruit fly: the shortest paths from a light-sensing cell to a leg motor neuron have two neurons in between, and they reach 119 of the 381 leg motor neurons. The typical pair has four in between",
+  "map": "male-cns",
+  "method": "Janelia Male CNS v1.0 flat-connectome files connectome-weights (traced-only; body_pre, body_post, weight) and body-annotations. Eye cells: 6,091 photoreceptors (superclass ol_sensory, class visual). Leg motor neurons: 381 (superclass vnc_motor, subclass fl, ml or hl for front, middle and hind leg). A step = a connection of 5 or more synapses, followed in the direction the synapses point; shortest path for all 2,320,671 pairs by breadth-first search. A path exists for 63.5% of the pairs; the shortest has 3 steps, so two neurons in between (3,617 pairs); the median of the pairs with a path is 5 steps, four in between. For 370 of the 381 motor neurons the nearest eye cell is at most 4 steps away (ours). Second checks (ours): with 10 or more synapses per connection the shortest is still 3 steps (88 pairs) and the median 6; with 20 or more, 4 steps and 7; with 1 or more, 3 steps (85,512 pairs) and 4. Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-eye-to-leg.py",
+  "caveat": "One male fly. A path in the wiring does not mean that a signal takes it, or that the leg moves; the steps say nothing about time, strength or whether a connection excites or inhibits. Electrical synapses are not in the map. 2,150 of the 6,091 photoreceptors have no output of 5 or more synapses in the map, which explains most of the pairs without a path; for the other 3,941 a path exists for 98.1%. All 3,617 shortest pairs start at an R7 or R8 photoreceptor; from R1-R6 the shortest path has 4 steps, three neurons in between. The step from the second neuron to the third is always from a visual neuron to a descending neuron, and only 38 such connections carry all the shortest paths. The claim is our own question, not a published one.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-29",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/body-annotations (Feather)",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/connectome-weights, traced-only (Feather)",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-eye-to-leg.py"
+  }
  }
 ]
