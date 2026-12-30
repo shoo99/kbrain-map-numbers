@@ -2105,5 +2105,39 @@
    ],
    "script": "scripts/fly-eye-to-leg.py"
   }
+ },
+ {
+  "id": "glia-next-to-neurons",
+  "value": "1.95× vs 0.46×",
+  "claim": "chance: how often an oligodendrocyte vs an astrocyte has a neuron right beside it (cell-body centres within 12 µm) in layers 1 to 6 of this human cortex sample: 37.3% of the oligodendrocytes and 8.0% of the astrocytes",
+  "map": "h01",
+  "method": "H01 somas.csv (c3 release; celltype, layer, x, y, z in voxels of 8 × 8 × 33 nm), layers 1 to 6: 15,005 neurons and 19,077 glial cells. For each glial cell: is the centre of a neuron within 12 µm of its own centre? Chance: as many positions as the class has in each layer, drawn 100 times from all cells of that layer. Oligodendrocytes (9,350) 37.3% vs 19.1% (100 draws: 18.6 to 19.8); astrocytes (4,693) 8.0% vs 17.5% (16.3 to 19.0); microglia and OPCs, one class here (5,034), 26.1% vs 19.8% (18.4 to 20.9) (ours). Second checks (ours): with limits of 10, 14 and 16 µm the oligodendrocytes stay above chance (2.19 to 1.50 times) and the astrocytes below (0.28 to 0.73 times); moving every z at random by up to 2.1 µm changes nothing (1.92 and 0.46 times). Mouse, MICrONS aibs_cell_info (materialization v1300), chance drawn in 50 µm depth steps: oligodendrocytes 78.3% vs 58.1%, astrocytes 67.0% vs 57.3%. Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/glia-next-to-neurons.py",
+  "caveat": "\"Right beside\" means that the centres of the two cell bodies are close, not that the cells touch, and the branches of the cells are not counted. The astrocyte result is not general: in the mouse map astrocytes are near neurons as often as chance or slightly more (67.0% vs 64.8% when chance is drawn from labelled cells only; oligodendrocytes 78.3% vs 65.7%). About a third of the mouse nuclei have no label. When chance is drawn from the three human glial classes only, the numbers are 1.34 times (oligodendrocytes), 0.33 (astrocytes) and 0.92 (microglia and OPCs). 99.4% of the z values in the human table are multiples of 128 slices (4.2 µm), so single distances can be off by about 2 µm. Neurons are packed more closely in the mouse map, so the percentages of the two maps cannot be compared. One human sample (temporal cortex, epilepsy surgery) and one mouse (visual cortex).",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-30",
+  "provenance": {
+   "datasets": [
+    "H01",
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "H01",
+     "file": "somas.csv",
+     "release": null
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/glia-next-to-neurons.py"
+  }
  }
 ]

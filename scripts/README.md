@@ -2,7 +2,7 @@
 
 One script per card, named after the card `id`. Each script downloads or reads the public files it needs and prints the card's value, so anyone can check it.
 
-43 scripts cover 44 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
+44 scripts cover 45 cards (`layer1-few-neurons.py` also prints the counts behind `layer1-mostly-inhibitory`), every card with a value of our own. One value is not computed: the size of the whorled axon (`whorled-axon`, about 6 × 7 µm) was read by eye from a rendered view of the mesh; its script measures only the thickness. The card's `method` says so.
 
 To run every script and see each result under its card's value: `python run_all.py`.
 
@@ -43,6 +43,7 @@ Requirements: Python 3. All scripts use the standard library only, except the fo
 | fly-motor-neurons | `fly-motor-neurons.py` | vnc_motor 708 + cb_motor 107 = 815 of 164,606 (0.50%); with other efferent classes 925; motor neurons receive 2.47% of receiving sites, median 2,720 vs 368 per neuron |
 | fly-six-steps | `fly-six-steps.py` | links of 5+ synapses, every ordered pair of 166,700 neurons (`--all`; output in `repro/malecns/fly-six-steps_all.txt`): a path for 92.8%, median 4 steps, 92.5% within six, longest 13; a sample of 2,048 starts also without the busiest 1% (92.0%, median 5) and with 1+ and 10+ synapses |
 | fly-eye-to-leg | `fly-eye-to-leg.py` | links of 5+ synapses, all 2,320,671 pairs of 6,091 photoreceptors and 381 leg motor neurons: shortest 3 steps = two neurons in between (3,617 pairs, 119 motor neurons), median of the pairs with a path 5 steps; also with 1+, 3+, 10+ (shortest still 3, 88 pairs) and 20+ synapses, and from R1-R6 and R7/R8 apart |
+| glia-next-to-neurons | `glia-next-to-neurons.py` | H01 layers 1 to 6: share of oligodendrocytes, astrocytes and microglia/OPCs with a neuron centre within 12 µm, vs 100 random draws from all cells of the same layer; other limits, a second version of chance, shaken z values, and the MICrONS mouse |
 | two-way-connections | `two-way-connections.py` | fly central brain: 19.06% of 1,547,164 links of 5+ synapses are returned, chance 2.64% (7.2x); mouse, 1,711 neurons with hand-checked axons: 23.81% vs 16.78% (1.42x) |
 | fly-80-20 | `fly-80-20.py` | the busiest 20% of 164,490 neurons hold 61.5% of all connections; 80% takes the top 42.2%; other slices 47.3% to 65.9%; busiest 1% hold 12.9% |
 | fly-kenyon-cells | `fly-kenyon-cells.py` | class:Kenyon_Cell 4,064: left 2,019, right 2,045 (families by side); class:MBON 97 in 37 types, 41.9 Kenyon cells per output neuron |
