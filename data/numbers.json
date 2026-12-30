@@ -1111,7 +1111,7 @@
   "method": "somas.csv (release c3), neurons with layer \"Layer 1\": 827 = INTERNEURON 586 (70.9%), UNCLASSIFIED_NEURON 156, PYRAMIDAL 72, SPINY_ATYPICAL 13. Counts ours. For comparison, layer 2: 1,594 of 4,656 neurons are interneurons (34%). Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer1-few-neurons.py (prints interneuron and pyramidal counts per layer).",
   "caveat": "Layer labels are the dataset's own, from boundaries fitted to clusters of cells (supplementary materials pp. 26–27); in the video, many of the 72 pyramidal cells sit along the border with layer 2 and may belong to it. Cell types were assigned by hand by the H01 team. One sample (human temporal cortex, epilepsy surgery). The paper's own Table S6 (cell densities per mm³ in a 0.75 mm³ analysed subvolume, corrected for compression) gives layer 1 no spiny neurons at all: interneurons 5,146 and unclassified 126 per mm³, so about 98% interneurons. Our public-table count (71%) and the paper's table disagree; we have not found the cause (different volume, different layer assignment or both). Noted on 2026-11-30 after an AI review (a Claude model, not a person).",
   "source": "ours",
-  "post": null,
+  "post": "/blog/cortex-layers-textbook-picture",
   "video": "https://youtu.be/TpDr2w-Smhs",
   "date": "2026-11-24",
   "provenance": {
@@ -1371,7 +1371,7 @@
   "method": "MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv). Neurons (broad_type excitatory or inhibitory) with cell_type 6P-IT, 6P-CT or 6P-U: 18,591 = 6P-IT 11,740 (63.1%), 6P-CT 6,823 (36.7%), 6P-U 28; IT / CT = 1.72 (counts ours). Hand-typed cells only (cell_type_source allen_v1_column_types_slanted_ref): 363 = 6P-IT 192, 6P-CT 143 (39.4%), 6P-U 28; IT / CT = 1.34. Label names from the MICrONS release notes (version 795): 6P-IT \"Layer 6 intratelencephalic cells\", 6P-CT \"Layer 6 corticothalamic cells\". Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer6-ct-minority.py",
   "caveat": "The labels name a projection class, but no axon was traced to the thalamus for this count: 18,132 of the 18,591 labels come from the AIBS model aibs_metamodel_celltypes_v661, \"a hierarchical classifier trained on features of the cell body and nucleus of cells\", and the release notes give no accuracy figure for telling IT from CT. A second label in the same table (mtype, from dendrite features) groups layer 6 cells differently and does not use the IT/CT names. Layer 6 CT cells are not the only cells labelled as sending axons out of the cerebrum: the table also labels 2,193 layer 5 ET (extratelencephalic) cells. About a third of all cells in the table (46,739 of 144,120) have no broad_type. One sample (mouse visual cortex).",
   "source": "ours",
-  "post": null,
+  "post": "/blog/cortex-layers-textbook-picture",
   "video": "https://youtu.be/EV2ZrlBEbnU",
   "date": "2026-12-03",
   "provenance": {
@@ -1469,7 +1469,7 @@
   "method": "MICrONS public cell table aibs_cell_info (materialization v1300; column names from aibs_cell_info_header.csv). Neurons (broad_type excitatory or inhibitory) by cell_type: 23P 19,744 (30.8%), 6P-IT + 6P-CT + 6P-U 18,591 (29.0%), 4P 14,767 (23.0%), 5P-IT + 5P-ET + 5P-NP 11,096 (17.3%); total 64,198 (counts ours). Label names from the MICrONS release notes (version 795): 23P \"Layer 2/3 cells\", 4P \"Layer 4 cells\", all excitatory. Human comparison (ours): H01 somas.csv, PYRAMIDAL + SPINY_ATYPICAL + SPINY_STELLATE by layer: layers 2 + 3 4,625 (layer 2 alone 2,952) vs layer 4 2,622. Script: github.com/shoo99/kbrain-map-numbers/blob/main/scripts/layer4-not-most.py",
   "caveat": "Counts inside one mapped volume, not densities: they depend on how thick each layer is and how much of it lies in the volume. Most labels are model predictions from the cell body and nucleus, not traced by hand. One sample (mouse visual cortex); the human sample is a different brain area. Layer 2/3 is counted as one label in the mouse table but as two layers in the human table.",
   "source": "ours",
-  "post": null,
+  "post": "/blog/cortex-layers-textbook-picture",
   "video": "https://youtu.be/cHBHYbAsTsM",
   "date": "2026-12-06",
   "provenance": {
