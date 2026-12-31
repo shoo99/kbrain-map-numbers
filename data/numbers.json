@@ -1903,7 +1903,7 @@
   "caveat": "One male fly. The counts use the release's own class and side tags. \"Per output neuron\" is a division of two counts, not a count of connections; each output neuron reads only some of the Kenyon cells. The 2014 paper names 21 output neuron types; the Male CNS release tags 97 bodies in 37 types as MBON.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/EDUcb8U9C-g",
   "date": "2026-12-24",
   "provenance": {
    "datasets": [
