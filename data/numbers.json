@@ -2176,5 +2176,44 @@
    ],
    "script": "scripts/c-shaped-cells-hug-neurons.py"
   }
+ },
+ {
+  "id": "fly-wiring-switched-on",
+  "value": "20 of 20 vs 0 of 20",
+  "claim": "simulated runs in which cells that signal an approaching object set off the motor neuron of the jump muscle: with the real wiring of one male fruit fly, against the same wiring scrambled",
+  "map": "male-cns",
+  "method": "A simulation, not a count. The 166,700 neurons of Janelia Male CNS v1.0 (flat-connectome files connectome-weights, traced-only, and body-annotations; 25,558,571 connections, 124,009,421 synapses) as identical leaky integrate-and-fire units with the rules and constants of Shiu et al. 2024 (Nature 634:210–219, doi:10.1038/s41586-024-07763-9): GABA and glutamate neurons inhibit, others excite (consensusNt in the segment-properties file tags_property), no neuron fires on its own. Our changes: histamine neurons inhibit too; one synapse = 0.15 mV instead of 0.275 mV, tuned by hand. 400 ms per run (ours). Jump: 311 visual cells LC4 and LPLC2 at 100 Hz; the giant fibre (DNp01) fires after 3.5 ms and the jump motor neuron TTMn after 15.3 ms on average, in 20 of 20 runs; with the giant fibre silenced TTMn still fires, after 30.3 ms (10 of 10). Feeding: 34 sugar cells LB3b and LB3c at 200 Hz; the proboscis motor neuron MN9 fires in 20 of 20 runs (77 Hz on average) and in 0 of 20 when 38 bitter cells LB1a–d fire too at 40 or 100 Hz. Controls: 311 other visual projection cells, TTMn 0 of 20; 34 other taste cells, MN9 1 Hz on average; all receivers shuffled, TTMn and MN9 0 of 20, also with stronger synapses that make about as many neurons fire in the escape test (0 of 10). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-wiring-switched-on.py",
+  "caveat": "A model on a map, not a living fly: no electrical synapses, no neuromodulation, no cell shapes, no spontaneous activity, every neuron identical, one animal. Times are model times. The strength of a synapse is our choice; the escape result is the same from 0.13 to 0.275 mV. The network is fragile: in the sugar test more than 5,000 neurons end up firing in all 20 runs, and at 0.20 mV they keep firing after the sugar cells are switched off. Switching on all 6,098 eye cells activates no other neuron, because photoreceptors inhibit and nothing in the model is active to be inhibited. Other taste cells set off MN9 weakly in 3 of 20 runs. Shiu et al. did the sugar and bitter tests first, on the map of a female fly brain, and a scrambled control too; the path to the jump muscle and the activity-matched control are ours. The cell groups are the annotations of the map; which LB groups sense sugar and bitter follows Tastekin et al. 2025 (bioRxiv, doi:10.1101/2025.08.25.671814).",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2026-12-31",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "segmentation/tags_property",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/body-annotations (Feather)",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/connectome-weights, traced-only (Feather)",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-wiring-switched-on.py"
+  }
  }
 ]

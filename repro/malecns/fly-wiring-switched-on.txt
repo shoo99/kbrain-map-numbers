@@ -1,0 +1,86 @@
+neurons 166700, connections 25558571, synapses 124009421; WSYN 0.15 mV; 400 ms per run
+sweet        real      WSYN 0.150: 20 runs, 34 cells; other neurons on: median 11670 (10017 to 11979), above 5,000 in 20 runs
+    MN9  fires in 20 of 20 runs; stronger side: mean 77 Hz (50 to 120); first spike 50.7 ms on average (38.2 to 66.6)
+    GF   silent in all 20 runs
+    TTMn silent in all 20 runs
+sweet        SCRAMBLED WSYN 0.150: 20 runs, 34 cells; other neurons on: median 111 (97 to 150), above 5,000 in 0 runs
+    MN9  silent in all 20 runs
+    GF   silent in all 20 runs
+    TTMn silent in all 20 runs
+sweet        real      WSYN 0.130:  3 runs, 34 cells; other neurons on: median 8476 (203 to 8497), above 5,000 in 2 runs
+    MN9  fires in 3 of 3 runs; stronger side: mean 28 Hz (25 to 35); first spike 83.8 ms on average (48.4 to 120.0)
+    GF   silent in all 3 runs
+    TTMn silent in all 3 runs
+sweet        real      WSYN 0.170:  3 runs, 34 cells; other neurons on: median 13530 (13433 to 13565), above 5,000 in 3 runs
+    MN9  fires in 3 of 3 runs; stronger side: mean 84 Hz (80 to 88); first spike 41.4 ms on average (35.5 to 49.9)
+    GF   silent in all 3 runs
+    TTMn silent in all 3 runs
+sweet        real      WSYN 0.200:  3 runs, 34 cells; other neurons on: median 15780 (15547 to 15796), above 5,000 in 3 runs
+    MN9  fires in 3 of 3 runs; stronger side: mean 137 Hz (128 to 150); first spike 31.5 ms on average (27.1 to 38.1)
+    GF   silent in all 3 runs
+    TTMn silent in all 3 runs
+sweet        real      WSYN 0.275:  3 runs, 34 cells; other neurons on: median 20238 (19958 to 20251), above 5,000 in 3 runs
+    MN9  fires in 3 of 3 runs; stronger side: mean 229 Hz (228 to 232); first spike 23.0 ms on average (22.0 to 24.6)
+    GF   silent in all 3 runs
+    TTMn silent in all 3 runs
+sweet        SCRAMBLED WSYN 0.300: 10 runs, 34 cells; other neurons on: median 852 (451 to 1218), above 5,000 in 0 runs
+    MN9  silent in all 10 runs
+    GF   silent in all 10 runs
+    TTMn silent in all 10 runs
+sweet+20     real      WSYN 0.150: 10 runs, 72 cells; other neurons on: median 11628 (1016 to 11945), above 5,000 in 9 runs
+    MN9  fires in 10 of 10 runs; stronger side: mean 50 Hz (8 to 78); first spike 66.7 ms on average (40.2 to 101.5)
+    GF   silent in all 10 runs
+    TTMn silent in all 10 runs
+sweet+40     real      WSYN 0.150: 10 runs, 72 cells; other neurons on: median 11584 (10563 to 11724), above 5,000 in 10 runs
+    MN9  silent in all 10 runs
+    GF   silent in all 10 runs
+    TTMn silent in all 10 runs
+sweet+100    real      WSYN 0.150: 10 runs, 72 cells; other neurons on: median 11734 (11579 to 11939), above 5,000 in 10 runs
+    MN9  silent in all 10 runs
+    GF   silent in all 10 runs
+    TTMn silent in all 10 runs
+other taste  real      WSYN 0.150: 20 runs, 34 cells; other neurons on: median 11617 (610 to 11893), above 5,000 in 19 runs
+    MN9  fires in 3 of 20 runs; stronger side: mean 1 Hz (0 to 12); first spike 67.2 ms on average (38.5 to 122.5)
+    GF   silent in all 20 runs
+    TTMn silent in all 20 runs
+loom         real      WSYN 0.150: 20 runs, 311 cells; other neurons on: median 2755 (2697 to 2797), above 5,000 in 0 runs
+    MN9  silent in all 20 runs
+    GF   fires in 20 of 20 runs; stronger side: mean 358 Hz (355 to 360); first spike 3.5 ms on average (3.2 to 4.1)
+    TTMn fires in 20 of 20 runs; stronger side: mean 110 Hz (105 to 118); first spike 15.3 ms on average (14.6 to 16.0)
+loom         real      WSYN 0.150, giant fibre off: 10 runs, 311 cells; other neurons on: median 2720 (2671 to 2738), above 5,000 in 0 runs
+    MN9  silent in all 10 runs
+    GF   silent in all 10 runs
+    TTMn fires in 10 of 10 runs; stronger side: mean 66 Hz (62 to 72); first spike 30.3 ms on average (29.6 to 31.6)
+loom         SCRAMBLED WSYN 0.150: 20 runs, 311 cells; other neurons on: median 793 (705 to 854), above 5,000 in 0 runs
+    MN9  silent in all 20 runs
+    GF   silent in all 20 runs
+    TTMn silent in all 20 runs
+loom         real      WSYN 0.130:  3 runs, 311 cells; other neurons on: median 2159 (2147 to 2172), above 5,000 in 0 runs
+    MN9  silent in all 3 runs
+    GF   fires in 3 of 3 runs; stronger side: mean 351 Hz (350 to 352); first spike 3.6 ms on average (3.3 to 4.0)
+    TTMn fires in 3 of 3 runs; stronger side: mean 103 Hz (102 to 105); first spike 17.3 ms on average (17.1 to 17.5)
+loom         real      WSYN 0.170:  3 runs, 311 cells; other neurons on: median 3276 (3220 to 4493), above 5,000 in 0 runs
+    MN9  silent in all 3 runs
+    GF   fires in 3 of 3 runs; stronger side: mean 365 Hz (365 to 365); first spike 3.3 ms on average (3.0 to 3.7)
+    TTMn fires in 3 of 3 runs; stronger side: mean 118 Hz (112 to 122); first spike 14.1 ms on average (14.0 to 14.2)
+loom         real      WSYN 0.200:  3 runs, 311 cells; other neurons on: median 5907 (5893 to 6069), above 5,000 in 3 runs
+    MN9  silent in all 3 runs
+    GF   fires in 3 of 3 runs; stronger side: mean 372 Hz (370 to 372); first spike 3.2 ms on average (2.9 to 3.5)
+    TTMn fires in 3 of 3 runs; stronger side: mean 122 Hz (120 to 122); first spike 12.5 ms on average (12.4 to 12.7)
+loom         real      WSYN 0.275:  3 runs, 311 cells; other neurons on: median 21364 (21117 to 21417), above 5,000 in 3 runs
+    MN9  silent in all 3 runs
+    GF   fires in 3 of 3 runs; stronger side: mean 340 Hz (340 to 340); first spike 2.9 ms on average (2.7 to 3.2)
+    TTMn fires in 3 of 3 runs; stronger side: mean 131 Hz (130 to 132); first spike 10.5 ms on average (10.4 to 10.6)
+loom         SCRAMBLED WSYN 0.220: 10 runs, 311 cells; other neurons on: median 2483 (1831 to 2736), above 5,000 in 0 runs
+    MN9  silent in all 10 runs
+    GF   fires in 3 of 10 runs; stronger side: mean 2 Hz (0 to 10); first spike 54.8 ms on average (34.6 to 93.2)
+    TTMn silent in all 10 runs
+other visual real      WSYN 0.150: 20 runs, 311 cells; other neurons on: median 1248 (586 to 3987), above 5,000 in 0 runs
+    MN9  fires in 2 of 20 runs; stronger side: mean 1 Hz (0 to 10); first spike 146.4 ms on average (85.3 to 207.4)
+    GF   fires in 14 of 20 runs; stronger side: mean 2 Hz (0 to 5); first spike 45.3 ms on average (23.2 to 169.8)
+    TTMn silent in all 20 runs
+light        real      WSYN 0.150:  1 runs, 6098 cells; other neurons on: median 0 (0 to 0), above 5,000 in 0 runs
+    MN9  silent in all 1 runs
+    GF   silent in all 1 runs
+    TTMn silent in all 1 runs
+[113 s]
