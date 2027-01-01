@@ -1936,7 +1936,7 @@
   "caveat": "One sample per species, from different cortical areas (human temporal cortex removed in epilepsy surgery vs mouse visual cortex), so the difference may come from the area and not the species. The human value depends on how the depth axis is fitted: the sample is a thin slab, and letting the axis tilt through its thickness gives 1.25 or 1.17 instead of 1.35. In narrower windows the mouse value rises to 1.07 or 1.08 (human 1.18 or 1.37). Small mouse groups may differ from the rest: layer 5 near-projecting (5P-NP) neurons give 1.47 (1.18 to 1.83, 932 neurons). This measures where cell bodies sit; it says nothing about whether neurons in a column work together. The idea tested: the minicolumn is \"generally considered an elementary unit of the neocortex in all mammalian brains\" (Buxhoeveden & Casanova 2002, Brain Behav Evol 60:125, abstract).",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/4ZFeLpvbLeQ",
   "date": "2026-12-25",
   "provenance": {
    "datasets": [
