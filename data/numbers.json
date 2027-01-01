@@ -2215,5 +2215,51 @@
    ],
    "script": "scripts/fly-wiring-switched-on.py"
   }
+ },
+ {
+  "id": "friend-of-a-friend",
+  "value": "9.7%",
+  "claim": "of the chains A to B to C of three neurons in the central brain of one male fruit fly also have a direct connection from A to C: a friend of a friend is a friend about one time in ten, 3.3 times more often than chance. In the MICrONS mouse map it is 14.4% among hand-checked neurons, no more than chance",
+  "map": "male-cns",
+  "method": "Fly: Janelia Male CNS v1.0 flat-connectome files connectome-weights (traced-only; body_pre, body_post, weight) and body-annotations; 31,997 neurons with superclass cb_intrinsic and a cell-body position, connections of 5 or more synapses; 168,441,571 chains, the connection A to C exists for 9.69% (ours). Chance, for the same chains: the probability of a connection A to C when both neurons keep their number of partners and connections are as likely as they really are at that distance between cell bodies and between those two cell classes: 2.90%, so the real share is 3.34 times higher (95% range 3.22 to 3.48). Second check, another species: MICrONS connections_with_nuclei and aibs_cell_info (materialization v1300), 1,711 neurons with axon_cleaned true and one nucleus on the segment, connections of 1 or more synapses among them: 9,105,595 chains, 14.41% vs 14.19% by chance with the same three things kept (cell_type for the kind of cell), 1.02 times (1.00 to 1.04) (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/friend-of-a-friend.py",
+  "caveat": "One male fly and one mouse. The two percentages cannot be compared with each other: the fly count uses connections of 5 or more synapses in the whole central brain, the mouse count uses any connection among a hand-picked set of neurons in a small block of visual cortex. The number of times chance depends on what chance keeps fixed: in the fly it is 10.6 with partner counts only and 7.6 with distance added; cell classes are broad, so finer groups of cells could explain more. With 1 or more synapses the fly share is 15.8% (3.4 times chance). Mouse inhibitory neurons among themselves are slightly above chance (1.09 times, 1.06 to 1.13). The circle, C back to A, is rarer: 5.8% in the fly (2.5 times chance), 10.9% in the mouse (1.01 times). A connection can excite or inhibit. \"A friend of a friend\" is a saying about people, not a published claim about neurons; Lin et al. 2024 (Nature, doi:10.1038/s41586-024-07968-y) counted patterns of three neurons in a female fly brain.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2027-01-01",
+  "provenance": {
+   "datasets": [
+    "Male CNS",
+    "MICrONS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "aibs_cell_info",
+     "release": "materialization v1300"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/body-annotations (Feather)",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/connectome-weights, traced-only (Feather)",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "MICrONS",
+     "file": "connections_with_nuclei",
+     "release": "materialization v1300"
+    }
+   ],
+   "script": "scripts/friend-of-a-friend.py"
+  }
  }
 ]
