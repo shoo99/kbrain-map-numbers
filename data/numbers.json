@@ -1970,7 +1970,7 @@
   "caveat": "One male fly. The 80/20 rule is a rule of thumb, not a published claim about fly brains. A connection between two neurons counts once for each of them, as an output of one and an input of the other. Synapses were detected by machine learning, and connections outside the map (for example from motor neurons to muscles) are not counted. The number of connections says nothing about how strong or how active they are. The wiring is still uneven: the busiest 1% of neurons hold 12.9% of the connections, and the less busy half holds 15.4%.",
   "source": "ours",
   "post": null,
-  "video": null,
+  "video": "https://youtu.be/0rt0m3wBDeQ",
   "date": "2026-12-26",
   "provenance": {
    "datasets": [
