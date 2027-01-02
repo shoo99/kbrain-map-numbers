@@ -2261,5 +2261,38 @@
    ],
    "script": "scripts/friend-of-a-friend.py"
   }
+ },
+ {
+  "id": "fly-left-right-wiring",
+  "value": "90.4%",
+  "claim": "of the connections between one-per-side neurons in the Male CNS connectome of one male fruit fly have a twin on the other side: if A connects to B on the left, their counterparts on the right are connected, too (chance: 6.8%). The plan is mirrored, the numbers are not: where both connections have 5 or more synapses, the count is identical only 5.9% of the time",
+  "map": "male-cns",
+  "method": "Janelia Male CNS v1.0 flat-connectome files connectome-weights (traced-only; body_pre, body_post, weight) and body-annotations (type, somaSide, superclass, class, somaLocation). Twins = the 5,246 neuron types with exactly one neuron on the left and one on the right (10,492 neurons, the types of fly-neuron-pairs). All 444,976 connections of 5 or more synapses between these neurons, without those between a neuron and its own twin. The mirror connection (twin of the sender to twin of the receiver) has 1 or more synapses for 402,159 = 90.4% (95% range 90.2 to 90.6) and 5 or more for 313,360 = 70.4% (70.1 to 70.7) (ours). Chance: the probability of the mirror connection when the twins keep their number of partners and connections are as likely as they really are at that distance between cell bodies and between those two kinds of cell (superclass and class): 6.8% and 2.5%, so the real shares are 13.4 and 28.0 times higher. Second check, by strength: 81.7% of connections of 5 to 9 synapses have a mirror connection, 93.9% of 10 to 19, 98.2% of 20 to 49, 99.6% of 50 or more (ours). Script: https://github.com/shoo99/kbrain-map-numbers/blob/main/scripts/fly-left-right-wiring.py",
+  "caveat": "One male fly, and only neuron types with one neuron per side, 6% of its neurons. Twins are the two neurons that share a type name in the dataset; where wiring helped to name a type, that raises the match. A missing twin connection can be a real difference or a missed branch or synapse in the map. A connection of 5 synapses whose twin has 4 counts as mirrored in the 90.4% and not in the 70.4%. Identical counts would be rare even if both sides aimed for the same number: two random (Poisson) counts around the same average agree 7.0% of the time; but the real counts differ more than that (the larger is typically 1.40 times the smaller, against 1.24). Connections that cross the midline match about as well as those that stay on their side (89.7% vs 90.8%). Published, for female fly brains: connections of more than ten synapses are found in the other hemispheres more than 90% of the time (Schlegel et al. 2024, Nature, doi:10.1038/s41586-024-07686-5). Nothing here says the same for other animals.",
+  "source": "ours",
+  "post": null,
+  "video": null,
+  "date": "2027-01-02",
+  "provenance": {
+   "datasets": [
+    "Male CNS"
+   ],
+   "computed_by": "ours",
+   "inputs": [
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/body-annotations (Feather)",
+     "release": "v1.0"
+    },
+    {
+     "kind": "public-file",
+     "dataset": "Male CNS",
+     "file": "connectome-data/flat-connectome/connectome-weights, traced-only (Feather)",
+     "release": "v1.0"
+    }
+   ],
+   "script": "scripts/fly-left-right-wiring.py"
+  }
  }
 ]
